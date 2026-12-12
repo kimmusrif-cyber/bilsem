@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="theme-color" content="#F59E0B">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Güneş BİLSEM">
+  <title>Güneş'in BİLSEM Denemesi</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <canvas id="confetti-canvas" class="confetti-canvas" aria-hidden="true"></canvas>
+
+  <main class="app-shell">
+    <!-- 1. KARŞILAMA VE SET SEÇİM EKRANI -->
+    <section id="screen-home" class="screen active" aria-labelledby="welcome-title">
+      <header class="hero-card">
+        <div class="hero-badge" aria-hidden="true">
+          <img src="./assets/icon.svg" alt="" class="hero-icon">
+        </div>
+        <div class="hero-text">
+          <h1 id="welcome-title">Merhaba Güneş!</h1>
+          <p class="hero-subtitle">Bugünkü BİLSEM macerana hazır mısın? Aşağıdan bir deneme seç ve başla.</p>
+        </div>
+      </header>
+
+      <section class="sets-section" aria-label="Deneme Setleri">
+        <div class="section-header">
+          <h2>Deneme Setleri</h2>
+        </div>
+        <div id="sets-list" class="sets-grid">
+          <div class="loading-state">Deneme setleri yükleniyor...</div>
+        </div>
+      </section>
+    </section>
+
+    <!-- 2. SINAV EKRANI -->
+    <section id="screen-exam" class="screen" aria-label="Sınav Ekranı">
+      <header class="exam-topbar">
+        <div class="exam-meta">
+          <span id="exam-set-title" class="exam-set-name"></span>
+          <div class="exam-badges">
+            <span id="question-counter" class="badge badge-neutral">Soru 1 / 5</span>
+            <span id="question-category" class="badge badge-category">Mantık</span>
+          </div>
+        </div>
+
+        <div class="exam-controls">
+          <button type="button" id="btn-pause" class="btn btn-outline btn-sm" aria-pressed="false">
+            <span id="pause-icon">⏸</span>
+            <span id="pause-label">Duraklat</span>
+          </button>
+          <button type="button" id="btn-quit" class="btn btn-ghost btn-sm" title="Ana Sayfaya Dön">
+            ✕ Çık
+          </button>
+        </div>
+      </header>
+
+      <div class="timer-wrapper" aria-live="polite">
+        <div class="timer-bar-track">
+          <div id="timer-bar-fill" class="timer-bar-fill state-green"></div>
+        </div>
+        <div id="timer-badge" class="timer-badge state-green">
+          <span id="timer-seconds">60</span> sn
+        </div>
+      </div>
+
+      <div class="question-stage">
+        <article class="question-card" id="question-card">
+          <div id="question-media" class="question-media hidden"></div>
+          <p id="question-text" class="question-text"></p>
+
+          <div id="options-list" class="options-grid" role="radiogroup" aria-label="Cevap Seçenekleri"></div>
+        </article>
+
+        <div id="pause-overlay" class="pause-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+          <div class="pause-box">
+            <div class="pause-emoji" aria-hidden="true">⏸️</div>
+            <h2 id="pause-title">Deneme Duraklatıldı</h2>
+            <p>Süre durduruldu. Hazır olduğunda devam edebilirsin.</p>
+            <button type="button" id="btn-resume" class="btn btn-primary btn-lg">Devam Et</button>
+          </div>
+        </div>
+      </div>
+
+      <footer class="exam-footer">
+        <p id="selection-hint" class="selection-hint">Bir şık seçtikten sonra aşağıdaki butona bas.</p>
+        <button type="button" id="btn-next" class="btn btn-primary btn-lg btn-next" disabled>
+          Sonraki Soru →
+        </button>
+      </footer>
+    </section>
+
+    <!-- 3. SONUÇ VE ÇÖZÜM EKRANI -->
+    <section id="screen-result" class="screen" aria-labelledby="result-title">
+      <header class="result-header">
+        <div class="result-trophy" aria-hidden="true">🌟</div>
+        <h1 id="result-title">Harika İş Çıkardın Güneş!</h1>
+        <p id="result-subtitle" class="result-subtitle"></p>
+      </header>
+
+      <div class="summary-grid">
+        <div class="summary-card summary-correct">
+          <span class="summary-value" id="stat-correct">0</span>
+          <span class="summary-label">Doğru</span>
+        </div>
+        <div class="summary-card summary-wrong">
+          <span class="summary-value" id="stat-wrong">0</span>
+          <span class="summary-label">Yanlış</span>
+        </div>
+        <div class="summary-card summary-blank">
+          <span class="summary-value" id="stat-blank">0</span>
+          <span class="summary-label">Boş</span>
+        </div>
+        <div class="summary-card summary-score">
+          <span class="summary-value" id="stat-percent">%0</span>
+          <span class="summary-label">Başarı</span>
+        </div>
+      </div>
+
+      <div class="result-actions">
+        <button type="button" id="btn-home" class="btn btn-outline btn-lg">Ana Sayfaya Dön</button>
+        <button type="button" id="btn-retry" class="btn btn-primary btn-lg">Tekrar Çöz</button>
+      </div>
+
+      <section class="review-section" aria-label="Çözüm İnceleme">
+        <div class="review-header">
+          <h2>Çözüm İnceleme</h2>
+          <div class="filter-pills" role="tablist" aria-label="Soru Filtresi">
+            <button type="button" id="filter-all" class="filter-pill active" role="tab" aria-selected="true">
+              Tüm Sorular
+            </button>
+            <button type="button" id="filter-mistakes" class="filter-pill" role="tab" aria-selected="false">
+              Sadece Yanlış ve Boşlar
+            </button>
+          </div>
+        </div>
+        <div id="review-list" class="review-list"></div>
+      </section>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>

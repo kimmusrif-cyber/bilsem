@@ -1,0 +1,52 @@
+{
+  "id": "set-01",
+  "title": "Deneme 1 - Karma Mantık (Örnek)",
+  "timePerQuestion": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Sayı Örüntüsü",
+      "question": "4 - 8 - 12 - 16 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["18", "20", "22", "24"],
+      "answerIndex": 1,
+      "explanation": "Sayılar her adımda 4 artıyor: 16 + 4 = 20."
+    },
+    {
+      "id": 2,
+      "category": "Şekil Örüntüsü",
+      "question": "Yukarıdaki şekil sırasına göre soru işareti yerine hangisi gelmelidir?",
+      "image": "<svg viewBox='0 0 420 90' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='15' width='60' height='60' rx='10' fill='#FEF3C7' stroke='#F59E0B' stroke-width='3'/><circle cx='40' cy='45' r='16' fill='#EF4444'/><rect x='90' y='15' width='60' height='60' rx='10' fill='#FEF3C7' stroke='#F59E0B' stroke-width='3'/><polygon points='120,25 138,63 102,63' fill='#3B82F6'/><rect x='170' y='15' width='60' height='60' rx='10' fill='#FEF3C7' stroke='#F59E0B' stroke-width='3'/><circle cx='200' cy='45' r='16' fill='#EF4444'/><rect x='250' y='15' width='60' height='60' rx='10' fill='#FEF3C7' stroke='#F59E0B' stroke-width='3'/><polygon points='280,25 298,63 262,63' fill='#3B82F6'/><rect x='330' y='15' width='60' height='60' rx='10' fill='#FFFBEB' stroke='#F59E0B' stroke-width='3' stroke-dasharray='6 4'/><text x='360' y='55' text-anchor='middle' font-size='30' font-weight='bold' fill='#B45309'>?</text></svg>",
+      "options": ["Mavi Üçgen", "Kırmızı Daire", "Sarı Kare", "Yeşil Yıldız"],
+      "answerIndex": 1,
+      "explanation": "Örüntü bir kırmızı daire, bir mavi üçgen şeklinde ilerliyor. Mavi üçgenden sonra kırmızı daire gelir."
+    },
+    {
+      "id": 3,
+      "category": "Görsel Matris",
+      "question": "Tablodaki kurala göre boş kutuya kaç tane nokta gelmelidir?",
+      "image": "<svg viewBox='0 0 240 240' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='220' height='220' rx='16' fill='#FFFBEB' stroke='#F59E0B' stroke-width='4'/><line x1='120' y1='10' x2='120' y2='230' stroke='#F59E0B' stroke-width='3'/><line x1='10' y1='120' x2='230' y2='120' stroke='#F59E0B' stroke-width='3'/><circle cx='65' cy='65' r='10' fill='#10B981'/><circle cx='155' cy='65' r='10' fill='#10B981'/><circle cx='195' cy='65' r='10' fill='#10B981'/><circle cx='45' cy='155' r='10' fill='#10B981'/><circle cx='85' cy='155' r='10' fill='#10B981'/><circle cx='65' cy='190' r='10' fill='#10B981'/><text x='175' y='187' text-anchor='middle' font-size='42' font-weight='bold' fill='#B45309'>?</text></svg>",
+      "options": ["2 nokta", "3 nokta", "4 nokta", "5 nokta"],
+      "answerIndex": 2,
+      "explanation": "Kutulardaki nokta sayısı sırayla 1, 2, 3 şeklinde artıyor. Bu yüzden sıradaki kutuda 4 nokta olmalıdır."
+    },
+    {
+      "id": 4,
+      "category": "Sözel Mantık",
+      "question": "Bir yarışta Ayşe, Can'ın hemen önündedir. Elif ise Ayşe'nin önündedir. Bu üç arkadaş arasında birinci kim olmuştur?",
+      "image": null,
+      "options": ["Ayşe", "Can", "Elif", "Bilinemez"],
+      "answerIndex": 2,
+      "explanation": "Sıralama önden arkaya doğru Elif, Ayşe, Can şeklindedir. En önde olan Elif birinci olmuştur."
+    },
+    {
+      "id": 5,
+      "category": "Dikkat ve Yön",
+      "question": "Şekildeki ok saat yönünde bir çeyrek tur (90 derece) dönerse hangi yönü gösterir?",
+      "image": "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><circle cx='70' cy='70' r='58' fill='#EFF6FF' stroke='#3B82F6' stroke-width='4'/><line x1='70' y1='102' x2='70' y2='42' stroke='#1D4ED8' stroke-width='10' stroke-linecap='round'/><polygon points='70,22 50,50 90,50' fill='#1D4ED8'/></svg>",
+      "options": ["Yukarı", "Sağ", "Aşağı", "Sol"],
+      "answerIndex": 1,
+      "explanation": "Yukarıyı gösteren ok, saat yönünde bir çeyrek tur döndüğünde sağ tarafı gösterir."
+    }
+  ]
+}

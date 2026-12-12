@@ -1,0 +1,20 @@
+{
+  "name": "Güneş'in BİLSEM Denemesi",
+  "short_name": "Güneş BİLSEM",
+  "description": "Güneş için tablet odaklı, dikkat dağıtmayan BİLSEM deneme uygulaması",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFBF2",
+  "theme_color": "#F59E0B",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "./assets/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
