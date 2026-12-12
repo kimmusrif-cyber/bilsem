@@ -3,6 +3,10 @@
     {
       "id": "set-01",
       "file": "data/sets/set-01.json"
+    },
+    {
+      "id": "set-02",
+      "file": "data/sets/set-02.json"
     }
   ]
 }
