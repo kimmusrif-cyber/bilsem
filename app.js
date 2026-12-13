@@ -3,6 +3,7 @@
 
   const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const HISTORY_KEY = 'gunes_bilsem_history_v1';
+  const PARENT_CODE = 'turuncupatates';
 
   const screens = {
     home: document.getElementById('screen-home'),
@@ -12,7 +13,10 @@
   };
 
   const els = {
+    tabBilsem: document.getElementById('tab-bilsem'),
+    tabBooks: document.getElementById('tab-books'),
     setsList: document.getElementById('sets-list'),
+    booksList: document.getElementById('books-list'),
     examSetTitle: document.getElementById('exam-set-title'),
     questionCounter: document.getElementById('question-counter'),
     questionCategory: document.getElementById('question-category'),
@@ -20,12 +24,20 @@
     pauseIcon: document.getElementById('pause-icon'),
     pauseLabel: document.getElementById('pause-label'),
     btnQuit: document.getElementById('btn-quit'),
+    timerWrapper: document.querySelector('.timer-wrapper'),
     timerBarFill: document.getElementById('timer-bar-fill'),
     timerBadge: document.getElementById('timer-badge'),
     timerSeconds: document.getElementById('timer-seconds'),
     questionMedia: document.getElementById('question-media'),
     questionText: document.getElementById('question-text'),
     optionsList: document.getElementById('options-list'),
+    fillBox: document.getElementById('fill-box'),
+    fillInput: document.getElementById('fill-input'),
+    parentModal: document.getElementById('parent-modal'),
+    parentForm: document.getElementById('parent-form'),
+    parentCodeInput: document.getElementById('parent-code-input'),
+    parentCodeError: document.getElementById('parent-code-error'),
+    btnParentCancel: document.getElementById('btn-parent-cancel'),
     pauseOverlay: document.getElementById('pause-overlay'),
     btnResume: document.getElementById('btn-resume'),
     selectionHint: document.getElementById('selection-hint'),
@@ -62,16 +74,20 @@
 
   const state = {
     sets: [],
+    books: [],
+    activeModule: 'bilsem',
     currentSet: null,
     currentIndex: 0,
     selectedOption: null,
-    answers: [], // array of number | null
+    fillValue: '',
+    answers: [], // array of number | string | null
     timePerQuestion: 60,
     timeLeft: 60,
     elapsedSeconds: 0,
     timerId: null,
     isPaused: false,
-    reviewFilter: 'all' // 'all' | 'mistakes'
+    reviewFilter: 'all', // 'all' | 'mistakes'
+    pendingUnlockAction: null
   };
 
   // --- Navigation ---
@@ -83,23 +99,31 @@
   }
 
   // --- Data Loading ---
+  async function fetchSetCollection(indexUrl) {
+    const res = await fetch(indexUrl, { cache: 'no-cache' });
+    if (!res.ok) return [];
+    const indexData = await res.json();
+    const entries = Array.isArray(indexData) ? indexData : (indexData.sets || []);
+
+    return Promise.all(
+      entries.map(async (entry) => {
+        const filePath = typeof entry === 'string' ? entry : entry.file;
+        const setRes = await fetch(`./${filePath}`, { cache: 'no-cache' });
+        if (!setRes.ok) throw new Error(`${filePath} okunamadı`);
+        return setRes.json();
+      })
+    );
+  }
+
   async function loadSets() {
     try {
-      const res = await fetch('./data/index.json', { cache: 'no-cache' });
-      if (!res.ok) throw new Error('index.json okunamadı');
-      const indexData = await res.json();
-      const entries = Array.isArray(indexData) ? indexData : (indexData.sets || []);
+      const [bilsemSets, bookSets] = await Promise.all([
+        fetchSetCollection('./data/index.json'),
+        fetchSetCollection('./data/books/index.json').catch(() => [])
+      ]);
 
-      const loadedSets = await Promise.all(
-        entries.map(async (entry) => {
-          const filePath = typeof entry === 'string' ? entry : entry.file;
-          const setRes = await fetch(`./${filePath}`, { cache: 'no-cache' });
-          if (!setRes.ok) throw new Error(`${filePath} okunamadı`);
-          return setRes.json();
-        })
-      );
-
-      state.sets = loadedSets;
+      state.sets = bilsemSets;
+      state.books = bookSets;
       renderSetsList();
       renderStats();
     } catch (err) {
@@ -113,17 +137,34 @@
   }
 
   function renderSetsList() {
-    if (!state.sets.length) {
-      els.setsList.innerHTML = '<div class="loading-state">Henüz deneme seti eklenmemiş.</div>';
+    renderSetCards(
+      els.setsList,
+      state.sets,
+      'Henüz deneme seti eklenmemiş.',
+      'Denemeye Başla'
+    );
+    renderSetCards(
+      els.booksList,
+      state.books,
+      'Henüz kitap testi eklenmemiş. İlk kitap tarandığında burada görünecek!',
+      'Testi Başlat'
+    );
+  }
+
+  function renderSetCards(container, list, emptyMsg, startLabel) {
+    if (!list.length) {
+      container.innerHTML = `<div class="loading-state">${escapeHtml(emptyMsg)}</div>`;
       return;
     }
 
     const history = loadHistory();
-    els.setsList.innerHTML = '';
-    state.sets.forEach((set) => {
+    container.innerHTML = '';
+    list.forEach((set) => {
       const qCount = Array.isArray(set.questions) ? set.questions.length : 0;
-      const timeSec = Number(set.timePerQuestion) || 60;
+      const hasLimit = set.timePerQuestion !== 0;
+      const timeSec = hasLimit ? (Number(set.timePerQuestion) || 60) : 0;
       const lastAttempt = history.find((item) => item.setId === set.id);
+      const isCompleted = Boolean(lastAttempt);
 
       const card = document.createElement('article');
       card.className = 'set-card';
@@ -132,16 +173,42 @@
           <h3>${escapeHtml(set.title || set.id)}</h3>
           <div class="set-meta">
             <span class="meta-pill">📝 ${qCount} Soru</span>
-            <span class="meta-pill">⏱️ Soru Başı ${timeSec} sn</span>
+            <span class="meta-pill">${hasLimit ? `⏱️ Soru Başı ${timeSec} sn` : '📖 Süresiz'}</span>
             ${lastAttempt ? `<span class="meta-pill meta-done">✅ Son: ${lastAttempt.correct}/${lastAttempt.total} (%${lastAttempt.percent}) • ${formatDuration(lastAttempt.durationSeconds)}</span>` : ''}
           </div>
         </div>
-        <button type="button" class="btn btn-primary btn-lg">Denemeye Başla</button>
+        <button type="button" class="btn ${isCompleted ? 'btn-outline' : 'btn-primary'} btn-lg">
+          ${isCompleted ? '🔒 Tekrar Çöz (Ebeveyn)' : startLabel}
+        </button>
       `;
 
-      card.querySelector('button').addEventListener('click', () => startExam(set));
-      els.setsList.appendChild(card);
+      card.querySelector('button').addEventListener('click', () => tryStartSet(set));
+      container.appendChild(card);
     });
+  }
+
+  function tryStartSet(set) {
+    if (!set) return;
+    const history = loadHistory();
+    const alreadyDone = history.some((item) => item.setId === set.id);
+    if (alreadyDone) {
+      openParentModal(() => startExam(set));
+    } else {
+      startExam(set);
+    }
+  }
+
+  function openParentModal(onUnlock) {
+    state.pendingUnlockAction = onUnlock;
+    els.parentCodeInput.value = '';
+    els.parentCodeError.classList.add('hidden');
+    els.parentModal.classList.remove('hidden');
+    window.setTimeout(() => els.parentCodeInput.focus(), 50);
+  }
+
+  function closeParentModal() {
+    state.pendingUnlockAction = null;
+    els.parentModal.classList.add('hidden');
   }
 
   // --- Exam Flow ---
@@ -152,22 +219,36 @@
     state.currentSet = set;
     state.currentIndex = 0;
     state.selectedOption = null;
+    state.fillValue = '';
     state.answers = [];
-    state.timePerQuestion = Number(set.timePerQuestion) || 60;
+    state.timePerQuestion = set.timePerQuestion === 0 ? 0 : (Number(set.timePerQuestion) || 60);
     state.elapsedSeconds = 0;
     state.isPaused = false;
     updatePauseUI();
+
+    if (els.timerWrapper) {
+      els.timerWrapper.classList.toggle('hidden', state.timePerQuestion === 0);
+    }
 
     els.examSetTitle.textContent = set.title || set.id;
     showScreen('exam');
     renderQuestion();
   }
 
+  function getQuestionOptions(q) {
+    if (q.type === 'tf' && (!q.options || !q.options.length)) {
+      return ['Doğru', 'Yanlış'];
+    }
+    return q.options || [];
+  }
+
   function renderQuestion() {
     const q = state.currentSet.questions[state.currentIndex];
     const total = state.currentSet.questions.length;
+    const isTextFill = q.type === 'fill' && (!q.options || !q.options.length);
 
     state.selectedOption = null;
+    state.fillValue = '';
     els.questionCounter.textContent = `Soru ${state.currentIndex + 1} / ${total}`;
     els.questionCategory.textContent = q.category || 'Genel';
     els.questionText.textContent = q.question || '';
@@ -175,24 +256,35 @@
     renderMedia(els.questionMedia, q.image);
 
     els.optionsList.innerHTML = '';
-    (q.options || []).forEach((optText, idx) => {
-      const btn = document.createElement('button');
-      btn.type = 'button';
-      btn.className = 'option-btn';
-      btn.setAttribute('role', 'radio');
-      btn.setAttribute('aria-checked', 'false');
-      btn.innerHTML = `
-        <span class="option-letter">${OPTION_LETTERS[idx] || idx + 1}</span>
-        <span class="option-text">${escapeHtml(String(optText))}</span>
-      `;
-      btn.addEventListener('click', () => selectOption(idx));
-      els.optionsList.appendChild(btn);
-    });
+    if (isTextFill) {
+      els.optionsList.classList.add('hidden');
+      els.fillBox.classList.remove('hidden');
+      els.fillInput.value = '';
+      els.selectionHint.textContent = 'Boşluğa gelecek kelimeyi yazdıktan sonra butona bas.';
+      window.setTimeout(() => els.fillInput.focus(), 50);
+    } else {
+      els.fillBox.classList.add('hidden');
+      els.optionsList.classList.remove('hidden');
+      const opts = getQuestionOptions(q);
+      opts.forEach((optText, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'option-btn';
+        btn.setAttribute('role', 'radio');
+        btn.setAttribute('aria-checked', 'false');
+        btn.innerHTML = `
+          <span class="option-letter">${OPTION_LETTERS[idx] || idx + 1}</span>
+          <span class="option-text">${escapeHtml(String(optText))}</span>
+        `;
+        btn.addEventListener('click', () => selectOption(idx));
+        els.optionsList.appendChild(btn);
+      });
+      els.selectionHint.textContent = 'Bir şık seçtikten sonra aşağıdaki butona bas.';
+    }
 
     const isLast = state.currentIndex === total - 1;
     els.btnNext.textContent = isLast ? 'Denemeyi Bitir ✓' : 'Sonraki Soru →';
     els.btnNext.disabled = true;
-    els.selectionHint.textContent = 'Bir şık seçtikten sonra aşağıdaki butona bas.';
 
     startTimer();
   }
@@ -227,6 +319,13 @@
   // --- Timer ---
   function startTimer() {
     stopTimer();
+    if (state.timePerQuestion === 0) {
+      state.timerId = window.setInterval(() => {
+        if (!state.isPaused) state.elapsedSeconds += 1;
+      }, 1000);
+      return;
+    }
+
     state.timeLeft = state.timePerQuestion;
     updateTimerUI();
 
@@ -278,6 +377,28 @@
     els.pauseOverlay.classList.toggle('hidden', !state.isPaused);
   }
 
+  function normalizeText(val) {
+    return String(val || '').trim().toLocaleLowerCase('tr-TR');
+  }
+
+  function isAnswerBlank(q, ans) {
+    if (ans === null || ans === undefined) return true;
+    if (typeof ans === 'string') return ans.trim() === '';
+    return false;
+  }
+
+  function isQuestionCorrect(q, ans) {
+    if (isAnswerBlank(q, ans)) return false;
+    if (q.type === 'fill' && (!q.options || !q.options.length)) {
+      const userNorm = normalizeText(ans);
+      if (Array.isArray(q.acceptedAnswers)) {
+        return q.acceptedAnswers.some((a) => normalizeText(a) === userNorm);
+      }
+      return userNorm === normalizeText(q.answerText);
+    }
+    return ans === q.answerIndex;
+  }
+
   // --- Results & Review ---
   function finishExam() {
     stopTimer();
@@ -293,9 +414,9 @@
       categoryStats[cat].total += 1;
 
       const ans = state.answers[idx];
-      if (ans === null || ans === undefined) {
+      if (isAnswerBlank(q, ans)) {
         blank += 1;
-      } else if (ans === q.answerIndex) {
+      } else if (isQuestionCorrect(q, ans)) {
         correct += 1;
         categoryStats[cat].correct += 1;
       } else {
@@ -356,7 +477,7 @@
       .map((q, idx) => ({ q, idx, userAns: state.answers[idx] }))
       .filter(({ q, userAns }) => {
         if (state.reviewFilter === 'all') return true;
-        return userAns !== q.answerIndex;
+        return !isQuestionCorrect(q, userAns);
       });
 
     if (!items.length) {
@@ -369,16 +490,20 @@
     }
 
     items.forEach(({ q, idx, userAns }) => {
-      const isBlank = userAns === null || userAns === undefined;
-      const isCorrect = !isBlank && userAns === q.answerIndex;
+      const isBlank = isAnswerBlank(q, userAns);
+      const isCorrect = !isBlank && isQuestionCorrect(q, userAns);
+      const isTextFill = q.type === 'fill' && (!q.options || !q.options.length);
+      const opts = getQuestionOptions(q);
 
       const statusClass = isCorrect ? 'correct' : (isBlank ? 'blank' : 'wrong');
       const statusText = isCorrect ? 'Doğru' : (isBlank ? 'Boş' : 'Yanlış');
 
       const userLabel = isBlank
         ? 'Boş bırakıldı'
-        : `${OPTION_LETTERS[userAns]}) ${q.options[userAns]}`;
-      const correctLabel = `${OPTION_LETTERS[q.answerIndex]}) ${q.options[q.answerIndex]}`;
+        : (isTextFill ? String(userAns) : `${OPTION_LETTERS[userAns]}) ${opts[userAns]}`);
+      const correctLabel = isTextFill
+        ? String(q.answerText || '')
+        : `${OPTION_LETTERS[q.answerIndex]}) ${opts[q.answerIndex]}`;
 
       const card = document.createElement('article');
       card.className = `review-card status-${statusClass}`;
@@ -674,9 +799,59 @@
   }
 
   // --- Event Listeners ---
+  function switchModule(mod) {
+    state.activeModule = mod;
+    const isBilsem = mod === 'bilsem';
+    els.tabBilsem.classList.toggle('active', isBilsem);
+    els.tabBilsem.setAttribute('aria-selected', String(isBilsem));
+    els.tabBooks.classList.toggle('active', !isBilsem);
+    els.tabBooks.setAttribute('aria-selected', String(!isBilsem));
+    els.setsList.classList.toggle('hidden', !isBilsem);
+    els.booksList.classList.toggle('hidden', isBilsem);
+  }
+
+  if (els.tabBilsem) els.tabBilsem.addEventListener('click', () => switchModule('bilsem'));
+  if (els.tabBooks) els.tabBooks.addEventListener('click', () => switchModule('books'));
+
+  if (els.fillInput) {
+    els.fillInput.addEventListener('input', () => {
+      state.fillValue = els.fillInput.value;
+      const hasVal = state.fillValue.trim().length > 0;
+      els.btnNext.disabled = !hasVal;
+      els.selectionHint.textContent = hasVal
+        ? 'Cevabın hazır! Devam etmek için butona basabilirsin.'
+        : 'Boşluğa gelecek kelimeyi yazdıktan sonra butona bas.';
+    });
+  }
+
+  if (els.parentForm) {
+    els.parentForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      if (els.parentCodeInput.value.trim() === PARENT_CODE) {
+        const action = state.pendingUnlockAction;
+        closeParentModal();
+        if (typeof action === 'function') action();
+      } else {
+        els.parentCodeError.classList.remove('hidden');
+        els.parentCodeInput.select();
+      }
+    });
+  }
+
+  if (els.btnParentCancel) {
+    els.btnParentCancel.addEventListener('click', closeParentModal);
+  }
+
   els.btnNext.addEventListener('click', () => {
-    if (state.selectedOption === null) return;
-    commitAnswer(state.selectedOption);
+    const q = state.currentSet.questions[state.currentIndex];
+    const isTextFill = q && q.type === 'fill' && (!q.options || !q.options.length);
+    if (isTextFill) {
+      if (!state.fillValue.trim()) return;
+      commitAnswer(state.fillValue.trim());
+    } else {
+      if (state.selectedOption === null) return;
+      commitAnswer(state.selectedOption);
+    }
   });
 
   els.btnPause.addEventListener('click', () => togglePause());
@@ -689,7 +864,7 @@
 
   els.btnHome.addEventListener('click', () => showScreen('home'));
   els.btnRetry.addEventListener('click', () => {
-    if (state.currentSet) startExam(state.currentSet);
+    if (state.currentSet) tryStartSet(state.currentSet);
   });
 
   els.filterAll.addEventListener('click', () => {

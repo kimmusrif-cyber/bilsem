@@ -34,12 +34,22 @@
         </div>
       </header>
 
-      <section class="sets-section" aria-label="Deneme Setleri">
-        <div class="section-header">
-          <h2>Deneme Setleri</h2>
+      <section class="sets-section" aria-label="Deneme ve Kitap Testleri">
+        <div class="module-tabs" role="tablist" aria-label="Modül Seçimi">
+          <button type="button" id="tab-bilsem" class="module-tab active" role="tab" aria-selected="true">
+            🧠 BİLSEM Denemeleri
+          </button>
+          <button type="button" id="tab-books" class="module-tab" role="tab" aria-selected="false">
+            📚 Kitap Okuma Testleri
+          </button>
         </div>
+
         <div id="sets-list" class="sets-grid">
           <div class="loading-state">Deneme setleri yükleniyor...</div>
+        </div>
+
+        <div id="books-list" class="sets-grid hidden">
+          <div class="loading-state">Kitap testleri yükleniyor...</div>
         </div>
       </section>
     </section>
@@ -147,6 +157,10 @@
           <p id="question-text" class="question-text"></p>
 
           <div id="options-list" class="options-grid" role="radiogroup" aria-label="Cevap Seçenekleri"></div>
+
+          <div id="fill-box" class="fill-box hidden">
+            <input type="text" id="fill-input" class="fill-input" placeholder="Cevabını buraya yaz..." autocomplete="off">
+          </div>
         </article>
 
         <div id="pause-overlay" class="pause-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
@@ -220,6 +234,23 @@
       </section>
     </section>
   </main>
+
+  <!-- EBEVEYN KODU MODALI -->
+  <div id="parent-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="parent-modal-title">
+    <div class="modal-card">
+      <div class="modal-emoji" aria-hidden="true">🔒</div>
+      <h2 id="parent-modal-title">Ebeveyn Onayı Gerekli</h2>
+      <p class="modal-desc">Bu test daha önce tamamlandı. Tekrar çözmek için ebeveyn kodunu girin.</p>
+      <form id="parent-form" class="modal-form">
+        <input type="password" id="parent-code-input" class="modal-input" placeholder="Ebeveyn kodu..." autocomplete="off" required>
+        <p id="parent-code-error" class="modal-error hidden">Hatalı kod! Lütfen tekrar deneyin.</p>
+        <div class="modal-actions">
+          <button type="button" id="btn-parent-cancel" class="btn btn-outline btn-sm">İptal</button>
+          <button type="submit" class="btn btn-primary btn-sm">Onayla ve Başla</button>
+        </div>
+      </form>
+    </div>
+  </div>
 
   <script src="./app.js"></script>
 </body>
