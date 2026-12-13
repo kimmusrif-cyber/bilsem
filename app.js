@@ -2,6 +2,7 @@
   'use strict';
 
   const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
+  const HISTORY_KEY = 'gunes_bilsem_history_v1';
 
   const screens = {
     home: document.getElementById('screen-home'),
@@ -34,6 +35,14 @@
     statWrong: document.getElementById('stat-wrong'),
     statBlank: document.getElementById('stat-blank'),
     statPercent: document.getElementById('stat-percent'),
+    statDuration: document.getElementById('stat-duration'),
+    statAvgTime: document.getElementById('stat-avg-time'),
+    statsSection: document.getElementById('stats-section'),
+    btnClearHistory: document.getElementById('btn-clear-history'),
+    overviewCount: document.getElementById('overview-count'),
+    overviewAvg: document.getElementById('overview-avg'),
+    overviewTime: document.getElementById('overview-time'),
+    historyList: document.getElementById('history-list'),
     btnHome: document.getElementById('btn-home'),
     btnRetry: document.getElementById('btn-retry'),
     filterAll: document.getElementById('filter-all'),
@@ -50,6 +59,7 @@
     answers: [], // array of number | null
     timePerQuestion: 60,
     timeLeft: 60,
+    elapsedSeconds: 0,
     timerId: null,
     isPaused: false,
     reviewFilter: 'all' // 'all' | 'mistakes'
@@ -82,6 +92,7 @@
 
       state.sets = loadedSets;
       renderSetsList();
+      renderStats();
     } catch (err) {
       els.setsList.innerHTML = `
         <div class="error-state">
@@ -98,10 +109,12 @@
       return;
     }
 
+    const history = loadHistory();
     els.setsList.innerHTML = '';
     state.sets.forEach((set) => {
       const qCount = Array.isArray(set.questions) ? set.questions.length : 0;
       const timeSec = Number(set.timePerQuestion) || 60;
+      const lastAttempt = history.find((item) => item.setId === set.id);
 
       const card = document.createElement('article');
       card.className = 'set-card';
@@ -111,6 +124,7 @@
           <div class="set-meta">
             <span class="meta-pill">📝 ${qCount} Soru</span>
             <span class="meta-pill">⏱️ Soru Başı ${timeSec} sn</span>
+            ${lastAttempt ? `<span class="meta-pill meta-done">✅ Son: ${lastAttempt.correct}/${lastAttempt.total} (%${lastAttempt.percent}) • ${formatDuration(lastAttempt.durationSeconds)}</span>` : ''}
           </div>
         </div>
         <button type="button" class="btn btn-primary btn-lg">Denemeye Başla</button>
@@ -131,6 +145,7 @@
     state.selectedOption = null;
     state.answers = [];
     state.timePerQuestion = Number(set.timePerQuestion) || 60;
+    state.elapsedSeconds = 0;
     state.isPaused = false;
     updatePauseUI();
 
@@ -209,6 +224,7 @@
     state.timerId = window.setInterval(() => {
       if (state.isPaused) return;
       state.timeLeft -= 1;
+      state.elapsedSeconds += 1;
       updateTimerUI();
 
       if (state.timeLeft <= 0) {
@@ -274,12 +290,31 @@
 
     const total = questions.length;
     const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
+    const duration = state.elapsedSeconds;
+    const avgPerQ = total > 0 ? Math.round(duration / total) : 0;
 
     els.statCorrect.textContent = String(correct);
     els.statWrong.textContent = String(wrong);
     els.statBlank.textContent = String(blank);
     els.statPercent.textContent = `%${percent}`;
+    els.statDuration.textContent = formatDuration(duration);
+    els.statAvgTime.textContent = `${avgPerQ} sn`;
     els.resultSubtitle.textContent = `${state.currentSet.title} tamamlandı (${total} soru).`;
+
+    saveHistoryEntry({
+      setId: state.currentSet.id,
+      setTitle: state.currentSet.title || state.currentSet.id,
+      date: new Date().toISOString(),
+      total,
+      correct,
+      wrong,
+      blank,
+      percent,
+      durationSeconds: duration
+    });
+
+    renderSetsList();
+    renderStats();
 
     state.reviewFilter = 'all';
     updateFilterUI();
@@ -389,6 +424,85 @@
       .replaceAll("'", '&#39;');
   }
 
+  function formatDuration(totalSec) {
+    const sec = Math.max(0, Math.round(Number(totalSec) || 0));
+    const mins = Math.floor(sec / 60);
+    const rem = sec % 60;
+    if (mins === 0) return `${rem} sn`;
+    if (rem === 0) return `${mins} dk`;
+    return `${mins} dk ${rem} sn`;
+  }
+
+  function formatDateShort(isoStr) {
+    try {
+      const d = new Date(isoStr);
+      return d.toLocaleString('tr-TR', {
+        day: '2-digit',
+        month: 'short',
+        hour: '2-digit',
+        minute: '2-digit'
+      });
+    } catch {
+      return '';
+    }
+  }
+
+  // --- History / Stats ---
+  function loadHistory() {
+    try {
+      const raw = window.localStorage.getItem(HISTORY_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? parsed : [];
+    } catch {
+      return [];
+    }
+  }
+
+  function saveHistoryEntry(entry) {
+    try {
+      const history = loadHistory();
+      history.unshift(entry);
+      window.localStorage.setItem(HISTORY_KEY, JSON.stringify(history.slice(0, 50)));
+    } catch {
+      // ignore storage errors
+    }
+  }
+
+  function renderStats() {
+    const history = loadHistory();
+    if (!history.length) {
+      els.statsSection.classList.add('hidden');
+      return;
+    }
+
+    els.statsSection.classList.remove('hidden');
+    const count = history.length;
+    const avgPercent = Math.round(history.reduce((sum, h) => sum + (Number(h.percent) || 0), 0) / count);
+    const avgDuration = Math.round(history.reduce((sum, h) => sum + (Number(h.durationSeconds) || 0), 0) / count);
+
+    els.overviewCount.textContent = String(count);
+    els.overviewAvg.textContent = `%${avgPercent}`;
+    els.overviewTime.textContent = formatDuration(avgDuration);
+
+    els.historyList.innerHTML = '';
+    history.slice(0, 15).forEach((item) => {
+      const row = document.createElement('article');
+      row.className = 'history-item';
+      row.innerHTML = `
+        <div class="history-main">
+          <h4>${escapeHtml(item.setTitle || item.setId)}</h4>
+          <span class="history-date">${escapeHtml(formatDateShort(item.date))}</span>
+        </div>
+        <div class="history-badges">
+          <span class="history-chip detail">${item.correct}D / ${item.wrong}Y / ${item.blank}B</span>
+          <span class="history-chip score">%${item.percent}</span>
+          <span class="history-chip time">⏱️ ${formatDuration(item.durationSeconds)}</span>
+        </div>
+      `;
+      els.historyList.appendChild(row);
+    });
+  }
+
   // --- Confetti ---
   function launchConfetti() {
     const canvas = els.confettiCanvas;
@@ -475,6 +589,19 @@
     updateFilterUI();
     renderReviewList();
   });
+
+  if (els.btnClearHistory) {
+    els.btnClearHistory.addEventListener('click', () => {
+      if (!window.confirm('Güneş\'in kayıtlı deneme istatistiklerini temizlemek istiyor musunuz?')) return;
+      try {
+        window.localStorage.removeItem(HISTORY_KEY);
+      } catch {
+        // ignore
+      }
+      renderSetsList();
+      renderStats();
+    });
+  }
 
   // --- Service Worker ---
   if ('serviceWorker' in navigator) {

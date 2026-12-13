@@ -37,6 +37,28 @@
           <div class="loading-state">Deneme setleri yükleniyor...</div>
         </div>
       </section>
+
+      <section id="stats-section" class="stats-section hidden" aria-label="Güneş'in İstatistikleri">
+        <div class="section-header stats-header">
+          <h2>Güneş'in İstatistikleri</h2>
+          <button type="button" id="btn-clear-history" class="btn btn-ghost btn-sm">Geçmişi Temizle</button>
+        </div>
+        <div class="stats-overview">
+          <div class="stat-mini-card">
+            <span class="stat-mini-value" id="overview-count">0</span>
+            <span class="stat-mini-label">Çözülen Deneme</span>
+          </div>
+          <div class="stat-mini-card">
+            <span class="stat-mini-value" id="overview-avg">%0</span>
+            <span class="stat-mini-label">Ortalama Başarı</span>
+          </div>
+          <div class="stat-mini-card">
+            <span class="stat-mini-value" id="overview-time">0 dk</span>
+            <span class="stat-mini-label">Ortalama Süre</span>
+          </div>
+        </div>
+        <div id="history-list" class="history-list"></div>
+      </section>
     </section>
 
     <!-- 2. SINAV EKRANI -->
@@ -121,6 +143,11 @@
           <span class="summary-value" id="stat-percent">%0</span>
           <span class="summary-label">Başarı</span>
         </div>
+      </div>
+
+      <div class="result-time-bar">
+        <span class="time-pill">⏱️ Toplam Süre: <strong id="stat-duration">0 sn</strong></span>
+        <span class="time-pill">⚡ Soru Başı Ort.: <strong id="stat-avg-time">0 sn</strong></span>
       </div>
 
       <div class="result-actions">
