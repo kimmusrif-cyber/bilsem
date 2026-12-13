@@ -1,3 +1,16 @@
 {
-  "sets": []
+  "sets": [
+    {
+      "id": "book-01",
+      "file": "data/books/book-01.json"
+    },
+    {
+      "id": "book-02",
+      "file": "data/books/book-02.json"
+    },
+    {
+      "id": "book-03",
+      "file": "data/books/book-03.json"
+    }
+  ]
 }

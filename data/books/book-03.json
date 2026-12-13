@@ -1,0 +1,252 @@
+{
+  "id": "book-03",
+  "title": "Kırkayak ve Foşurlar - Test 3 (Sayfa 35-48)",
+  "timePerQuestion": 0,
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak ertesi sabah kimin gürültüsüyle uyandı?",
+      "image": null,
+      "options": [
+        "Yolda korna çalan arabaların",
+        "Yuvasında temizlik yapan komşusu sincabın",
+        "Sabah şarkı söyleyen kuşların",
+        "Su birikintisinde zıplayan çocukların"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 36'da 'Komşusu sincabın gürültüsüne uyanmıştı' yazıyor."
+    },
+    {
+      "id": 2,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Sincap kış boyunca yediği '........' kabuklarını aşağı fırlatıyordu ve bunlardan biri kırkayağın kafasına düştü. (Tek kelime yaz)",
+      "image": null,
+      "answerText": "fındık",
+      "acceptedAnswers": ["fındık", "fındıkların"],
+      "explanation": "Sayfa 36'da sincabın kış boyunca yediği fındıkların kabuklarını aşağı fırlattığı yazıyor."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak topladığı fındık kabuklarının sivri uçlarını ne yardımıyla törpüleyip parlattı?",
+      "image": null,
+      "options": ["Kuru bir dal", "Sert bir taş", "Çınar yaprağı", "Ağaç kabuğu"],
+      "answerIndex": 1,
+      "explanation": "Sayfa 39'da 'Sivri uçlarını taş yardımıyla törpüledi biraz parlattı' deniyor."
+    },
+    {
+      "id": 4,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak fındık kabuklarını gökkuşağının renklerine boyamak istemiş ve bulduğu çiçeklerle hepsini boyamıştır.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 39'da 'Ahh keşke biraz da boya olsaydı. Her birini gökkuşağının renklerine boyardı' diyerek boyası olmadığı için boyayamadığı anlatılıyor."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak fındık kabuklarının içi yumuşacık, kuru ve sıcak olsun diye içlerine ne tıkıştırdı?",
+      "image": null,
+      "options": ["Kuş tüyleri", "Bulduğu tüm otları", "Küçük pamuk parçaları", "Kuru çınar yaprakları"],
+      "answerIndex": 1,
+      "explanation": "Sayfa 39'da 'Bulduğu tüm otları kabukların içine tıkıştırdı' yazıyor."
+    },
+    {
+      "id": 6,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak fındık kabuklarının adım atınca ayağından fırlamasını önlemek için ağaçlardan sarkan '........' kabuklara dolayarak bağcıklar yaptı.",
+      "image": null,
+      "answerText": "sarmaşıkları",
+      "acceptedAnswers": ["sarmaşıkları", "sarmaşık", "sarmaşıklar"],
+      "explanation": "Sayfa 39'da 'Birkaç sarmaşıkları fındık kabuklarına dolayarak bağcıklar yapar ayağından çıkmasını önleyebilirdi' yazıyor."
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Yirmi iki tane fındık kabuğu ayakkabı yapmak kırkayağın ne kadar zamanını aldı?",
+      "image": null,
+      "options": [
+        "Yarım gününü",
+        "Tam bir haftasını",
+        "Bir iki gününü (bitirdiğinde ikinci günün gece yarısı olmuştu)",
+        "Sadece birkaç saatini"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sayfa 40'ta 'Bu uzun bir zamanını hatta bir iki gününü aldı... Bitirdiğinde saat ikinci günün gece yarısı olmuştu' deniyor."
+    },
+    {
+      "id": 8,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak sabah güneşin ilk ışıkları görünür görünmez 22 ayağına fındık kabuklarını takıp bağlamaya başlamış, işini bitirdiğinde güneş tam tepedeydi.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 41-42'de güneşin ilk ışıklarıyla bağlamaya başladığı ve işini bitirdiğinde güneşin tam tepede olduğu yazıyor."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak yeni fındık kabuğu foşurlarıyla kalabalık sokağa indiğinde ilk kimin peşine takıldı?",
+      "image": null,
+      "options": [
+        "Kırmızı foşurlu kadının",
+        "Sarı foşurlu minik çocuk ve annesinin",
+        "Sopaya yaslanan yaşlı adamın",
+        "Tekerlekli foşurlu çocuğun"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 43'te 'Sarı foşurlu minik çocuk da kalabalığın arasındaydı. Kırkayak heyecanla küçük çocuk ve annesinin peşine takıldı' yazıyor."
+    },
+    {
+      "id": 10,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak sarı foşurlu çocuğun ardından suyun içine atladığında yeni foşurlarının su geçirdiğini görünce üzüldü.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 43'te 'Hatta foşurların ıslanmadığını fark edince geri dönüp suyun içinde birkaç defa daha zıpladı' deniyor."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Karşıdan gelen yaşlı adam elinde neye yaslanmış iki büklüm yürüyordu?",
+      "image": null,
+      "options": [
+        "Bir şemsiyeye",
+        "Sımsıkı tuttuğu bir sopaya",
+        "Pazar arabasına",
+        "Bisiklet gidonuna"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 44'te 'Elinde sımsıkı tuttuğu bir sopaya yaslanmış iki büklümdü' yazıyor."
+    },
+    {
+      "id": 12,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak yaşlı adam gibi iki büklüm olamadığı için '........' kıvrım yürüyordu.",
+      "image": null,
+      "answerText": "kıvrım",
+      "acceptedAnswers": ["kıvrım", "kıvrım kıvrım"],
+      "explanation": "Sayfa 44'te 'Ama iki büklüm olamıyor, kıvrım kıvrım yürüyordu' ifadesi geçiyor."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Sekerek yürüyen ve şarkı söyleyen küçük kızın kıyafetleri nasıldı?",
+      "image": null,
+      "options": [
+        "Sarı yağmurluğu, mavi foşurları vardı",
+        "Kırmızı yağmurluğu, kırmızı foşurları, çanta ve şapkası vardı",
+        "Yeşil paltosu ve beyaz çizmeleri vardı",
+        "Mor şemsiyesi ve turuncu foşurları vardı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 44'te 'Kırmızı yağmurluğu, kırmızı foşurları, çanta ve şapkasıyla çok güzel görünüyordu' deniyor."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak küçük kızın ardından giderken neyi mırıldanıp sekerek yürümeye çalıştı?",
+      "image": null,
+      "options": [
+        "En iyi bildiği orman şarkısını",
+        "Yağmur tekerlemesini",
+        "Sincabın söylediği ninniyi",
+        "Kütüphanedeki renk şiirini"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sayfa 44'te 'Kırkayak da hemen en iyi bildiği orman şarkısını mırıldandı' yazıyor."
+    },
+    {
+      "id": 15,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak küçük kız gibi sekerek yürümeye çalıştığında bunu kolayca başardı.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 44'te 'Fakat her defasında ayakları birbirine dolanıyordu' yazıyor."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Gün sonunda yanından hızla geçip kırkayağın kafasını karıştıran çocuğun ayaklarındaki foşurlar nasıldı?",
+      "image": null,
+      "options": [
+        "Işıklı ve müzikliydi",
+        "Tekerlekli ve çok hızlıydı",
+        "Yaylı ve çok yüksekti",
+        "Kanatlı ve tüylüydü"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 47'de 'Ayaklarındaki foşurlar tekerlekli ve çok hızlıydı' yazıyor."
+    },
+    {
+      "id": 17,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Hikâyenin en sonunda kırkayak topladığı yuvarlak '........' ile uçan foşurlar yapmaya karar verdi.",
+      "image": null,
+      "answerText": "taşlarla",
+      "acceptedAnswers": ["taşlarla", "taş", "taşlar"],
+      "explanation": "Sayfa 48'de 'Şimdi de topladığı yuvarlak taşlarla uçan foşurlar yapacaktı' deniyor."
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak tekerlekli foşurlu çocuğu görünce insanlar hakkında ne düşündü?",
+      "image": null,
+      "options": [
+        "İnsanların çok gürültücü olduğunu",
+        "İnsanların fazlaca akıllı olduğunu, sürekli yeni şeyler bulup geliştirdiklerini",
+        "İnsanların neden hiç uyumadığını",
+        "İnsanların sadece yağmurda dışarı çıktığını"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 47'de 'Şu insanlar fazlaca akıllıydı. Sürekli yeni bir şeyler buluyor, yetinmeyip bulduklarını daha çok geliştiriyorlardı' yazıyor."
+    },
+    {
+      "id": 19,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak gün boyunca yürüyüp su birikintilerinde zıpladıktan sonra yirmi iki ayağının tamamı kuru ve sıcaktı.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 46'da 'Yirmi iki ayağının tamamı kuru ve sıcaktı' yazıyor."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak fındık kabuklarından foşur yaparken sarmaşıkları bağcık yapmadan önce adım attığında ne oluyordu?",
+      "image": null,
+      "options": [
+        "Kabuklar ortadan ikiye kırılıyordu",
+        "Adım atınca ayağından çıkıyor, uzaklara fırlıyordu",
+        "Otlar kabukların içinden dökülüyordu",
+        "Kabuklar yerdeki taşlara yapışıyordu"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 39'da 'adım atınca ayağından çıkıyor uzaklara fırlıyordu' diye anlatılıyor."
+    }
+  ]
+}

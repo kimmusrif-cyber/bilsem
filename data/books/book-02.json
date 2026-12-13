@@ -1,0 +1,257 @@
+{
+  "id": "book-02",
+  "title": "Kırkayak ve Foşurlar - Test 2 (Sayfa 19-34)",
+  "timePerQuestion": 0,
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak karnını doyurmak için çürük tahtanın yanına ulaştığında, daha önce tahtayı tekmeleyen çocuk ne yapıyordu?",
+      "image": null,
+      "options": [
+        "Su birikintilerinde zıplıyordu",
+        "Kuşların peşinde koşuyordu",
+        "Bankta oturup yemek yiyordu",
+        "Topuyla oynuyordu"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 20'de çocuğun çürük tahtayı tekmelemeyi bırakıp kuşların peşinde koştuğu yazıyor."
+    },
+    {
+      "id": 2,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Tahtayı tekmeleyen çocuğun ayaklarındaki parlak foşurlar '........' renkti.",
+      "image": null,
+      "answerText": "turuncu",
+      "acceptedAnswers": ["turuncu"],
+      "explanation": "Sayfa 20'de 'Onun da ayaklarında parlak foşurlar vardı. Ama onunkiler turuncuydu' deniyor."
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak yıllar önce gökkuşağında yedi rengi yan yana gördükten ertesi gün renkleri öğrenmek için nereye gitmişti?",
+      "image": null,
+      "options": [
+        "Okul bahçesine",
+        "Şehirdeki büyük kütüphaneye",
+        "Ressamın atölyesine",
+        "Büyük büyükbabasının yuvasına"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 20'de ertesi gün şehirdeki büyük kütüphaneye gidip renklerle ilgili bulduğu tüm kitapları yalayıp yuttuğu anlatılıyor."
+    },
+    {
+      "id": 4,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak kırmızı foşurları incelemek için önce kadının oturduğu tahta banka, oradan da kırmızı foşurlara zıpladı.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 22'de önce kadının oturduğu tahta banka, oradan da kırmızı foşurlara zıpladığı yazıyor."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak kırmızı foşurun içine girdiğinde içini nasıl buldu?",
+      "image": null,
+      "options": [
+        "Sert, soğuk ve ıslak",
+        "Yumuşak, sıcak, tüylü, kuru ve biraz da kokulu",
+        "Kaygan, karanlık ve çok geniş",
+        "Küflü yapraklar gibi yumuşak ve nemli"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 24'te içinin yumuşak, sıcak, tüylü, kuru ve biraz da kokulu olduğu anlatılıyor."
+    },
+    {
+      "id": 6,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak kırmızı foşurun kaygan dış yüzeyinden düşmemek için yukarıdan sarkan '........' bir kumaş parçasına sıkıca sarıldı. (Rengi yaz)",
+      "image": null,
+      "answerText": "siyah",
+      "acceptedAnswers": ["siyah"],
+      "explanation": "Sayfa 24'te 'Düşmemek için yukarıdan sarkan siyah bir kumaş parçasına sıkıca sarıldı' deniyor."
+    },
+    {
+      "id": 7,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırmızı foşurlu kadın kırkayağı görünce gülümsedi ve onu yavaşça yere bıraktı.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 26'da kadının çok kaba olduğu, çığlık atıp zavallı kırkayağı çok uzağa fırlattığı yazıyor."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak kadının fırlatmasıyla havada uçarken önce tahta bankın kenarına, oradan da neye çarptı?",
+      "image": null,
+      "options": [
+        "Bir çınar ağacının dalına",
+        "Oyun oynayan bir çocuğun topuna",
+        "Çöp kutusunun kapağına",
+        "Geçen bir arabanın tekerine"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 28'de 'önce tahta bankın kenarına oradan da oyun oynayan bir çocuğun topuna çarptı' yazıyor."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak sudan çıkıp güneşin ısıttığı bir yaprağın üzerinde kurunurken, kendi foşurlarını yapma fikri gözüne neyin takılmasıyla geldi?",
+      "image": null,
+      "options": [
+        "Üzerinde dinlendiği minik kuru yaprağın",
+        "Ağaçtan düşen bir fındık kabuğunun",
+        "Yerdeki renkli bir şişe kapağının",
+        "Su birikintisindeki kendi yansımasının"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sayfa 29'da 'Gözüne üzerinde dinlendiği minik kuru yaprak takıldı' diye anlatılıyor."
+    },
+    {
+      "id": 10,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kitaba göre tüm kırkayakların ayak sayısı aynı değildir: bizim ufaklığın yirmi iki, kuzeninin ise '........' tane ayağı vardır. (Sayıyı yaz)",
+      "image": null,
+      "answerText": "yüz",
+      "acceptedAnswers": ["yüz", "100"],
+      "explanation": "Sayfa 30'da kuzeninin yüz tane, büyük büyükbabasının ise yüzden fazla ayağı olduğu anlatılıyor."
+    },
+    {
+      "id": 11,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Büyük büyükbabasının ayak sayısı kuzeninin ayak sayısından daha azdır.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 30'a göre kuzeninin yüz, büyük büyükbabasının ise yüzden fazla ayağı varmış."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak yirmi iki küçük yaprağı ayaklarına sarıp saplarını bağladığında bu iş ne kadar zamanını almıştı?",
+      "image": null,
+      "options": [
+        "Birkaç dakikasını",
+        "Yarım saatini",
+        "Tam bir gününü",
+        "Üç gecesini"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sayfa 31'de 'Bu tam bir gününü almıştı. İşini bitirdiğinde hava kararmış hatta hafif hafif yağmur atıştırmaya başlamıştı' deniyor."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak yaprak foşurlarıyla dışarı çıkıp yürümeye çalıştığında başına ne geldi?",
+      "image": null,
+      "options": [
+        "Çok hızlı koştu ve uçacak gibi oldu",
+        "Öndeki ayakları arkadakilere takıldı, yapraklar yırtılıp açıldı",
+        "Yapraklar ayağına yapıştı ve hiç çıkaramadı",
+        "Kuşlar yaprakları gaga ile çekiştirdi"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 33'te öndeki ayaklarının arkadakilere takıldığı, yaprakların yırtılıp açıldığı ve neredeyse tüm ayaklarının düğümlenip yumak olacağı anlatılıyor."
+    },
+    {
+      "id": 14,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Yaprak foşurları başarısız olunca kırkayak çok üzülüp bir daha asla foşur yapmamaya karar vermiştir.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 35'te 'Ama pes etmemişti. Sadece biraz daha düşünmesi gerekiyordu. Ertesi gün tekrar foşur yapmayı deneyecekti' yazıyor."
+    },
+    {
+      "id": 15,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak yaprak foşurlarını denemeden önce yaprakların '........' da sımsıkı bağlamıştı.",
+      "image": null,
+      "answerText": "saplarını",
+      "acceptedAnswers": ["saplarını", "sapını", "sap"],
+      "explanation": "Sayfa 31'de 'Topladığı yaprakları ayaklarına sardı. Saplarını da sımsıkı bağladı' yazıyor."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak o gece yatağına uzanıp uyuduğunda rüyasında aşağıdakilerden hangisini görmedi?",
+      "image": null,
+      "options": [
+        "Renk renk, model model foşurlar yaptığını",
+        "Yağmurlu günlerde su birikintilerinden zıplayıp geçtiğini",
+        "Uzak ülkelerden gelen kırkayakların önünde uzun bir kuyruk oluşturduğunu",
+        "Kunduzun kendisine bir sepet dolusu çürük tahta getirdiğini"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sayfa 35'teki rüyasında renk renk foşurlar gördüğü, su birikintilerinde zıpladığı ve diğer kırkayakların kapısında kuyruk oluşturduğu anlatılıyor; kunduzdan bahsedilmiyor."
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak kırmızı foşurlu kadını incelerken kendini neden kötü hissetti ve özür dilemek istedi?",
+      "image": null,
+      "options": [
+        "Foşuru çamurladığı için",
+        "Bir çift gözün kendisini izlediğini fark edince insanı rahatsız ettiğini düşündüğü için",
+        "Kadının çantasına düştüğü için",
+        "Kadının şemsiyesini kırdığı için"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 26'da 'Bir çift gözün kendisini izlediğini fark edince kırmızı foşurlu insanı rahatsız ettiğini düşündü' yazıyor."
+    },
+    {
+      "id": 18,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak açken akıllıca planlar yapamadığı için su birikintilerini hızlı hızlı geçmeyi göze almıştı.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 19'da 'Açken akıllıca planlar yapamıyordu. Bu yüzden ıslak yerlere basmayı göze aldı' deniyor."
+    },
+    {
+      "id": 19,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak yaprakları topladıktan sonra kaç ayağına sarmıştı? (Sayıyı rakamla veya yazıyla yaz)",
+      "image": null,
+      "answerText": "22",
+      "acceptedAnswers": ["22", "yirmi iki", "yirmiiki"],
+      "explanation": "Sayfa 30-32'de tam yirmi iki tane küçük yaprak toplayıp yirmi iki ayağına sardığı anlatılıyor."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak havada taklalar atarak düşerken hangi cümleyi söyleyerek bağırıyordu?",
+      "image": null,
+      "options": [
+        "İmdat, beni yakalayın!",
+        "Hayır hayır su birikintisi olmaz!",
+        "Kırmızı foşur çok kayganmış!",
+        "Yapraklarım uçup gidiyor!"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 28'de 'Zavallıcık havada taklalar atarak uçarken \"Hayır hayır su birikintisi olmaz\" diye bağırıyordu' yazıyor."
+    }
+  ]
+}

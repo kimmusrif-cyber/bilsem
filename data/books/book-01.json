@@ -1,0 +1,242 @@
+{
+  "id": "book-01",
+  "title": "Kırkayak ve Foşurlar - Test 1 (Sayfa 3-18)",
+  "timePerQuestion": 0,
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Hikâyenin başında kırkayağın yuvası tam olarak neredeydi?",
+      "image": null,
+      "options": [
+        "Küçük bir fındık ağacının kovuğunda",
+        "Sokaktaki iki çınar ağacından en büyük olanın dalları arasında",
+        "Çöp kutusunun yanındaki kuru yaprakların altında",
+        "Bir evin pencere pervazında"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 4'te yuvasının sokaktaki iki çınar ağacından en büyük olanın dalları arasında olduğu anlatılıyor."
+    },
+    {
+      "id": 2,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak, rüyasında uyanmadan hemen önce üzerine sos döktüğü çürük tahtadan kocaman bir ısırık almayı başarmıştır.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Koca bir ısırık alacaktı ki dışarıdan gelen sesler daha çok arttığı için ısırığı alamadan uyandı."
+    },
+    {
+      "id": 3,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Güneşin dünyayı yeni yeni ısıtmaya başladığı bu günlere insanlar '........' diyorlardı. (Tek kelime yaz)",
+      "image": null,
+      "answerText": "ilkbahar",
+      "acceptedAnswers": ["ilkbahar", "ilk bahar"],
+      "explanation": "Kitabın 3. sayfasında mevsimin ilkbahar olduğu belirtiliyor."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak sokakların daha hızlı kuruyabilmesi ve güneşe yardım etmek için ne yapmıştır?",
+      "image": null,
+      "options": [
+        "Yapraktan büyük bir yelpaze sallamıştır",
+        "Derin derin nefes alıp ıslak sokaklara üflemiştir",
+        "Çınar ağacının dallarını sallamıştır",
+        "Güneşe seslenip daha çok ısıtmasını istemiştir"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 8'de güneşe yardım etmek için derin derin nefes alıp ıslak sokaklara üflediği yazıyor."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kitaba göre çürük tahta bu civarlarda pek bulunmadığı için kimden sipariş verilirse bir iki haftaya getirilebilirdi?",
+      "image": null,
+      "options": ["Sincaptan", "Köstebekten", "Kunduzdan", "Kargadan"],
+      "answerIndex": 2,
+      "explanation": "Sayfa 10'da 'Ancak kunduza sipariş verirsen çok uzaklardan bir iki haftaya getirebilirdi' deniyor."
+    },
+    {
+      "id": 6,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayağın sabah kahvaltısı olarak gördüğü çürük tahta parçası, sokağın karşısında çöpün hemen yanındaydı.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 9'da kahvaltısının sokağın karşısında, çöpün hemen yanında olduğu yazıyor."
+    },
+    {
+      "id": 7,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak ıslak taşlara kuru yaprakları sıraladıktan sonra öndeki '........' ayağını yaprağa basıp diğerlerini ağaçtan ayırmadı. (Sayıyı yazıyla veya rakamla yaz)",
+      "image": null,
+      "answerText": "sekiz",
+      "acceptedAnswers": ["sekiz", "8"],
+      "explanation": "Sayfa 12'de öndeki sekiz ayağını yaprağa bastığı, arkada ise on dört ayağının kaldığı anlatılıyor."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak öndeki ayaklarını yaprağa basıp diğerlerini ağaçtan ayırmayınca görünüşü neye benzetilmiştir?",
+      "image": null,
+      "options": [
+        "Yere düşmüş büyük bir dal parçasına",
+        "Ağaca bağlanmış gergin bir çamaşır ipine",
+        "Rüzgârda savrulan bir uçurtma kuyruğuna",
+        "Suya uzanan uzun bir köprüye"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 12'de 'Ağaca bağlanmış gergin bir çamaşır ipi gibi görünüyordu' ifadesi geçiyor."
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayağın yaprak köprüsünden geçmeye çalışırken kontrol edemediği arka tarafında kaç ayağı kalmıştı?",
+      "image": null,
+      "options": ["8", "10", "12", "14"],
+      "answerIndex": 3,
+      "explanation": "Sayfa 13'te 'arkada kalan on dört ayağa söz geçiremiyordu' yazıyor (önde 8 + arkada 14 = toplam 22 ayak)."
+    },
+    {
+      "id": 10,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak havalanıp su birikintisine düştükten sonra kurulanmak için yuvasındaki yatağına geri dönmüştür.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 14'te az önce üzerine basmaya çalıştığı yaprağı alıp kurulandığı anlatılıyor."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak su birikintisinden çıkıp baktığında çürük tahta parçasının yerinde olmadığını gördü. Tahtayı kim almıştı?",
+      "image": null,
+      "options": [
+        "Çöpçü süpürgeyle süpürmüştü",
+        "Küçük bir çocuk tekmeleyerek oyun oynuyordu",
+        "Başka bir kırkayak yemişti",
+        "Rüzgâr tahtayı su birikintisine sürüklemişti"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 15'te küçük bir çocuğun çürük tahta parçasını tekmeleyerek oyun oynadığı yazıyor."
+    },
+    {
+      "id": 12,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak su birikintisine düşüp sırılsıklam olduktan sonra arkadaki '........' ayağının düğümünü çözüp geleceğini söyleyerek çocuğa bağırdı. (Sayıyı yaz)",
+      "image": null,
+      "answerText": "iki",
+      "acceptedAnswers": ["iki", "2"],
+      "explanation": "Sayfa 15'te 'Şimdi arkadaki iki ayağımın düğümünü çözüp hemen geliyorum' diye bağırıyor."
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Su birikintisinin içine zıplayıp kırkayağı ikinci kez sırılsıklam eden çocuğun ayaklarındaki çizmeler ne renkti?",
+      "image": null,
+      "options": ["Kırmızı", "Mavi", "Sarı", "Turuncu"],
+      "answerIndex": 2,
+      "explanation": "Sayfa 16'da çocuğun sarı çizmeleriyle hop diye su birikintisinin içine atladığı yazıyor."
+    },
+    {
+      "id": 14,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Sarı çizmeli çocuğun hemen yanındaki kadının ayağındaki foşurlar '........' renkliydi.",
+      "image": null,
+      "answerText": "kırmızı",
+      "acceptedAnswers": ["kırmızı"],
+      "explanation": "Sayfa 17'de 'Hemen yanındaki kadının ayağında ise kırmızı renkli foşur vardı' yazıyor."
+    },
+    {
+      "id": 15,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak çizmeleri görünce çıkardıkları sesten dolayı onlara 'foşur' adını vermiştir.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 17'de 'suyun içinde de yürünebiliyor ve foşur foşur diye garip sesler çıkarıyordu' deniyor."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayağın aklına kendi minik ayaklarına göre birkaç çift foşur yapma fikri geldiğinde, bunu yapmadan önce ilk ne yapmaya karar verdi?",
+      "image": null,
+      "options": [
+        "Biraz daha uyumaya",
+        "Önce karnını doyurmaya",
+        "Ağaçtan kuru yaprak toplamaya",
+        "İnsanların ayakkabılarını saymaya"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 18'in sonunda 'Ama önce karnını doyurmalıydı' yazıyor."
+    },
+    {
+      "id": 17,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kırkayak ilk rüyasında küflü bir yaprağı ısırmak üzereyken dışarıdan gelen garip seslerle uyanmıştır.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 4'te tam rüyasında kocaman, küflü bir yaprağı ısıracakken garip seslerin onu uyandırdığı anlatılıyor."
+    },
+    {
+      "id": 18,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kırkayak ilk uyandığında soğuktan mı yoksa uyumaya devam etmek istediğinden mi '........' yaprağını kafasına kadar çekti? (Ağacın adını yaz)",
+      "image": null,
+      "answerText": "çınar",
+      "acceptedAnswers": ["çınar"],
+      "explanation": "Sayfa 4'te 'Çınar yaprağını kafasına kadar çekip gördüğü rüyaya devam etti' yazıyor."
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak ağaçtan inip karşıya geçemeyeceğini anladığında, aklına taşlardan yol yapma fikri nasıl geldi?",
+      "image": null,
+      "options": [
+        "Su birikintisinde sürüklenen çınar yaprağını görünce",
+        "Karıncaların taş taşıdığını görünce",
+        "İnsanların köprüden geçtiğini görünce",
+        "Sincabın daldan dala atladığını görünce"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sayfa 11'de 'su birikintisinde sürüklenen çınar yaprağını görünce aklına bir fikir geldi' deniyor."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kırkayak çocuğa tahtayı tekmelememesi için bağırırken aşağıdakilerden hangisini söylemiştir?",
+      "image": null,
+      "options": [
+        "Onu bana getir, çok açım!",
+        "Ailen sana yemek ile oyun oynanmaması gerektiğini öğretmedi mi?",
+        "Çizmelerin çok güzelmiş, bana da verir misin?",
+        "Tahtayı çöpe atma, o benim evim!"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 15'te kırkayak 'Heyy ufaklık! Onu tekmelemeyi bırak. Ailen sana yemek ile oyun oynanmaması gerektiğini öğretmedi mi?' diye bağırıyor."
+    }
+  ]
+}
