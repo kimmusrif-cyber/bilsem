@@ -1,0 +1,448 @@
+{
+  "id": "set-03",
+  "title": "Deneme 3 - İleri Görsel Mantık ve Matris",
+  "timePerQuestion": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Görsel Matris",
+      "question": "3x3 tabloda her satırda Kırmızı, Mavi ve Yeşil renkleri birer kez kullanılıyor. Ayrıca her satırda Daire, Kare ve Üçgen birer kez yer alıyor. Soru işareti yerine ne gelmelidir?",
+      "image": "<svg viewBox='0 0 210 210' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='180' height='180' rx='10' fill='#FFF' stroke='#64748B' stroke-width='3'/><line x1='75' y1='15' x2='75' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='135' y1='15' x2='135' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='75' x2='195' y2='75' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='135' x2='195' y2='135' stroke='#CBD5E1' stroke-width='2'/><circle cx='45' cy='45' r='14' fill='#EF4444'/><rect x='91' y='31' width='28' height='28' fill='#3B82F6'/><polygon points='165,30 181,58 149,58' fill='#10B981'/><rect x='31' y='91' width='28' height='28' fill='#10B981'/><polygon points='105,90 121,118 89,118' fill='#EF4444'/><circle cx='165' cy='105' r='14' fill='#3B82F6'/><polygon points='45,150 61,178 29,178' fill='#3B82F6'/><circle cx='105' cy='165' r='14' fill='#10B981'/><text x='165' y='175' text-anchor='middle' font-size='28' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": ["Kırmızı Kare", "Mavi Kare", "Yeşil Daire", "Kırmızı Üçgen"],
+      "answerIndex": 0,
+      "explanation": "Son satırda Mavi Üçgen ve Yeşil Daire var. Eksik olan renk Kırmızı, eksik olan şekil ise Kare'dir: Kırmızı Kare."
+    },
+    {
+      "id": 2,
+      "category": "Sayı Örüntüsü",
+      "question": "3 - 6 - 12 - 24 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["36", "42", "48", "50"],
+      "answerIndex": 2,
+      "explanation": "Her sayı kendisinden önceki sayının iki katıdır (kendisiyle toplanıyor): 24 + 24 = 48."
+    },
+    {
+      "id": 3,
+      "category": "Yön ve Döndürme",
+      "question": "Yukarıdaki L şekli saat yönünde bir çeyrek tur (90 derece) döndürülürse, mavi nokta hangi köşeye gelir?",
+      "image": "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='20' width='100' height='100' rx='10' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><path d='M45,35 L45,105 L95,105' fill='none' stroke='#1E293B' stroke-width='12' stroke-linecap='round' stroke-linejoin='round'/><circle cx='45' cy='35' r='8' fill='#3B82F6'/></svg>",
+      "options": ["Sol üst", "Sağ üst", "Sağ alt", "Sol alt"],
+      "answerIndex": 1,
+      "explanation": "Üstte duran uç saat yönünde 90 derece sağa yatınca sağ üst tarafa gelir."
+    },
+    {
+      "id": 4,
+      "category": "Şifreleme",
+      "question": "● + ● = 12 ve ● + ▲ = 10 ise, ▲ kaçtır?",
+      "image": null,
+      "options": ["3", "4", "5", "6"],
+      "answerIndex": 1,
+      "explanation": "6 + 6 = 12 olduğu için ● = 6'dır. 6 + ▲ = 10 olduğundan ▲ = 4 olur."
+    },
+    {
+      "id": 5,
+      "category": "Küp Sayma",
+      "question": "Şekildeki yapıda (görünmeyen alt destek küpleri dahil) toplam kaç tane küp vardır?",
+      "image": "<svg viewBox='0 0 180 150' xmlns='http://www.w3.org/2000/svg'><rect x='30' y='95' width='40' height='40' fill='#FDE68A' stroke='#B45309' stroke-width='3'/><rect x='70' y='95' width='40' height='40' fill='#FDE68A' stroke='#B45309' stroke-width='3'/><rect x='110' y='95' width='40' height='40' fill='#FDE68A' stroke='#B45309' stroke-width='3'/><rect x='30' y='55' width='40' height='40' fill='#FCD34D' stroke='#B45309' stroke-width='3'/><rect x='70' y='55' width='40' height='40' fill='#FCD34D' stroke='#B45309' stroke-width='3'/><rect x='30' y='15' width='40' height='40' fill='#F59E0B' stroke='#B45309' stroke-width='3'/></svg>",
+      "options": ["5", "6", "7", "8"],
+      "answerIndex": 1,
+      "explanation": "1. sütunda 3, 2. sütunda 2, 3. sütunda 1 küp vardır: 3 + 2 + 1 = 6 küp."
+    },
+    {
+      "id": 6,
+      "category": "Sözel Mantık",
+      "question": "Bir yarışta Ali, Berk'in hemen arkasındadır. Can ise Ali'nin arkasındadır. Deniz, Berk'in önündedir. Yarışı kim kazanmıştır?",
+      "image": null,
+      "options": ["Ali", "Berk", "Can", "Deniz"],
+      "answerIndex": 3,
+      "explanation": "Önden arkaya sıralama Deniz, Berk, Ali, Can şeklindedir. En öndeki Deniz kazanmıştır."
+    },
+    {
+      "id": 7,
+      "category": "Simetri",
+      "question": "Yatay (soldan sağa) kırmızı çizgi ayna gibidir. Şeklin aynadaki görüntüsünde üçgen nasıl ve nerede görünür?",
+      "image": "<svg viewBox='0 0 160 180' xmlns='http://www.w3.org/2000/svg'><rect x='30' y='15' width='100' height='65' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='3'/><polygon points='80,25 98,60 62,60' fill='#10B981'/><line x1='15' y1='90' x2='145' y2='90' stroke='#EF4444' stroke-width='4' stroke-dasharray='6 5'/><rect x='30' y='100' width='100' height='65' rx='8' fill='#FFFBEB' stroke='#CBD5E1' stroke-width='3' stroke-dasharray='5 4'/><text x='80' y='142' text-anchor='middle' font-size='26' font-weight='bold' fill='#94A3B8'>?</text></svg>",
+      "options": ["Ucu yukarı bakan üçgen", "Ucu aşağı bakan (ters) üçgen", "Sağa bakan üçgen", "Sola bakan üçgen"],
+      "answerIndex": 1,
+      "explanation": "Yatay aynada şekiller baş aşağı (ters) yansır. Ucu yukarı bakan üçgen, aynada ucu aşağı bakan ters üçgen olarak görünür."
+    },
+    {
+      "id": 8,
+      "category": "Sayı Örüntüsü",
+      "question": "5 - 6 - 8 - 11 - 15 - 20 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["24", "25", "26", "27"],
+      "answerIndex": 2,
+      "explanation": "Artış miktarları +1, +2, +3, +4, +5 şeklinde ilerliyor. Sıradaki artış +6 olur: 20 + 6 = 26."
+    },
+    {
+      "id": 9,
+      "category": "Parça - Bütün",
+      "question": "Yukarıdaki büyük kareden sağ üstteki küçük kare kesilip çıkarılırsa, kalan şeklin kaç köşesi olur?",
+      "image": "<svg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'><path d='M25,25 L80,25 L80,60 L115,60 L115,115 L25,115 Z' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='4'/><rect x='80' y='25' width='35' height='35' fill='none' stroke='#EF4444' stroke-width='3' stroke-dasharray='4 4'/></svg>",
+      "options": ["4", "5", "6", "8"],
+      "answerIndex": 2,
+      "explanation": "Normal karenin 4 köşesi vardı; sağ üstten bir parça kesilince orada 1 yerine 3 köşe oluşur: toplam 6 köşe."
+    },
+    {
+      "id": 10,
+      "category": "Şifreleme",
+      "question": "KALEM kelimesi '12345' diye şifrelenirse, ELMA kelimesi nasıl şifrelenir?",
+      "image": null,
+      "options": ["4352", "4325", "2345", "4532"],
+      "answerIndex": 0,
+      "explanation": "K=1, A=2, L=3, E=4, M=5 olur. ELMA harfleri sırayla 4-3-5-2 yani 4352 olur."
+    },
+    {
+      "id": 11,
+      "category": "Görsel Matris",
+      "question": "Satırlardaki çizgi ve nokta kuralına göre soru işareti yerine ne gelmelidir?",
+      "image": "<svg viewBox='0 0 210 150' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='180' height='120' rx='10' fill='#FFF' stroke='#64748B' stroke-width='3'/><line x1='75' y1='15' x2='75' y2='135' stroke='#CBD5E1' stroke-width='2'/><line x1='135' y1='15' x2='135' y2='135' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='75' x2='195' y2='75' stroke='#CBD5E1' stroke-width='2'/><circle cx='45' cy='45' r='8' fill='#1E293B'/><circle cx='95' cy='45' r='8' fill='#1E293B'/><circle cx='115' cy='45' r='8' fill='#1E293B'/><circle cx='150' cy='45' r='7' fill='#1E293B'/><circle cx='165' cy='45' r='7' fill='#1E293B'/><circle cx='180' cy='45' r='7' fill='#1E293B'/><circle cx='45' cy='105' r='8' fill='#EF4444'/><circle cx='95' cy='105' r='8' fill='#EF4444'/><circle cx='115' cy='105' r='8' fill='#EF4444'/><text x='165' y='114' text-anchor='middle' font-size='26' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": ["2 kırmızı nokta", "3 kırmızı nokta", "3 siyah nokta", "4 kırmızı nokta"],
+      "answerIndex": 1,
+      "explanation": "Her satırda nokta sayısı 1, 2, 3 diye artıyor. İkinci satır kırmızı olduğu için 3 kırmızı nokta gelmelidir."
+    },
+    {
+      "id": 12,
+      "category": "Sözel Mantık",
+      "question": "Bir merdivenin tam ortasındaki basamakta duran Elif, 4. basamaktadır. Bu merdiven toplam kaç basamaklıdır?",
+      "image": null,
+      "options": ["6", "7", "8", "9"],
+      "answerIndex": 1,
+      "explanation": "4. basamak tam ortadaysa altında 3, üstünde 3 basamak vardır: 3 + 1 + 3 = 7 basamak."
+    },
+    {
+      "id": 13,
+      "category": "Şekil Sayma",
+      "question": "Şekildeki büyük üçgenin içinde (küçük ve büyük) TOPLAM kaç tane üçgen vardır?",
+      "image": "<svg viewBox='0 0 160 130' xmlns='http://www.w3.org/2000/svg'><polygon points='80,15 20,115 140,115' fill='#FEF3C7' stroke='#D97706' stroke-width='4'/><line x1='80' y1='15' x2='80' y2='115' stroke='#D97706' stroke-width='3'/></svg>",
+      "options": ["2", "3", "4", "5"],
+      "answerIndex": 1,
+      "explanation": "Solda 1 küçük, sağda 1 küçük ve ikisinin birleştiği 1 büyük üçgen olmak üzere toplam 3 üçgen vardır."
+    },
+    {
+      "id": 14,
+      "category": "Yön ve Döndürme",
+      "question": "Kuzeye bakan bir robot önce sağa (90°), sonra tekrar sağa (90°) dönüyor. Robot şimdi hangi yöne bakmaktadır?",
+      "image": null,
+      "options": ["Doğu", "Batı", "Güney", "Kuzey"],
+      "answerIndex": 2,
+      "explanation": "Kuzeyden bir kez sağa dönünce Doğu'ya, ikinci kez sağa dönünce Güney'e bakar."
+    },
+    {
+      "id": 15,
+      "category": "Sayı Örüntüsü",
+      "question": "2 - 10 - 4 - 12 - 6 - 14 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["8", "10", "16", "18"],
+      "answerIndex": 0,
+      "explanation": "İki karışık örüntü var: 1., 3., 5. sayılar (2, 4, 6) ikişer artıyor. Sıradaki 7. sayı 6 + 2 = 8 olur."
+    },
+    {
+      "id": 16,
+      "category": "Denge ve Tartı",
+      "question": "Bir terazinin sol kefesinde 1 kavun, sağ kefesinde 4 elma varken terazi dengededir. 2 kavun kaç elmaya eşittir?",
+      "image": null,
+      "options": ["4", "6", "8", "10"],
+      "answerIndex": 2,
+      "explanation": "1 kavun = 4 elma ise, 2 kavun = 4 + 4 = 8 elmaya eşittir."
+    },
+    {
+      "id": 17,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Aşağıdaki kelimelerden hangisi tersten okunduğunda da aynı kalır?",
+      "image": null,
+      "options": ["KALE", "MASA", "KEK", "KAPI"],
+      "answerIndex": 2,
+      "explanation": "KEK kelimesi tersten okunduğunda da yine KEK olarak okunur."
+    },
+    {
+      "id": 18,
+      "category": "Şekil Örüntüsü",
+      "question": "Saatlerin akrebine bakarsak 4. saatte akrep hangi yönü göstermelidir?",
+      "image": "<svg viewBox='0 0 320 85' xmlns='http://www.w3.org/2000/svg'><circle cx='45' cy='42' r='30' fill='#EFF6FF' stroke='#3B82F6' stroke-width='3'/><line x1='45' y1='42' x2='45' y2='20' stroke='#1D4ED8' stroke-width='5' stroke-linecap='round'/><circle cx='120' cy='42' r='30' fill='#EFF6FF' stroke='#3B82F6' stroke-width='3'/><line x1='120' y1='42' x2='142' y2='42' stroke='#1D4ED8' stroke-width='5' stroke-linecap='round'/><circle cx='195' cy='42' r='30' fill='#EFF6FF' stroke='#3B82F6' stroke-width='3'/><line x1='195' y1='42' x2='195' y2='64' stroke='#1D4ED8' stroke-width='5' stroke-linecap='round'/><circle cx='270' cy='42' r='30' fill='#FFFBEB' stroke='#F59E0B' stroke-width='3' stroke-dasharray='5 4'/><text x='270' y='50' text-anchor='middle' font-size='24' font-weight='bold' fill='#B45309'>?</text></svg>",
+      "options": ["Yukarı", "Sağ", "Aşağı", "Sol"],
+      "answerIndex": 3,
+      "explanation": "Ok saat yönünde dönüyor: Yukarı, Sağ, Aşağı. 4. adımda Sol tarafı göstermelidir."
+    },
+    {
+      "id": 19,
+      "category": "Sözel Mantık",
+      "question": "Ahmet'in bilyeleri Mehmet'in bilyelerinden 4 fazladır. Mehmet'in 7 bilyesi varsa, Ahmet'in kaç bilyesi vardır?",
+      "image": null,
+      "options": ["9", "10", "11", "12"],
+      "answerIndex": 2,
+      "explanation": "7 + 4 = 11 bilyesi vardır."
+    },
+    {
+      "id": 20,
+      "category": "Şifreleme",
+      "question": "★ + ★ + ★ = 15 ve ★ + ● = 9 ise, ● kaçtır?",
+      "image": null,
+      "options": ["3", "4", "5", "6"],
+      "answerIndex": 1,
+      "explanation": "5 + 5 + 5 = 15 olduğu için ★ = 5'tir. 5 + ● = 9 olduğundan ● = 4 olur."
+    },
+    {
+      "id": 21,
+      "category": "Dikkat ve Eşleme",
+      "question": "Aşağıdaki kutuda en az bulunan şekil hangisidir?",
+      "image": "<svg viewBox='0 0 260 110' xmlns='http://www.w3.org/2000/svg'><rect x='10' y='10' width='240' height='90' rx='10' fill='#F8FAFC' stroke='#94A3B8' stroke-width='3'/><circle cx='40' cy='38' r='12' fill='#EF4444'/><rect x='75' y='26' width='24' height='24' fill='#3B82F6'/><polygon points='130,24 144,50 116,50' fill='#10B981'/><circle cx='175' cy='38' r='12' fill='#EF4444'/><rect x='205' y='26' width='24' height='24' fill='#3B82F6'/><circle cx='60' cy='76' r='12' fill='#EF4444'/><rect x='110' y='64' width='24' height='24' fill='#3B82F6'/><circle cx='165' cy='76' r='12' fill='#EF4444'/></svg>",
+      "options": ["Daire", "Kare", "Üçgen", "Hepsi eşit"],
+      "answerIndex": 2,
+      "explanation": "Kutuda 4 daire, 3 kare ve sadece 1 üçgen vardır. En az üçgen vardır."
+    },
+    {
+      "id": 22,
+      "category": "Sayı Örüntüsü",
+      "question": "80 - 72 - 64 - 56 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["46", "48", "50", "52"],
+      "answerIndex": 1,
+      "explanation": "Sayılar sekizer sekizer azalıyor: 56 - 8 = 48."
+    },
+    {
+      "id": 23,
+      "category": "Sözel İlişki",
+      "question": "Örümcek için '8 ayak' ne ise, kelebek için de '....' odur.",
+      "image": null,
+      "options": ["4 ayak", "6 ayak", "2 ayak", "10 ayak"],
+      "answerIndex": 1,
+      "explanation": "Kelebek bir böcektir ve böceklerin 6 ayağı vardır."
+    },
+    {
+      "id": 24,
+      "category": "Simetri",
+      "question": "Hangi rakamı ortasından yatay (soldan sağa) bir çizgiyle ikiye bölersek üstü ve altı birbirinin aynısı olur?",
+      "image": null,
+      "options": ["3", "4", "6", "9"],
+      "answerIndex": 0,
+      "explanation": "3 rakamı ortasından yatay olarak ikiye bölündüğünde üst ve alt kıvrımları simetrik görünür."
+    },
+    {
+      "id": 25,
+      "category": "Sözel Mantık",
+      "question": "Ayşe'nin 2 ablası ve 1 erkek kardeşi vardır. Ayşe'nin ailesinde toplam kaç çocuk vardır?",
+      "image": null,
+      "options": ["3", "4", "5", "6"],
+      "answerIndex": 1,
+      "explanation": "2 abla + 1 erkek kardeş + Ayşe'nin kendisi = 4 çocuk vardır."
+    },
+    {
+      "id": 26,
+      "category": "Görsel Matris",
+      "question": "Karelerin içindeki sayıların arasındaki kurala göre boş yere hangi sayı gelmelidir?",
+      "image": "<svg viewBox='0 0 260 100' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='70' height='70' rx='8' fill='#ECFDF5' stroke='#10B981' stroke-width='3'/><text x='50' y='43' text-anchor='middle' font-size='16' font-weight='bold' fill='#065F46'>9 - 3</text><text x='50' y='70' text-anchor='middle' font-size='22' font-weight='bold' fill='#1E293B'>6</text><rect x='95' y='15' width='70' height='70' rx='8' fill='#ECFDF5' stroke='#10B981' stroke-width='3'/><text x='130' y='43' text-anchor='middle' font-size='16' font-weight='bold' fill='#065F46'>12 - 5</text><text x='130' y='70' text-anchor='middle' font-size='22' font-weight='bold' fill='#1E293B'>7</text><rect x='175' y='15' width='70' height='70' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='3'/><text x='210' y='43' text-anchor='middle' font-size='16' font-weight='bold' fill='#92400E'>15 - 6</text><text x='210' y='70' text-anchor='middle' font-size='22' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": ["7", "8", "9", "10"],
+      "answerIndex": 2,
+      "explanation": "Üstteki çıkarma işleminin sonucu altta yazıyor: 15 - 6 = 9."
+    },
+    {
+      "id": 27,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Aşağıdakilerden hangisi bir sıvıdır?",
+      "image": null,
+      "options": ["Buz", "Demir", "Süt", "Taş"],
+      "answerIndex": 2,
+      "explanation": "Buz, demir ve taş katıdır; süt ise sıvı haldedir."
+    },
+    {
+      "id": 28,
+      "category": "Yön ve Döndürme",
+      "question": "Eline bir harita alan çocuk kuzeye bakıyor. Sağ elini uzattığı yön neresidir?",
+      "image": null,
+      "options": ["Doğu", "Batı", "Kuzey", "Güney"],
+      "answerIndex": 0,
+      "explanation": "Haritada kuzeye (yukarı) bakan birinin sağ tarafı Doğu, sol tarafı Batı'dır."
+    },
+    {
+      "id": 29,
+      "category": "Sayı Örüntüsü",
+      "question": "1 - 4 - 9 - 16 - ?\n(İpucu: Artışlar +3, +5, +7 diye gidiyor)\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["21", "23", "25", "27"],
+      "answerIndex": 2,
+      "explanation": "Artışlar tek sayılar olarak büyüyor (+3, +5, +7). Sıradaki artış +9 olur: 16 + 9 = 25."
+    },
+    {
+      "id": 30,
+      "category": "Sözel Mantık",
+      "question": "Dün günlerden Perşembe idiyse, yarın hangi gün olur?",
+      "image": null,
+      "options": ["Cuma", "Cumartesi", "Pazar", "Çarşamba"],
+      "answerIndex": 1,
+      "explanation": "Dün Perşembe ise bugün Cuma'dır; yarın ise Cumartesi olur."
+    },
+    {
+      "id": 31,
+      "category": "Parça - Bütün",
+      "question": "Bir dikdörtgeni ortasından ikiye kesip yan yana koyarsak iki tane kare elde ediyoruz. Kesmeden önce dikdörtgenin uzun kenarı, kısa kenarının kaç katıydı?",
+      "image": null,
+      "options": ["2 katı", "3 katı", "4 katı", "Eşitti"],
+      "answerIndex": 0,
+      "explanation": "İki kare yan yana geldiğinde uzun kenar, kısa kenarın tam 2 katı olur."
+    },
+    {
+      "id": 32,
+      "category": "Şifreleme",
+      "question": "Eğer 12 = AB ve 34 = CD ise, 4123 sayısı hangi harflere karşılık gelir?",
+      "image": null,
+      "options": ["DABC", "DCBA", "CABD", "BACD"],
+      "answerIndex": 0,
+      "explanation": "1=A, 2=B, 3=C, 4=D olur. 4-1-2-3 sırası DABC harflerini oluşturur."
+    },
+    {
+      "id": 33,
+      "category": "Şekil Sayma",
+      "question": "Aşağıdaki 3x3 ızgarada (sadece en küçük birimlerden oluşan) kaç tane kare vardır?",
+      "image": "<svg viewBox='0 0 150 150' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='120' height='120' fill='#FFFBEB' stroke='#D97706' stroke-width='3'/><line x1='55' y1='15' x2='55' y2='135' stroke='#D97706' stroke-width='3'/><line x1='95' y1='15' x2='95' y2='135' stroke='#D97706' stroke-width='3'/><line x1='15' y1='55' x2='135' y2='55' stroke='#D97706' stroke-width='3'/><line x1='15' y1='95' x2='135' y2='95' stroke='#D97706' stroke-width='3'/></svg>",
+      "options": ["6", "8", "9", "10"],
+      "answerIndex": 2,
+      "explanation": "Her sırada 3 küçük kare ve 3 sıra olduğuna göre 3 + 3 + 3 = 9 küçük kare vardır."
+    },
+    {
+      "id": 34,
+      "category": "Sözel İlişki",
+      "question": "Kitap için 'sayfa' ne ise, yıl için de '....' odur.",
+      "image": null,
+      "options": ["Saat", "Ay", "Saniye", "Kalem"],
+      "answerIndex": 1,
+      "explanation": "Kitap sayfalardan oluşur, yıl ise aylardan oluşur."
+    },
+    {
+      "id": 35,
+      "category": "Denge ve Tartı",
+      "question": "1 karpuz = 2 kavun ve 1 kavun = 3 portakal ise, 1 karpuz kaç portakala eşittir?",
+      "image": null,
+      "options": ["5", "6", "7", "8"],
+      "answerIndex": 1,
+      "explanation": "1 kavun 3 portakal ediyorsa, 2 kavun (yani 1 karpuz) 3 + 3 = 6 portakal eder."
+    },
+    {
+      "id": 36,
+      "category": "Sayı Örüntüsü",
+      "question": "45 - 40 - 42 - 37 - 39 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["34", "35", "36", "41"],
+      "answerIndex": 0,
+      "explanation": "Kural sırayla -5 ve +2 şeklindedir: 39 - 5 = 34."
+    },
+    {
+      "id": 37,
+      "category": "Sözel Mantık",
+      "question": "Bir kutuda 5 kırmızı ve 5 mavi top vardır. Hiç bakmadan en az kaç top çekersek KESİNLİKLE aynı renkten 2 topumuz olur?",
+      "image": null,
+      "options": ["2", "3", "4", "6"],
+      "answerIndex": 1,
+      "explanation": "İlk iki top farklı renk (1 kırmızı, 1 mavi) gelse bile 3. top kesinlikle bunlardan biriyle aynı renk olacaktır. En az 3 top gerekir."
+    },
+    {
+      "id": 38,
+      "category": "Görsel Algı",
+      "question": "Şekildeki saat 09:00'ı gösteriyor. 3 saat sonra saat kaç olur ve akrep nereyi gösterir?",
+      "image": null,
+      "options": ["12:00 - Yukarı", "12:00 - Sağ", "11:00 - Sol", "06:00 - Aşağı"],
+      "answerIndex": 0,
+      "explanation": "09:00'dan 3 saat sonra saat 12:00 olur ve akrep en üstü (yukarıyı) gösterir."
+    },
+    {
+      "id": 39,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Hangisi diğerlerinden farklıdır: Çekiç, Tornavida, Pense, Tencere?",
+      "image": null,
+      "options": ["Çekiç", "Tornavida", "Pense", "Tencere"],
+      "answerIndex": 3,
+      "explanation": "Çekiç, tornavida ve pense tamir aletleridir; tencere ise mutfak eşyasıdır."
+    },
+    {
+      "id": 40,
+      "category": "Şifreleme",
+      "question": "■ = 8 ve ▲ = 3 ise, (■ + ▲) - 5 işleminin sonucu kaçtır?",
+      "image": null,
+      "options": ["4", "5", "6", "7"],
+      "answerIndex": 2,
+      "explanation": "Önce parantez içi: 8 + 3 = 11. Sonra 11 - 5 = 6 bulunur."
+    },
+    {
+      "id": 41,
+      "category": "Sözel Mantık",
+      "question": "Güneş bir sıranın başından 5., sonundan da 5. sıradadır. Bu sırada toplam kaç kişi vardır?",
+      "image": null,
+      "options": ["8", "9", "10", "11"],
+      "answerIndex": 1,
+      "explanation": "Güneş'in önünde 4 kişi, arkasında 4 kişi vardır. Güneş'le birlikte 4 + 1 + 4 = 9 kişi vardır."
+    },
+    {
+      "id": 42,
+      "category": "Şekil Örüntüsü",
+      "question": "1. adımda 1, 2. adımda 3, 3. adımda 5 üçgen çiziliyor. 5. adımda kaç üçgen çizilir?",
+      "image": null,
+      "options": ["7", "8", "9", "11"],
+      "answerIndex": 2,
+      "explanation": "Üçgen sayısı ikişer artıyor: 1, 3, 5, 7 (4. adım), 9 (5. adım)."
+    },
+    {
+      "id": 43,
+      "category": "Simetri",
+      "question": "Büyük 'H' harfinin kaç tane simetri (katlama) çizgisi vardır?",
+      "image": null,
+      "options": ["0", "1", "2", "4"],
+      "answerIndex": 2,
+      "explanation": "H harfi hem dikey (soldan sağa ortadan) hem de yatay (yukarıdan aşağı ortadan) katlanabilir: 2 simetri çizgisi vardır."
+    },
+    {
+      "id": 44,
+      "category": "Sayı Örüntüsü",
+      "question": "18 - 27 - 36 - 45 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": ["52", "54", "55", "56"],
+      "answerIndex": 1,
+      "explanation": "Sayılar dokuzar dokuzar artıyor: 45 + 9 = 54."
+    },
+    {
+      "id": 45,
+      "category": "Sözel İlişki",
+      "question": "Termometre için 'sıcaklık' ne ise, terazi için de '....' odur.",
+      "image": null,
+      "options": ["Uzunluk", "Ağırlık", "Zaman", "Hız"],
+      "answerIndex": 1,
+      "explanation": "Termometre sıcaklığı ölçer, terazi ise ağırlığı ölçer."
+    },
+    {
+      "id": 46,
+      "category": "Dikkat ve Eşleme",
+      "question": "Bir yılda kaç tane '30 gün' çeken ay vardır? (İpucu: 31 gün çeken ayların da içinde 30 gün vardır!)",
+      "image": null,
+      "options": ["4", "7", "11", "12"],
+      "answerIndex": 2,
+      "explanation": "Şubat (28 veya 29 gün) dışındaki tüm 11 ayda en az 30 gün vardır."
+    },
+    {
+      "id": 47,
+      "category": "Sözel Mantık",
+      "question": "Bir çiftlikte koyunların ve tavukların toplam 5 kafası ve 14 ayağı vardır. Çiftlikte kaç koyun vardır?",
+      "image": null,
+      "options": ["1", "2", "3", "4"],
+      "answerIndex": 1,
+      "explanation": "2 koyunun 8 ayağı, 3 tavuğun 6 ayağı olur: 2 + 3 = 5 kafa ve 8 + 6 = 14 ayak. Yani 2 koyun vardır."
+    },
+    {
+      "id": 48,
+      "category": "Yön ve Döndürme",
+      "question": "Sağ üst köşeyi gösteren bir ok, saat yönünde 90 derece (bir çeyrek tur) dönerse hangi köşeyi gösterir?",
+      "image": null,
+      "options": ["Sol üst", "Sağ alt", "Sol alt", "Yukarı"],
+      "answerIndex": 1,
+      "explanation": "Sağ üstten saat yönünde bir çeyrek tur dönünce ok sağ alt köşeyi gösterir."
+    },
+    {
+      "id": 49,
+      "category": "Görsel Matris",
+      "question": "İki basamaklı 24 sayısının rakamlarını yer değiştirirsek sayı ne kadar artar?",
+      "image": null,
+      "options": ["14", "16", "18", "20"],
+      "answerIndex": 2,
+      "explanation": "24'ün rakamları yer değişince 42 olur. 42 - 24 = 18 artar."
+    }
+  ]
+}
