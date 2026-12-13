@@ -26,6 +26,11 @@
         <div class="hero-text">
           <h1 id="welcome-title">Merhaba Güneş!</h1>
           <p class="hero-subtitle">Bugünkü BİLSEM macerana hazır mısın? Aşağıdan bir deneme seç ve başla.</p>
+          <div class="hero-actions">
+            <button type="button" id="btn-open-stats" class="btn btn-outline btn-sm">
+              📊 Gelişim &amp; İstatistikler (<span id="stats-badge-count">0</span>)
+            </button>
+          </div>
         </div>
       </header>
 
@@ -37,12 +42,21 @@
           <div class="loading-state">Deneme setleri yükleniyor...</div>
         </div>
       </section>
+    </section>
 
-      <section id="stats-section" class="stats-section hidden" aria-label="Güneş'in İstatistikleri">
-        <div class="section-header stats-header">
-          <h2>Güneş'in İstatistikleri</h2>
-          <button type="button" id="btn-clear-history" class="btn btn-ghost btn-sm">Geçmişi Temizle</button>
-        </div>
+    <!-- 1B. GELİŞİM VE İSTATİSTİK EKRANI -->
+    <section id="screen-stats" class="screen" aria-labelledby="stats-screen-title">
+      <header class="stats-topbar">
+        <button type="button" id="btn-stats-back" class="btn btn-outline btn-sm">← Ana Sayfa</button>
+        <h1 id="stats-screen-title">Güneş'in Gelişim Tablosu</h1>
+        <button type="button" id="btn-clear-history" class="btn btn-ghost btn-sm">Temizle</button>
+      </header>
+
+      <div id="stats-empty" class="loading-state hidden">
+        Henüz tamamlanmış bir deneme yok. İlk denemeyi çözdüğünde tüm gidişatın burada görünecek!
+      </div>
+
+      <div id="stats-content">
         <div class="stats-overview">
           <div class="stat-mini-card">
             <span class="stat-mini-value" id="overview-count">0</span>
@@ -53,12 +67,47 @@
             <span class="stat-mini-label">Ortalama Başarı</span>
           </div>
           <div class="stat-mini-card">
+            <span class="stat-mini-value" id="overview-best">%0</span>
+            <span class="stat-mini-label">En Yüksek Başarı</span>
+          </div>
+          <div class="stat-mini-card">
             <span class="stat-mini-value" id="overview-time">0 dk</span>
             <span class="stat-mini-label">Ortalama Süre</span>
           </div>
         </div>
-        <div id="history-list" class="history-list"></div>
-      </section>
+
+        <section class="stats-card" aria-label="Başarı Gidişatı Grafiği">
+          <h2>Başarı Gidişatı (%)</h2>
+          <div id="stats-chart" class="stats-chart"></div>
+        </section>
+
+        <section class="stats-card" aria-label="Tüm Denemeler Tablosu">
+          <h2>Tüm Denemeler</h2>
+          <div class="table-scroll">
+            <table class="stats-table">
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Tarih</th>
+                  <th>Deneme</th>
+                  <th>Doğru</th>
+                  <th>Yanlış</th>
+                  <th>Boş</th>
+                  <th>Başarı</th>
+                  <th>Süre</th>
+                  <th>Soru Başı</th>
+                </tr>
+              </thead>
+              <tbody id="history-table-body"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section id="category-stats-card" class="stats-card hidden" aria-label="Konu Bazlı Başarı">
+          <h2>Konu Bazlı Başarı</h2>
+          <div id="category-stats-list" class="category-bars"></div>
+        </section>
+      </div>
     </section>
 
     <!-- 2. SINAV EKRANI -->

@@ -6,6 +6,7 @@
 
   const screens = {
     home: document.getElementById('screen-home'),
+    stats: document.getElementById('screen-stats'),
     exam: document.getElementById('screen-exam'),
     result: document.getElementById('screen-result')
   };
@@ -37,12 +38,20 @@
     statPercent: document.getElementById('stat-percent'),
     statDuration: document.getElementById('stat-duration'),
     statAvgTime: document.getElementById('stat-avg-time'),
-    statsSection: document.getElementById('stats-section'),
+    btnOpenStats: document.getElementById('btn-open-stats'),
+    statsBadgeCount: document.getElementById('stats-badge-count'),
+    btnStatsBack: document.getElementById('btn-stats-back'),
+    statsEmpty: document.getElementById('stats-empty'),
+    statsContent: document.getElementById('stats-content'),
     btnClearHistory: document.getElementById('btn-clear-history'),
     overviewCount: document.getElementById('overview-count'),
     overviewAvg: document.getElementById('overview-avg'),
+    overviewBest: document.getElementById('overview-best'),
     overviewTime: document.getElementById('overview-time'),
-    historyList: document.getElementById('history-list'),
+    statsChart: document.getElementById('stats-chart'),
+    historyTableBody: document.getElementById('history-table-body'),
+    categoryStatsCard: document.getElementById('category-stats-card'),
+    categoryStatsList: document.getElementById('category-stats-list'),
     btnHome: document.getElementById('btn-home'),
     btnRetry: document.getElementById('btn-retry'),
     filterAll: document.getElementById('filter-all'),
@@ -276,13 +285,19 @@
     let correct = 0;
     let wrong = 0;
     let blank = 0;
+    const categoryStats = {};
 
     questions.forEach((q, idx) => {
+      const cat = q.category || 'Genel';
+      if (!categoryStats[cat]) categoryStats[cat] = { correct: 0, total: 0 };
+      categoryStats[cat].total += 1;
+
       const ans = state.answers[idx];
       if (ans === null || ans === undefined) {
         blank += 1;
       } else if (ans === q.answerIndex) {
         correct += 1;
+        categoryStats[cat].correct += 1;
       } else {
         wrong += 1;
       }
@@ -310,7 +325,8 @@
       wrong,
       blank,
       percent,
-      durationSeconds: duration
+      durationSeconds: duration,
+      categoryStats
     });
 
     renderSetsList();
@@ -470,37 +486,135 @@
 
   function renderStats() {
     const history = loadHistory();
+    if (els.statsBadgeCount) {
+      els.statsBadgeCount.textContent = String(history.length);
+    }
+
     if (!history.length) {
-      els.statsSection.classList.add('hidden');
+      els.statsEmpty.classList.remove('hidden');
+      els.statsContent.classList.add('hidden');
       return;
     }
 
-    els.statsSection.classList.remove('hidden');
+    els.statsEmpty.classList.add('hidden');
+    els.statsContent.classList.remove('hidden');
+
     const count = history.length;
     const avgPercent = Math.round(history.reduce((sum, h) => sum + (Number(h.percent) || 0), 0) / count);
+    const bestPercent = Math.max(...history.map((h) => Number(h.percent) || 0));
     const avgDuration = Math.round(history.reduce((sum, h) => sum + (Number(h.durationSeconds) || 0), 0) / count);
 
     els.overviewCount.textContent = String(count);
     els.overviewAvg.textContent = `%${avgPercent}`;
+    els.overviewBest.textContent = `%${bestPercent}`;
     els.overviewTime.textContent = formatDuration(avgDuration);
 
-    els.historyList.innerHTML = '';
-    history.slice(0, 15).forEach((item) => {
-      const row = document.createElement('article');
-      row.className = 'history-item';
-      row.innerHTML = `
-        <div class="history-main">
-          <h4>${escapeHtml(item.setTitle || item.setId)}</h4>
-          <span class="history-date">${escapeHtml(formatDateShort(item.date))}</span>
-        </div>
-        <div class="history-badges">
-          <span class="history-chip detail">${item.correct}D / ${item.wrong}Y / ${item.blank}B</span>
-          <span class="history-chip score">%${item.percent}</span>
-          <span class="history-chip time">⏱️ ${formatDuration(item.durationSeconds)}</span>
-        </div>
+    // Chronological order (oldest -> newest) for trend chart
+    const chronological = [...history].reverse();
+    renderProgressChart(chronological);
+
+    // Table (newest -> oldest)
+    els.historyTableBody.innerHTML = '';
+    history.forEach((item, idx) => {
+      const avgSec = item.total > 0 ? Math.round((Number(item.durationSeconds) || 0) / item.total) : 0;
+      const pct = Number(item.percent) || 0;
+      const badgeClass = pct >= 80 ? 'good' : (pct >= 55 ? 'mid' : 'low');
+      const tr = document.createElement('tr');
+      tr.innerHTML = `
+        <td>${history.length - idx}</td>
+        <td>${escapeHtml(formatDateShort(item.date))}</td>
+        <td><strong>${escapeHtml(item.setTitle || item.setId)}</strong></td>
+        <td>${item.correct}</td>
+        <td>${item.wrong}</td>
+        <td>${item.blank}</td>
+        <td><span class="tbl-badge ${badgeClass}">%${pct}</span></td>
+        <td>${formatDuration(item.durationSeconds)}</td>
+        <td>${avgSec} sn</td>
       `;
-      els.historyList.appendChild(row);
+      els.historyTableBody.appendChild(tr);
     });
+
+    renderCategoryStats(history);
+  }
+
+  function renderProgressChart(items) {
+    const recent = items.slice(-12);
+    const w = Math.max(420, recent.length * 64);
+    const h = 190;
+    const padL = 36;
+    const padB = 34;
+    const padT = 24;
+    const plotH = h - padT - padB;
+    const step = (w - padL - 20) / Math.max(1, recent.length);
+
+    let gridLines = '';
+    [0, 50, 100].forEach((val) => {
+      const y = padT + plotH - (val / 100) * plotH;
+      gridLines += `<line x1='${padL}' y1='${y}' x2='${w - 10}' y2='${y}' stroke='#E2E8F0' stroke-dasharray='4 4'/>`;
+      gridLines += `<text x='${padL - 6}' y='${y + 4}' text-anchor='end' font-size='11' fill='#64748B'>${val}</text>`;
+    });
+
+    const points = recent.map((item, i) => {
+      const x = padL + i * step + step / 2;
+      const pct = Math.max(0, Math.min(100, Number(item.percent) || 0));
+      const y = padT + plotH - (pct / 100) * plotH;
+      return { x, y, pct, label: `#${items.length - recent.length + i + 1}` };
+    });
+
+    const polyPoints = points.map((p) => `${p.x},${p.y}`).join(' ');
+    const dots = points.map((p) => `
+      <circle cx='${p.x}' cy='${p.y}' r='6' fill='#F59E0B' stroke='#FFFFFF' stroke-width='2.5'/>
+      <text x='${p.x}' y='${p.y - 10}' text-anchor='middle' font-size='12' font-weight='bold' fill='#92400E'>%${p.pct}</text>
+      <text x='${p.x}' y='${h - 10}' text-anchor='middle' font-size='11' font-weight='bold' fill='#64748B'>${p.label}</text>
+    `).join('');
+
+    els.statsChart.innerHTML = `
+      <svg viewBox='0 0 ${w} ${h}' xmlns='http://www.w3.org/2000/svg'>
+        ${gridLines}
+        ${points.length > 1 ? `<polyline fill='none' stroke='#F59E0B' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round' points='${polyPoints}'/>` : ''}
+        ${dots}
+      </svg>
+    `;
+  }
+
+  function renderCategoryStats(history) {
+    const totals = {};
+    history.forEach((item) => {
+      if (!item.categoryStats) return;
+      Object.entries(item.categoryStats).forEach(([cat, st]) => {
+        if (!totals[cat]) totals[cat] = { correct: 0, total: 0 };
+        totals[cat].correct += Number(st.correct) || 0;
+        totals[cat].total += Number(st.total) || 0;
+      });
+    });
+
+    const entries = Object.entries(totals)
+      .filter(([, st]) => st.total > 0)
+      .map(([cat, st]) => ({
+        cat,
+        correct: st.correct,
+        total: st.total,
+        pct: Math.round((st.correct / st.total) * 100)
+      }))
+      .sort((a, b) => a.pct - b.pct);
+
+    if (!entries.length) {
+      els.categoryStatsCard.classList.add('hidden');
+      return;
+    }
+
+    els.categoryStatsCard.classList.remove('hidden');
+    els.categoryStatsList.innerHTML = entries.map((e) => `
+      <div class="cat-row">
+        <div class="cat-row-head">
+          <span>${escapeHtml(e.cat)}</span>
+          <span>${e.correct}/${e.total} (%${e.pct})</span>
+        </div>
+        <div class="cat-bar-track">
+          <div class="cat-bar-fill" style="width: ${e.pct}%"></div>
+        </div>
+      </div>
+    `).join('');
   }
 
   // --- Confetti ---
@@ -589,6 +703,17 @@
     updateFilterUI();
     renderReviewList();
   });
+
+  if (els.btnOpenStats) {
+    els.btnOpenStats.addEventListener('click', () => {
+      renderStats();
+      showScreen('stats');
+    });
+  }
+
+  if (els.btnStatsBack) {
+    els.btnStatsBack.addEventListener('click', () => showScreen('home'));
+  }
 
   if (els.btnClearHistory) {
     els.btnClearHistory.addEventListener('click', () => {
