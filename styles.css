@@ -990,6 +990,17 @@ html, body {
   margin-top: 4px;
 }
 
+.modal-actions-center {
+  justify-content: center;
+}
+
+.set-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
 @media (max-width: 640px) {
   .hero-card {
     flex-direction: column;

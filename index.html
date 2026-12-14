@@ -235,6 +235,19 @@
     </section>
   </main>
 
+  <!-- ÇIKIŞ ONAY MODALI -->
+  <div id="quit-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="quit-modal-title">
+    <div class="modal-card">
+      <div class="modal-emoji" aria-hidden="true">🤔</div>
+      <h2 id="quit-modal-title">Denemeden Çıkmak İstiyor musun?</h2>
+      <p class="modal-desc">Ana sayfaya dönersen bu denemedeki cevapların kaydedilmeyecek.</p>
+      <div class="modal-actions modal-actions-center">
+        <button type="button" id="btn-quit-cancel" class="btn btn-outline btn-sm">Hayır, Devam Et</button>
+        <button type="button" id="btn-quit-confirm" class="btn btn-primary btn-sm">Evet, Çık</button>
+      </div>
+    </div>
+  </div>
+
   <!-- EBEVEYN KODU MODALI -->
   <div id="parent-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="parent-modal-title">
     <div class="modal-card">

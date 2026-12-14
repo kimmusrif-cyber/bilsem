@@ -38,6 +38,9 @@
     parentCodeInput: document.getElementById('parent-code-input'),
     parentCodeError: document.getElementById('parent-code-error'),
     btnParentCancel: document.getElementById('btn-parent-cancel'),
+    quitModal: document.getElementById('quit-modal'),
+    btnQuitCancel: document.getElementById('btn-quit-cancel'),
+    btnQuitConfirm: document.getElementById('btn-quit-confirm'),
     pauseOverlay: document.getElementById('pause-overlay'),
     btnResume: document.getElementById('btn-resume'),
     selectionHint: document.getElementById('selection-hint'),
@@ -86,6 +89,7 @@
     elapsedSeconds: 0,
     timerId: null,
     isPaused: false,
+    wasPausedBeforeQuit: false,
     reviewFilter: 'all', // 'all' | 'mistakes'
     pendingUnlockAction: null
   };
@@ -177,12 +181,21 @@
             ${lastAttempt ? `<span class="meta-pill meta-done">✅ Son: ${lastAttempt.correct}/${lastAttempt.total} (%${lastAttempt.percent}) • ${formatDuration(lastAttempt.durationSeconds)}</span>` : ''}
           </div>
         </div>
-        <button type="button" class="btn ${isCompleted ? 'btn-outline' : 'btn-primary'} btn-lg">
-          ${isCompleted ? '🔒 Tekrar Çöz (Ebeveyn)' : startLabel}
-        </button>
+        <div class="set-card-actions">
+          ${isCompleted
+            ? `<button type="button" class="btn btn-primary btn-lg btn-view-result">📊 Sonucu İncele</button>
+               <button type="button" class="btn btn-outline btn-sm btn-retry-locked">🔒 Tekrar Çöz</button>`
+            : `<button type="button" class="btn btn-primary btn-lg btn-start-set">${startLabel}</button>`
+          }
+        </div>
       `;
 
-      card.querySelector('button').addEventListener('click', () => tryStartSet(set));
+      if (isCompleted) {
+        card.querySelector('.btn-view-result').addEventListener('click', () => openSavedResult(set, lastAttempt));
+        card.querySelector('.btn-retry-locked').addEventListener('click', () => tryStartSet(set));
+      } else {
+        card.querySelector('.btn-start-set').addEventListener('click', () => tryStartSet(set));
+      }
       container.appendChild(card);
     });
   }
@@ -427,17 +440,8 @@
     const total = questions.length;
     const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
     const duration = state.elapsedSeconds;
-    const avgPerQ = total > 0 ? Math.round(duration / total) : 0;
 
-    els.statCorrect.textContent = String(correct);
-    els.statWrong.textContent = String(wrong);
-    els.statBlank.textContent = String(blank);
-    els.statPercent.textContent = `%${percent}`;
-    els.statDuration.textContent = formatDuration(duration);
-    els.statAvgTime.textContent = `${avgPerQ} sn`;
-    els.resultSubtitle.textContent = `${state.currentSet.title} tamamlandı (${total} soru).`;
-
-    saveHistoryEntry({
+    const entry = {
       setId: state.currentSet.id,
       setTitle: state.currentSet.title || state.currentSet.id,
       date: new Date().toISOString(),
@@ -447,18 +451,51 @@
       blank,
       percent,
       durationSeconds: duration,
-      categoryStats
-    });
+      categoryStats,
+      answers: [...state.answers]
+    };
 
+    saveHistoryEntry(entry);
     renderSetsList();
     renderStats();
+    displayResult(state.currentSet, entry, true);
+  }
+
+  function openSavedResult(set, entry) {
+    if (!set || !entry) return;
+    state.currentSet = set;
+    state.answers = Array.isArray(entry.answers) ? [...entry.answers] : [];
+    displayResult(set, entry, false);
+  }
+
+  function displayResult(set, entry, withConfetti) {
+    const total = Number(entry.total) || set.questions.length;
+    const duration = Number(entry.durationSeconds) || 0;
+    const avgPerQ = total > 0 ? Math.round(duration / total) : 0;
+
+    els.statCorrect.textContent = String(entry.correct);
+    els.statWrong.textContent = String(entry.wrong);
+    els.statBlank.textContent = String(entry.blank);
+    els.statPercent.textContent = `%${entry.percent}`;
+    els.statDuration.textContent = formatDuration(duration);
+    els.statAvgTime.textContent = `${avgPerQ} sn`;
+    els.resultSubtitle.textContent = `${set.title || set.id} • ${formatDateShort(entry.date)} (${total} soru).`;
 
     state.reviewFilter = 'all';
     updateFilterUI();
-    renderReviewList();
+
+    if (Array.isArray(entry.answers) && entry.answers.length) {
+      renderReviewList();
+    } else {
+      els.reviewList.innerHTML = `
+        <div class="loading-state">
+          Bu deneme önceki sürümde tamamlandığı için soru bazlı cevap kaydı saklanmamış. Yeni çözeceğin tüm denemelerde her sorunun cevabı burada görünecek!
+        </div>
+      `;
+    }
 
     showScreen('result');
-    launchConfetti();
+    if (withConfetti) launchConfetti();
   }
 
   function updateFilterUI() {
@@ -858,9 +895,31 @@
   els.btnResume.addEventListener('click', () => togglePause(false));
 
   els.btnQuit.addEventListener('click', () => {
-    stopTimer();
-    showScreen('home');
+    state.wasPausedBeforeQuit = state.isPaused;
+    if (!state.isPaused) {
+      state.isPaused = true;
+      updatePauseUI();
+    }
+    els.quitModal.classList.remove('hidden');
   });
+
+  if (els.btnQuitCancel) {
+    els.btnQuitCancel.addEventListener('click', () => {
+      els.quitModal.classList.add('hidden');
+      if (!state.wasPausedBeforeQuit) {
+        state.isPaused = false;
+        updatePauseUI();
+      }
+    });
+  }
+
+  if (els.btnQuitConfirm) {
+    els.btnQuitConfirm.addEventListener('click', () => {
+      els.quitModal.classList.add('hidden');
+      stopTimer();
+      showScreen('home');
+    });
+  }
 
   els.btnHome.addEventListener('click', () => showScreen('home'));
   els.btnRetry.addEventListener('click', () => {
