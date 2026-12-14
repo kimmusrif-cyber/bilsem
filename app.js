@@ -108,6 +108,7 @@
     Object.entries(screens).forEach(([key, node]) => {
       node.classList.toggle('active', key === name);
     });
+    document.body.classList.toggle('exam-active', name === 'exam');
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
@@ -1042,6 +1043,31 @@
       renderStats();
     });
   }
+
+  // --- Prevent accidental pull-to-refresh / reload during active exam ---
+  let touchStartY = 0;
+  document.addEventListener('touchstart', (e) => {
+    if (e.touches && e.touches.length === 1) {
+      touchStartY = e.touches[0].clientY;
+    }
+  }, { passive: true });
+
+  document.addEventListener('touchmove', (e) => {
+    if (!screens.exam.classList.contains('active')) return;
+    if (window.scrollY <= 0 && e.touches && e.touches.length === 1) {
+      const currentY = e.touches[0].clientY;
+      if (currentY > touchStartY + 8) {
+        e.preventDefault();
+      }
+    }
+  }, { passive: false });
+
+  window.addEventListener('beforeunload', (e) => {
+    if (screens.exam.classList.contains('active')) {
+      e.preventDefault();
+      e.returnValue = '';
+    }
+  });
 
   // --- Service Worker ---
   if ('serviceWorker' in navigator) {

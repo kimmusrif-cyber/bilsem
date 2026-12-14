@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gunes-bilsem-v6';
+const CACHE_NAME = 'gunes-bilsem-v7';
 const CORE_ASSETS = [
   './',
   './index.html',

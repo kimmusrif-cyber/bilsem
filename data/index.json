@@ -15,6 +15,14 @@
     {
       "id": "set-04",
       "file": "data/sets/set-04.json"
+    },
+    {
+      "id": "set-05",
+      "file": "data/sets/set-05.json"
+    },
+    {
+      "id": "set-06",
+      "file": "data/sets/set-06.json"
     }
   ]
 }
