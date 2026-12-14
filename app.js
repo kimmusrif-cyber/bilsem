@@ -4,6 +4,7 @@
   const OPTION_LETTERS = ['A', 'B', 'C', 'D', 'E'];
   const HISTORY_KEY = 'gunes_bilsem_history_v1';
   const PARENT_CODE = 'turuncupatates';
+  const TOTAL_EXAM_SECONDS = 40 * 60;
 
   const screens = {
     home: document.getElementById('screen-home'),
@@ -28,6 +29,10 @@
     timerBarFill: document.getElementById('timer-bar-fill'),
     timerBadge: document.getElementById('timer-badge'),
     timerSeconds: document.getElementById('timer-seconds'),
+    questionDots: document.getElementById('question-dots'),
+    studyBanner: document.getElementById('study-banner'),
+    btnStudyResume: document.getElementById('btn-study-resume'),
+    questionCard: document.getElementById('question-card'),
     questionMedia: document.getElementById('question-media'),
     questionText: document.getElementById('question-text'),
     optionsList: document.getElementById('options-list'),
@@ -42,7 +47,9 @@
     btnQuitCancel: document.getElementById('btn-quit-cancel'),
     btnQuitConfirm: document.getElementById('btn-quit-confirm'),
     pauseOverlay: document.getElementById('pause-overlay'),
+    btnShowQuestionPaused: document.getElementById('btn-show-question-paused'),
     btnResume: document.getElementById('btn-resume'),
+    btnPrev: document.getElementById('btn-prev'),
     selectionHint: document.getElementById('selection-hint'),
     btnNext: document.getElementById('btn-next'),
     resultTitle: document.getElementById('result-title'),
@@ -84,11 +91,13 @@
     selectedOption: null,
     fillValue: '',
     answers: [], // array of number | string | null
-    timePerQuestion: 60,
-    timeLeft: 60,
+    visited: [], // array of boolean
+    totalTimeSeconds: TOTAL_EXAM_SECONDS,
+    timeLeft: TOTAL_EXAM_SECONDS,
     elapsedSeconds: 0,
     timerId: null,
     isPaused: false,
+    studyModeInPause: false,
     wasPausedBeforeQuit: false,
     reviewFilter: 'all', // 'all' | 'mistakes'
     pendingUnlockAction: null
@@ -166,7 +175,6 @@
     list.forEach((set) => {
       const qCount = Array.isArray(set.questions) ? set.questions.length : 0;
       const hasLimit = set.timePerQuestion !== 0;
-      const timeSec = hasLimit ? (Number(set.timePerQuestion) || 60) : 0;
       const lastAttempt = history.find((item) => item.setId === set.id);
       const isCompleted = Boolean(lastAttempt);
 
@@ -177,7 +185,7 @@
           <h3>${escapeHtml(set.title || set.id)}</h3>
           <div class="set-meta">
             <span class="meta-pill">📝 ${qCount} Soru</span>
-            <span class="meta-pill">${hasLimit ? `⏱️ Soru Başı ${timeSec} sn` : '📖 Süresiz'}</span>
+            <span class="meta-pill">${hasLimit ? '⏱️ Toplam 40 dk' : '📖 Süresiz'}</span>
             ${lastAttempt ? `<span class="meta-pill meta-done">✅ Son: ${lastAttempt.correct}/${lastAttempt.total} (%${lastAttempt.percent}) • ${formatDuration(lastAttempt.durationSeconds)}</span>` : ''}
           </div>
         </div>
@@ -229,22 +237,27 @@
     if (!set.questions || !set.questions.length) return;
     stopTimer();
 
+    const total = set.questions.length;
     state.currentSet = set;
     state.currentIndex = 0;
     state.selectedOption = null;
     state.fillValue = '';
-    state.answers = [];
-    state.timePerQuestion = set.timePerQuestion === 0 ? 0 : (Number(set.timePerQuestion) || 60);
+    state.answers = new Array(total).fill(null);
+    state.visited = new Array(total).fill(false);
+    state.totalTimeSeconds = set.timePerQuestion === 0 ? 0 : TOTAL_EXAM_SECONDS;
+    state.timeLeft = state.totalTimeSeconds;
     state.elapsedSeconds = 0;
     state.isPaused = false;
+    state.studyModeInPause = false;
     updatePauseUI();
 
     if (els.timerWrapper) {
-      els.timerWrapper.classList.toggle('hidden', state.timePerQuestion === 0);
+      els.timerWrapper.classList.toggle('hidden', state.totalTimeSeconds === 0);
     }
 
     els.examSetTitle.textContent = set.title || set.id;
     showScreen('exam');
+    startTimer();
     renderQuestion();
   }
 
@@ -255,13 +268,48 @@
     return q.options || [];
   }
 
+  function renderQuestionDots() {
+    if (!els.questionDots || !state.currentSet) return;
+    const questions = state.currentSet.questions;
+    els.questionDots.innerHTML = '';
+
+    questions.forEach((q, idx) => {
+      const ans = state.answers[idx];
+      const isBlank = isAnswerBlank(q, ans);
+      let statusClass = 'dot-unvisited';
+      if (!isBlank) {
+        statusClass = 'dot-answered';
+      } else if (state.visited[idx]) {
+        statusClass = 'dot-blank';
+      }
+
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.className = `q-dot ${statusClass}${idx === state.currentIndex ? ' dot-current' : ''}`;
+      dot.textContent = String(idx + 1);
+      dot.title = `Soru ${idx + 1}`;
+      dot.addEventListener('click', () => goToQuestion(idx));
+      els.questionDots.appendChild(dot);
+    });
+  }
+
+  function goToQuestion(idx) {
+    if (!state.currentSet) return;
+    if (idx < 0 || idx >= state.currentSet.questions.length) return;
+    state.currentIndex = idx;
+    renderQuestion();
+  }
+
   function renderQuestion() {
     const q = state.currentSet.questions[state.currentIndex];
     const total = state.currentSet.questions.length;
     const isTextFill = q.type === 'fill' && (!q.options || !q.options.length);
 
-    state.selectedOption = null;
-    state.fillValue = '';
+    state.visited[state.currentIndex] = true;
+    const savedAns = state.answers[state.currentIndex];
+    state.selectedOption = !isTextFill && typeof savedAns === 'number' ? savedAns : null;
+    state.fillValue = isTextFill && typeof savedAns === 'string' ? savedAns : '';
+
     els.questionCounter.textContent = `Soru ${state.currentIndex + 1} / ${total}`;
     els.questionCategory.textContent = q.category || 'Genel';
     els.questionText.textContent = q.question || '';
@@ -272,19 +320,20 @@
     if (isTextFill) {
       els.optionsList.classList.add('hidden');
       els.fillBox.classList.remove('hidden');
-      els.fillInput.value = '';
-      els.selectionHint.textContent = 'Boşluğa gelecek kelimeyi yazdıktan sonra butona bas.';
-      window.setTimeout(() => els.fillInput.focus(), 50);
+      els.fillInput.value = state.fillValue;
+      els.selectionHint.textContent = 'İstersen boş bırakıp sonraki soruya geçebilirsin.';
+      if (!state.isPaused) window.setTimeout(() => els.fillInput.focus(), 50);
     } else {
       els.fillBox.classList.add('hidden');
       els.optionsList.classList.remove('hidden');
       const opts = getQuestionOptions(q);
       opts.forEach((optText, idx) => {
+        const isSelected = state.selectedOption === idx;
         const btn = document.createElement('button');
         btn.type = 'button';
-        btn.className = 'option-btn';
+        btn.className = `option-btn${isSelected ? ' selected' : ''}`;
         btn.setAttribute('role', 'radio');
-        btn.setAttribute('aria-checked', 'false');
+        btn.setAttribute('aria-checked', String(isSelected));
         btn.innerHTML = `
           <span class="option-letter">${OPTION_LETTERS[idx] || idx + 1}</span>
           <span class="option-text">${escapeHtml(String(optText))}</span>
@@ -292,54 +341,52 @@
         btn.addEventListener('click', () => selectOption(idx));
         els.optionsList.appendChild(btn);
       });
-      els.selectionHint.textContent = 'Bir şık seçtikten sonra aşağıdaki butona bas.';
+      els.selectionHint.textContent = state.selectedOption !== null
+        ? 'Seçimin kaydedildi. İstersen başka soruya geçebilirsin.'
+        : 'İstersen boş bırakıp sonraki soruya geçebilirsin.';
+    }
+
+    if (els.btnPrev) {
+      els.btnPrev.disabled = state.currentIndex === 0;
     }
 
     const isLast = state.currentIndex === total - 1;
     els.btnNext.textContent = isLast ? 'Denemeyi Bitir ✓' : 'Sonraki Soru →';
-    els.btnNext.disabled = true;
+    els.btnNext.disabled = false;
 
-    startTimer();
+    renderQuestionDots();
   }
 
   function selectOption(idx) {
     if (state.isPaused) return;
-    state.selectedOption = idx;
+    // Clicking the already selected option clears it (marks as blank)
+    const nextVal = state.selectedOption === idx ? null : idx;
+    state.selectedOption = nextVal;
+    state.answers[state.currentIndex] = nextVal;
 
     const buttons = els.optionsList.querySelectorAll('.option-btn');
     buttons.forEach((btn, i) => {
-      const isSelected = i === idx;
+      const isSelected = i === nextVal;
       btn.classList.toggle('selected', isSelected);
       btn.setAttribute('aria-checked', isSelected ? 'true' : 'false');
     });
 
-    els.btnNext.disabled = false;
-    els.selectionHint.textContent = 'Seçimin hazır! Devam etmek için butona basabilirsin.';
-  }
-
-  function commitAnswer(answerIdx) {
-    stopTimer();
-    state.answers.push(answerIdx);
-
-    if (state.currentIndex + 1 < state.currentSet.questions.length) {
-      state.currentIndex += 1;
-      renderQuestion();
-    } else {
-      finishExam();
-    }
+    els.selectionHint.textContent = nextVal !== null
+      ? 'Seçimin kaydedildi. İstersen sonraki soruya geçebilirsin.'
+      : 'Soru boş bırakıldı. İstersen sonraki soruya geçebilirsin.';
+    renderQuestionDots();
   }
 
   // --- Timer ---
   function startTimer() {
     stopTimer();
-    if (state.timePerQuestion === 0) {
+    if (state.totalTimeSeconds === 0) {
       state.timerId = window.setInterval(() => {
         if (!state.isPaused) state.elapsedSeconds += 1;
       }, 1000);
       return;
     }
 
-    state.timeLeft = state.timePerQuestion;
     updateTimerUI();
 
     state.timerId = window.setInterval(() => {
@@ -349,7 +396,7 @@
       updateTimerUI();
 
       if (state.timeLeft <= 0) {
-        commitAnswer(null); // Süre doldu -> Boş
+        finishExam();
       }
     }, 1000);
   }
@@ -361,25 +408,36 @@
     }
   }
 
+  function formatClock(totalSec) {
+    const s = Math.max(0, Math.floor(totalSec));
+    const mins = Math.floor(s / 60);
+    const secs = s % 60;
+    return `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
+  }
+
   function updateTimerUI() {
     const t = Math.max(0, state.timeLeft);
-    const ratio = state.timePerQuestion > 0 ? (t / state.timePerQuestion) * 100 : 0;
+    const ratio = state.totalTimeSeconds > 0 ? (t / state.totalTimeSeconds) * 100 : 0;
 
     let colorClass = 'state-green';
-    if (t <= 10) {
+    if (t <= 420) {
       colorClass = 'state-red';
-    } else if (t <= 30) {
+    } else if (t <= 1200) {
       colorClass = 'state-yellow';
     }
 
-    els.timerSeconds.textContent = String(t);
+    els.timerSeconds.textContent = formatClock(t);
     els.timerBarFill.style.width = `${ratio}%`;
     els.timerBarFill.className = `timer-bar-fill ${colorClass}`;
     els.timerBadge.className = `timer-badge ${colorClass}`;
   }
 
   function togglePause(forceState) {
-    state.isPaused = typeof forceState === 'boolean' ? forceState : !state.isPaused;
+    const nextPaused = typeof forceState === 'boolean' ? forceState : !state.isPaused;
+    state.isPaused = nextPaused;
+    if (!nextPaused) {
+      state.studyModeInPause = false;
+    }
     updatePauseUI();
   }
 
@@ -387,7 +445,13 @@
     els.btnPause.setAttribute('aria-pressed', String(state.isPaused));
     els.pauseIcon.textContent = state.isPaused ? '▶' : '⏸';
     els.pauseLabel.textContent = state.isPaused ? 'Devam Et' : 'Duraklat';
-    els.pauseOverlay.classList.toggle('hidden', !state.isPaused);
+    els.pauseOverlay.classList.toggle('hidden', !(state.isPaused && !state.studyModeInPause));
+    if (els.studyBanner) {
+      els.studyBanner.classList.toggle('hidden', !(state.isPaused && state.studyModeInPause));
+    }
+    if (els.questionCard) {
+      els.questionCard.classList.toggle('is-locked', state.isPaused && state.studyModeInPause);
+    }
   }
 
   function normalizeText(val) {
@@ -853,11 +917,12 @@
   if (els.fillInput) {
     els.fillInput.addEventListener('input', () => {
       state.fillValue = els.fillInput.value;
-      const hasVal = state.fillValue.trim().length > 0;
-      els.btnNext.disabled = !hasVal;
-      els.selectionHint.textContent = hasVal
-        ? 'Cevabın hazır! Devam etmek için butona basabilirsin.'
-        : 'Boşluğa gelecek kelimeyi yazdıktan sonra butona bas.';
+      const trimmed = state.fillValue.trim();
+      state.answers[state.currentIndex] = trimmed ? trimmed : null;
+      els.selectionHint.textContent = trimmed
+        ? 'Cevabın kaydedildi. İstersen sonraki soruya geçebilirsin.'
+        : 'İstersen boş bırakıp sonraki soruya geçebilirsin.';
+      renderQuestionDots();
     });
   }
 
@@ -879,20 +944,36 @@
     els.btnParentCancel.addEventListener('click', closeParentModal);
   }
 
+  if (els.btnPrev) {
+    els.btnPrev.addEventListener('click', () => {
+      if (state.currentIndex > 0) {
+        goToQuestion(state.currentIndex - 1);
+      }
+    });
+  }
+
   els.btnNext.addEventListener('click', () => {
-    const q = state.currentSet.questions[state.currentIndex];
-    const isTextFill = q && q.type === 'fill' && (!q.options || !q.options.length);
-    if (isTextFill) {
-      if (!state.fillValue.trim()) return;
-      commitAnswer(state.fillValue.trim());
+    if (!state.currentSet) return;
+    if (state.currentIndex + 1 < state.currentSet.questions.length) {
+      goToQuestion(state.currentIndex + 1);
     } else {
-      if (state.selectedOption === null) return;
-      commitAnswer(state.selectedOption);
+      finishExam();
     }
   });
 
   els.btnPause.addEventListener('click', () => togglePause());
   els.btnResume.addEventListener('click', () => togglePause(false));
+
+  if (els.btnShowQuestionPaused) {
+    els.btnShowQuestionPaused.addEventListener('click', () => {
+      state.studyModeInPause = true;
+      updatePauseUI();
+    });
+  }
+
+  if (els.btnStudyResume) {
+    els.btnStudyResume.addEventListener('click', () => togglePause(false));
+  }
 
   els.btnQuit.addEventListener('click', () => {
     state.wasPausedBeforeQuit = state.isPaused;

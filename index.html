@@ -147,8 +147,15 @@
           <div id="timer-bar-fill" class="timer-bar-fill state-green"></div>
         </div>
         <div id="timer-badge" class="timer-badge state-green">
-          <span id="timer-seconds">60</span> sn
+          <span id="timer-seconds">40:00</span>
         </div>
+      </div>
+
+      <div id="question-dots" class="question-dots" aria-label="Soru Gezgini"></div>
+
+      <div id="study-banner" class="study-banner hidden">
+        <span>⏸️ Süre duraklatıldı — Anlatım Modu (Soruyu inceliyorsunuz)</span>
+        <button type="button" id="btn-study-resume" class="btn btn-primary btn-sm">▶ Devam Et</button>
       </div>
 
       <div class="question-stage">
@@ -167,15 +174,19 @@
           <div class="pause-box">
             <div class="pause-emoji" aria-hidden="true">⏸️</div>
             <h2 id="pause-title">Deneme Duraklatıldı</h2>
-            <p>Süre durduruldu. Hazır olduğunda devam edebilirsin.</p>
-            <button type="button" id="btn-resume" class="btn btn-primary btn-lg">Devam Et</button>
+            <p>Süre durduruldu. İstersen soruyu açıp birlikte inceleyebilirsiniz.</p>
+            <div class="pause-actions">
+              <button type="button" id="btn-show-question-paused" class="btn btn-outline btn-lg">👁️ Soruyu Göster (Anlat)</button>
+              <button type="button" id="btn-resume" class="btn btn-primary btn-lg">▶ Devam Et</button>
+            </div>
           </div>
         </div>
       </div>
 
       <footer class="exam-footer">
-        <p id="selection-hint" class="selection-hint">Bir şık seçtikten sonra aşağıdaki butona bas.</p>
-        <button type="button" id="btn-next" class="btn btn-primary btn-lg btn-next" disabled>
+        <button type="button" id="btn-prev" class="btn btn-outline btn-lg">← Önceki</button>
+        <p id="selection-hint" class="selection-hint">İstersen boş bırakıp sonraki soruya geçebilirsin.</p>
+        <button type="button" id="btn-next" class="btn btn-primary btn-lg btn-next">
           Sonraki Soru →
         </button>
       </footer>
