@@ -173,7 +173,7 @@
 
     const history = loadHistory();
     container.innerHTML = '';
-    list.forEach((set) => {
+    [...list].reverse().forEach((set) => {
       const qCount = Array.isArray(set.questions) ? set.questions.length : 0;
       const hasLimit = set.timePerQuestion !== 0;
       const lastAttempt = history.find((item) => item.setId === set.id);

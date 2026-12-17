@@ -1,9 +1,9 @@
-const CACHE_NAME = 'gunes-bilsem-v8';
+const CACHE_NAME = 'gunes-bilsem-v9';
 const CORE_ASSETS = [
   './',
   './index.html',
   './styles.css?v=8',
-  './app.js?v=8',
+  './app.js?v=9',
   './manifest.json',
   './assets/icon.svg',
   './data/index.json'
