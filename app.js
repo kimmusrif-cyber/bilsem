@@ -172,8 +172,13 @@
     }
 
     const history = loadHistory();
+    const completedIds = new Set(history.map((item) => item.setId));
+    const orderedList = [
+      ...list.filter((set) => !completedIds.has(set.id)),
+      ...list.filter((set) => completedIds.has(set.id))
+    ];
     container.innerHTML = '';
-    [...list].reverse().forEach((set) => {
+    orderedList.forEach((set) => {
       const qCount = Array.isArray(set.questions) ? set.questions.length : 0;
       const hasLimit = set.timePerQuestion !== 0;
       const lastAttempt = history.find((item) => item.setId === set.id);
