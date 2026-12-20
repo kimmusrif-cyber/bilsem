@@ -1,3 +1,4 @@
 gemini-code-*.json
+*.pdf
 .DS_Store
 Thumbs.db

@@ -63,6 +63,8 @@
     btnOpenStats: document.getElementById('btn-open-stats'),
     statsBadgeCount: document.getElementById('stats-badge-count'),
     btnStatsBack: document.getElementById('btn-stats-back'),
+    statsTabBilsem: document.getElementById('stats-tab-bilsem'),
+    statsTabBooks: document.getElementById('stats-tab-books'),
     statsEmpty: document.getElementById('stats-empty'),
     statsContent: document.getElementById('stats-content'),
     btnClearHistory: document.getElementById('btn-clear-history'),
@@ -86,6 +88,7 @@
     sets: [],
     books: [],
     activeModule: 'bilsem',
+    statsModule: 'bilsem',
     currentSet: null,
     currentIndex: 0,
     selectedOption: null,
@@ -514,6 +517,7 @@
     const entry = {
       setId: state.currentSet.id,
       setTitle: state.currentSet.title || state.currentSet.id,
+      module: getSetModule(state.currentSet),
       date: new Date().toISOString(),
       total,
       correct,
@@ -716,11 +720,24 @@
     }
   }
 
+  function getSetModule(set) {
+    if (set && state.books.some((b) => b.id === set.id)) return 'books';
+    return 'bilsem';
+  }
+
+  function getEntryModule(item) {
+    if (item && (item.module === 'books' || item.module === 'bilsem')) return item.module;
+    if (item && String(item.setId || '').startsWith('book-')) return 'books';
+    return 'bilsem';
+  }
+
   function renderStats() {
-    const history = loadHistory();
+    const allHistory = loadHistory();
     if (els.statsBadgeCount) {
-      els.statsBadgeCount.textContent = String(history.length);
+      els.statsBadgeCount.textContent = String(allHistory.length);
     }
+
+    const history = allHistory.filter((item) => getEntryModule(item) === state.statsModule);
 
     if (!history.length) {
       els.statsEmpty.classList.remove('hidden');
@@ -1027,10 +1044,27 @@
 
   if (els.btnOpenStats) {
     els.btnOpenStats.addEventListener('click', () => {
-      renderStats();
+      switchStatsModule(state.activeModule);
       showScreen('stats');
     });
   }
+
+  function switchStatsModule(mod) {
+    state.statsModule = mod;
+    const isBilsem = mod === 'bilsem';
+    if (els.statsTabBilsem) {
+      els.statsTabBilsem.classList.toggle('active', isBilsem);
+      els.statsTabBilsem.setAttribute('aria-selected', String(isBilsem));
+    }
+    if (els.statsTabBooks) {
+      els.statsTabBooks.classList.toggle('active', !isBilsem);
+      els.statsTabBooks.setAttribute('aria-selected', String(!isBilsem));
+    }
+    renderStats();
+  }
+
+  if (els.statsTabBilsem) els.statsTabBilsem.addEventListener('click', () => switchStatsModule('bilsem'));
+  if (els.statsTabBooks) els.statsTabBooks.addEventListener('click', () => switchStatsModule('books'));
 
   if (els.btnStatsBack) {
     els.btnStatsBack.addEventListener('click', () => showScreen('home'));

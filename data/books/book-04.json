@@ -1,0 +1,502 @@
+{
+  "id": "book-04",
+  "title": "Lütfen Erime! - Tam Kitap Testi (40 Soru)",
+  "timePerQuestion": 0,
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ormanda kış uykusuna yatmak istemeyen bazı genç hayvanlar ilk olarak ne yaparak tepkilerini göstermişlerdi?",
+      "image": null,
+      "options": [
+        "Yargıç ayının evinin önünde şarkı söylemişlerdi",
+        "Orman gazetesine yazı yazıp imza toplamışlardı",
+        "Kuşlarla birlikte sıcak ülkelere uçmuşlardı",
+        "Tüm ansiklopedileri gölün ortasına atmışlardı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 4'te orman gazetesine kış mevsiminin diğerlerinden farklı olmadığını yazıp imza topladıkları anlatılıyor."
+    },
+    {
+      "id": 2,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Orman ikiye bölününce kurulan mahkemede yaşlı yargıç ayı, herkesin mutlaka kış uykusuna yatması gerektiğine karar verdi.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 5'te yaşlı yargıç ayı 'İsteyen istediğini yapsın' diye kararını açıkladı."
+    },
+    {
+      "id": 3,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kuşlar ormanı terk edince ormanda '........' dışında tek bir kuş kalmamıştı. (Kuşun adını yaz)",
+      "image": null,
+      "answerText": "baykuş",
+      "acceptedAnswers": ["baykuş", "baykuşun"],
+      "explanation": "Sayfa 5'te 'Ormanda baykuşun dışında tek bir kuş kalmamıştı' deniyor."
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kar tam kaç gün sürmüş ve baykuş verandasında sütünü yudumlarken kimlerin buz pistine dönen gölde paten kaymasını izlemişti?",
+      "image": null,
+      "options": [
+        "İki gün - sincapların",
+        "Üç gün - şaşkın farelerin",
+        "Beş gün - genç ayıların",
+        "Bir hafta - tavşanların"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 7'de karın tam üç gün sürdüğü ve şaşkın birkaç farenin ayaklarına paten geçirip kaydığı yazıyor."
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kış mevsimini seven küçük ayıcık rüyasında çocuklarla kayarken onları neresine oturtup en yüksek tepeden aşağıya kaymıştı?",
+      "image": null,
+      "options": [
+        "Geniş sırtına",
+        "Koca göbeğine",
+        "Kalın omuzlarına",
+        "Tahta kızağına"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 9'da 'rüyasında tüm çocukları koca göbeğine oturtup en yüksek tepeden aşağıya uçarcasına kaymıştı' yazıyor."
+    },
+    {
+      "id": 6,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Genç ayılar da tıpkı kuşlar gibi kış uykusuna yatmak yerine gezip görmek için başka ülkelere gitmişlerdi.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 9'da genç ayıların da kuşlar gibi gezip görmek için başka ülkelere gittiği ve yaz gelince dönecekleri anlatılıyor."
+    },
+    {
+      "id": 7,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Küçük ayıcık pişirdiği '........' kış kurabiyelerinin kokusu dışarıya sızmasın diye kapı ve pencere kenarlarını kalın battaniyelerle kapatıyordu. (Kurabiyenin çeşidini yaz)",
+      "image": null,
+      "answerText": "zencefilli",
+      "acceptedAnswers": ["zencefilli", "zencefil"],
+      "explanation": "Sayfa 10'da 'Bir de pişirdiği zencefilli kış kurabiyeleri vardı' deniyor."
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık, şehirdeki çocukları gizlice izlerken neden onların ne söylediğini anlayamamıştı?",
+      "image": null,
+      "options": [
+        "Çok uzaktaki tepeden rüzgâr sesleri geldiği için",
+        "İnsanların ayılar kadar güzel konuşamayıp sadece ilkel bazı sesler çıkardığını düşündüğü için",
+        "Çocuklar çok kısık sesle fısıldaştıkları için",
+        "Ağzını kollarıyla kapattığı için kulakları duymadığından"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 12-13'te 'çünkü insanlar ayılar kadar güzel konuşamıyorlardı. Sadece ilkel bazı sesler çıkarabiliyorlardı' ifadesi geçiyor."
+    },
+    {
+      "id": 9,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Ayıcık komik kardan adamın yanına ilk yaklaştığında önce koca göbeğine, sonra da havuç burnuna dokundu.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 14'te 'Ayıcık, kar adamın önce havuç burnuna, sonra koca göbeğine dokundu' yazıyor."
+    },
+    {
+      "id": 10,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Ayıcık bu komik adamın adının 'kar adam' değil '........' olduğunu bizzat onun kendisinden öğrendi.",
+      "image": null,
+      "answerText": "kardan adam",
+      "acceptedAnswers": ["kardan adam", "kardanadam"],
+      "explanation": "Sayfa 16'da adının 'kardan adam' olduğunu öğrendiği yazıyor."
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kardan adam neden çocuklara çok içerlemişti ve gözyaşlarını neyle silmişti?",
+      "image": null,
+      "options": [
+        "Burnunu yamuk taktıkları için - şapkasıyla",
+        "Bir süre sonra onu unutup evlerine gittikleri için - atkısının ucuyla",
+        "Onu güneşin altında bıraktıkları için - eldiveniyle",
+        "Kar topuyla vurdukları için - koluyla"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 17'de çocukların bir süre sonra onu unutup evlerine gitmelerine içerlediği ve atkısının ucuyla gözyaşlarını sildiği anlatılıyor."
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık kardan adamı yuvasına götürürken tepeden aşağı yuvarlandıklarında ayıcık neden ilk gördüğünde gülmeyip çok korktu?",
+      "image": null,
+      "options": [
+        "Kardan adamın havuç burnu kırıldığı için",
+        "Kardan adamın sadece gözleriyle burnu değil ağzı da yer değiştirip alnında açılıp kapanan koca bir ağız olduğu için",
+        "Kardan adam ikiye bölünüp erimeye başladığı için",
+        "Çocuklar uyanıp peşlerinden koştuğu için"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 20-21'de sadece gözleriyle burnu değil ağzının da yer değiştirdiği, alnında açılıp kapanan koca bir ağız ve çenesinde iki göz olduğu yazıyor."
+    },
+    {
+      "id": 13,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Ayıcık korkup kardan adamı tepeden fırlatınca kardan adamın kafası bir ağacın dalında asılı kalmıştır.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 20'de 'Kafası ise hoop bir ağacın dalında asılı kaldı' deniyor."
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kardan adamın o ana kadar kurduğu en uzun cümle aşağıdakilerden hangisiydi?",
+      "image": null,
+      "options": [
+        "Elbette sevildiğini ve sevginin her şeyden değerli olduğunu o da biliyordu.",
+        "Merak etme ayıcık. Bana zarar vermedin. Sadece kafam ile gövdemi birleştirirsen çok daha mutlu olurum.",
+        "Çocuklar çok seviyor sizi, şanslı olduğunuzu bilmenizi isterim.",
+        "Sevgili dostum tüm tahtaları bana yaklaştırır mısın?"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 20'de bu sözlerin kardan adamın şimdiye kadar kurduğu en uzun cümle olduğu belirtiliyor."
+    },
+    {
+      "id": 15,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kardan adam ve ayıcık ormana ulaşıp yuvaya giderken onları '........' dışında kimsecikler görmedi.",
+      "image": null,
+      "answerText": "baykuşun",
+      "acceptedAnswers": ["baykuşun", "baykuş"],
+      "explanation": "Sayfa 22'de 'Kardan adam ve ayıcığı, baykuşun dışında kimsecikler görmedi' yazıyor."
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcığın evinde sohbet ederlerken kardan adamın ağzı neden yavaş yavaş erimeye başlamıştı?",
+      "image": null,
+      "options": [
+        "Şöminenin çok yakınına oturduğu için",
+        "Zencefilli sıcak kurabiyeden yediği için",
+        "Yanlışlıkla ayıcığın sıcak sütünü içtiği için",
+        "Battaniyelerin altında terlediği için"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sayfa 22'de 'bir defasında yanlışlıkla ayıcığın sıcak sütünü içmiş ağzı yavaş yavaş erimeye başlamıştı' deniyor."
+    },
+    {
+      "id": 17,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Buz tutmuş gölde kayarlarken ayıcık ustalıkla dengede duruyor, kardan adam ise sürekli kayıp düşüyordu.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 25'te kardan adamın buz üzerinde ustalıkla durabildiği, ayıcığın ise iki adım atamadan sürekli kayıp düştüğü anlatılıyor."
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Gölde kar topu oynarlarken en büyük kar topunu neden ayıcık yapıyordu?",
+      "image": null,
+      "options": [
+        "Karları ayaklarıyla topladığı için",
+        "Kocaman elleri olduğu için",
+        "Çocuklardan öğrendiği özel bir tekniği bildiği için",
+        "Hiç yorulmadığı için"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 26'da 'Elbette en büyük kar topunu ayıcık yapıyordu çünkü kocaman elleri vardı' yazıyor."
+    },
+    {
+      "id": 19,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Gölde kar topu oynarlarken ayıcığın attığı kar topu yere düşmüyor, kardan adamın yüzünde koca bir '........' gibi yapışıp kalıyordu.",
+      "image": null,
+      "answerText": "sivilce",
+      "acceptedAnswers": ["sivilce"],
+      "explanation": "Sayfa 26'da 'yüzünde koca bir sivilce gibi yapışıp kalıyordu' benzetmesi yapılıyor."
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık sessizce kardan adamın kafasını çıkarıp fırlattığında kafası kimin üzerine düştü?",
+      "image": null,
+      "options": [
+        "Gölde kayan farelerin",
+        "Verandasında oturan baykuşun",
+        "Ağacın altındaki kirpinin",
+        "Kızak kayan çocukların"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 26'da 'kafasını verandasında oturmuş bu iki çılgın arkadaşı izleyen baykuşa fırlatmıştı' yazıyor."
+    },
+    {
+      "id": 21,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Baykuş koca bir kar yığınının içinde kaldığında sadece ince küçük bacakları görünüyordu.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 28'de 'sadece ince küçük bacakları görünüyordu' deniyor."
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık kafasız kardan adamı yuvasına götürüp ilk kafayı yaptığında nasıl bir kafa olmuştu?",
+      "image": null,
+      "options": [
+        "Gövdesinden bile büyük, yamuk bir kafa",
+        "Miniminnacık, iki göz ve bir ağzın güçlükle sığdığı, burunsuz bir kafa",
+        "Üçgen şeklinde, uzun burunlu bir kafa",
+        "Tam yuvarlak ve çok düzgün bir kafa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 30'da yaptığı kafanın miniminnacık olduğu, iki göz bir ağzın güçlükle sığdığı ve burun yapmaya gerek kalmadığı anlatılıyor."
+    },
+    {
+      "id": 23,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Ayıcık kardan adama biraz daha büyük kafa yaptığında, koca bir '........' parçasıyla fazlasıyla uzun bir burun yaptı.",
+      "image": null,
+      "answerText": "tahta",
+      "acceptedAnswers": ["tahta"],
+      "explanation": "Sayfa 31'de 'Hem bu sefer koca bir tahta parçasıyla uzun bir burun da yapmıştı' yazıyor."
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kardan adamın fazla uzun olan yeni burnu sağa sola döndüğünde ayıcığın elindeki neye çarpıp ayıcığın kafasına geçirmişti?",
+      "image": null,
+      "options": [
+        "Süt bardağını",
+        "Meyve kâsesini",
+        "Kurabiye tepsisini",
+        "Bal kavanozunu"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 31'de 'Kardan adamın burnu ayıcığın elindeki meyve kâsesine çarpınca kâse havalanıp ayıcığın kafasına geçiverdi' yazıyor."
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kardan adam mükemmel bir tahta kızak yapmayı yıllar önce nereden öğrenmişti?",
+      "image": null,
+      "options": [
+        "Yaşlı yargıç ayının kitabından okumuştu",
+        "Birkaç kış önce bir marangozun bahçesindeyken pencereden izleyip aklına yazmıştı",
+        "Şehirdeki çocukların kızak yapışını izlemişti",
+        "Baykuş ona nasıl yapılacağını anlatmıştı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 35'te birkaç kış önce bir marangozun bahçesindeyken pencereden izleyip aklına yazdığı anlatılıyor."
+    },
+    {
+      "id": 26,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Kardan adam kızağı yapmaya başlamadan önce bulunduğu yerdeki karlara bir kızak çizmişti.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 34'te 'Kardan adam, önce bulunduğu yerdeki karlara bir kızak çizdi' yazıyor."
+    },
+    {
+      "id": 27,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Ayıcık ile kardan adam havanın kararmasını beklerken biraz kitap okuyup biraz da '........' oynamışlardı. (Oyunun adını yaz)",
+      "image": null,
+      "answerText": "satranç",
+      "acceptedAnswers": ["satranç"],
+      "explanation": "Sayfa 36'da 'Ayıcık, kardan adama biraz kitap okumuş biraz da satranç oynamışlardı' yazıyor."
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık baykuştan özür dilemek için hazırladığı çikolatalı kek kutusunun üzerine en son (kardan adamın fikriyle) ne yazdı?",
+      "image": null,
+      "options": [
+        "Sevgilerle. Ayıcık.",
+        "Bir Dost",
+        "Afiyet Olsun. Sevgilerle.",
+        "Özür Dilerim. Komşun."
+      ],
+      "answerIndex": 2,
+      "explanation": "Sayfa 37'de kardan adamın 'Neden sadece Afiyet Olsun. Sevgilerle. yazmıyorsun' dediği ve ayıcığın da bu notu yazıp kurdeleyle bağladığı anlatılıyor."
+    },
+    {
+      "id": 29,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Ayıcık kek kutusunu baykuşun verandasına gizlice bıraktığında, baykuş ayıcığı penceresinden görmüş ama hiç ses çıkarmamıştır.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 0,
+      "explanation": "Doğru! Sayfa 39'da 'Elbette baykuş ayıcığın nasıl büyük zahmetlerle kutuyu getirdiğini penceresinden görmüştü. Ama hiç ses çıkarmadı' yazıyor."
+    },
+    {
+      "id": 30,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Ayıcık kek kutusunu götürürken kimseye görünmemek için '........' ucunda yürüyordu.",
+      "image": null,
+      "answerText": "parmaklarının",
+      "acceptedAnswers": ["parmaklarının", "parmak", "parmakları"],
+      "explanation": "Sayfa 38'de 'Zavallıcık parmaklarının ucunda yürüyordu' yazıyor."
+    },
+    {
+      "id": 31,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Yüksek tepeden kızakla son kez kaydıklarında kardan adam ayıcığın altında kalınca kafası nasıl oldu?",
+      "image": null,
+      "options": [
+        "İkiye bölündü",
+        "Dümdüz oldu",
+        "Ağacın dalına takıldı",
+        "Tam yuvarlak oldu"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 41'de 'kardan adam, ayıcığın altında kalınca kafası dümdüz oldu' deniyor."
+    },
+    {
+      "id": 32,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık kardan adama yeni bir kafa yapıp cebinden çıkardığı aynayı tuttuğunda, yaptığı kafa hangi şekle benziyordu?",
+      "image": null,
+      "options": [
+        "Küçük bir kareye",
+        "Yamuk bir üçgene",
+        "Büyük bir beşgene",
+        "İnce bir çubuğa"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 42'de 'Yuvarlak değil de yamuk bir üçgene benziyordu' yazıyor."
+    },
+    {
+      "id": 33,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Akşam olduğunda kardan adam soğukta tek başına kalmasın diye ayıcık da yatağını bahçeye çıkarıp dışarıda uyumuştur.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 42-43'te kardan adamın ayıcığın soğukta uyumasına gönlünün razı olmadığı, ayıcığın da yuvasında pencerenin önünde kıvrılıp uyuyarak birbirlerini görebildikleri yazıyor."
+    },
+    {
+      "id": 34,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Kardan adam en çok ayıcığın ona kitap okumasından hoşlanıyor, hele '........' hikâyesine bayılıyordu. (İki kelime yaz)",
+      "image": null,
+      "answerText": "kış masalı",
+      "acceptedAnswers": ["kış masalı"],
+      "explanation": "Sayfa 44'te 'Hele kış masalı hikâyesine bayılmıştı' yazıyor."
+    },
+    {
+      "id": 35,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Ayıcık her seferinde okuduğu kitabın sonunu neden değiştiriyordu?",
+      "image": null,
+      "options": [
+        "Kitabın son sayfaları yırtık olduğu için",
+        "Masalın sonunda kardan adam eriyip bir avuç suya dönüştüğü ve arkadaşını üzmek istemediği için",
+        "Kardan adam hep farklı sonlar duymak istediği için",
+        "Baykuş yeni bir son yazmasını söylediği için"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 46'da masalın sonunda kardan adamın eriyip bir avuç suya dönüştüğü, ayıcığın da bu gereksiz bilgiyle arkadaşını üzmek istemediği yazıyor."
+    },
+    {
+      "id": 36,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Marangozun tahtalara nasıl şekil verdiğini hatırlayan kardan adam, marangozun tahtayı ne olana kadar yonttuğunu görmüştü?",
+      "image": null,
+      "options": [
+        "Bir ayna gibi parlayana kadar",
+        "Bir su damlası olana kadar",
+        "Bir yaprak kadar ince olana kadar",
+        "Bir kızak tekerleği olana kadar"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayfa 35'te 'Onun tahtalara nasıl şekil verdiğini bir su damlası olana kadar pencereden izleyip aklına yazmıştı' ifadesi geçiyor."
+    },
+    {
+      "id": 37,
+      "type": "tf",
+      "category": "Kitap • Doğru / Yanlış",
+      "question": "Gölde kayan farelerin hikâyesini dinlerken kardan adam da ayıcıkla birlikte katıla katıla gülmüştü.",
+      "image": null,
+      "options": ["Doğru", "Yanlış"],
+      "answerIndex": 1,
+      "explanation": "Yanlış! Sayfa 16'da ayıcık anlatırken katıla katıla gülüyor, kardan adam ise şaşkın şaşkın bakıyordu."
+    },
+    {
+      "id": 38,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Ayıcık kardan adama ilk kek kutusunu hazırladığında önce 'Sevgilerle. Ayıcık.' yazdı, sonra onu çizip '........' yazdı ama beğenmeyip onu da sildi. (İki kelime yaz)",
+      "image": null,
+      "answerText": "bir dost",
+      "acceptedAnswers": ["bir dost"],
+      "explanation": "Sayfa 37'de önce adını çizip posta kutusundaki nota 'Bir Dost' yazdığı, onu da beğenmeyince sildiği anlatılıyor."
+    },
+    {
+      "id": 39,
+      "type": "mcq",
+      "category": "Kitap • Çoktan Seçmeli",
+      "question": "Kitabın başındaki büyük tartışmada bazı genç hayvanlar kış uykusu kararını neden saçma buluyordu?",
+      "image": null,
+      "options": [
+        "Kış mevsiminin diğer mevsimlerden farklı olmadığını ve uykuda geçirmek istemediklerini düşündükleri için",
+        "Yeterince yiyecek toplayamadıkları için",
+        "Mağaralar çok soğuk olduğu için",
+        "Baykuş onları uyandırdığı için"
+      ],
+      "answerIndex": 0,
+      "explanation": "Sayfa 4'te kış mevsiminin diğer mevsimlerden farklı olmadığını ve uykuda geçirmek istemediklerini yazmışlardı."
+    },
+    {
+      "id": 40,
+      "type": "fill",
+      "category": "Kitap • Boşluk Doldurma",
+      "question": "Ayıcık, gökyüzünün bulutlardan bakınca daha farklı göründüğünü anlatan kardan adamı dinlerken, gizlice arkasına '........' yapıp saklıyordu. (İki kelime veya tek kelime)",
+      "image": null,
+      "answerText": "kar topları",
+      "acceptedAnswers": ["kar topları", "kartopu", "kar topu"],
+      "explanation": "Sayfa 25'te 'bir yandan da kar topları yapıp arkasına saklıyordu' yazıyor."
+    }
+  ]
+}

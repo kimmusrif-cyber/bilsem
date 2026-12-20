@@ -11,6 +11,10 @@
     {
       "id": "book-03",
       "file": "data/books/book-03.json"
+    },
+    {
+      "id": "book-04",
+      "file": "data/books/book-04.json"
     }
   ]
 }

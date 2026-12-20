@@ -62,8 +62,17 @@
         <button type="button" id="btn-clear-history" class="btn btn-ghost btn-sm">Temizle</button>
       </header>
 
+      <div class="module-tabs" role="tablist" aria-label="İstatistik Modülü Seçimi">
+        <button type="button" id="stats-tab-bilsem" class="module-tab active" role="tab" aria-selected="true">
+          🧠 BİLSEM Denemeleri
+        </button>
+        <button type="button" id="stats-tab-books" class="module-tab" role="tab" aria-selected="false">
+          📚 Kitap Okuma Testleri
+        </button>
+      </div>
+
       <div id="stats-empty" class="loading-state hidden">
-        Henüz tamamlanmış bir deneme yok. İlk denemeyi çözdüğünde tüm gidişatın burada görünecek!
+        Bu bölümde henüz tamamlanmış bir test yok.
       </div>
 
       <div id="stats-content">
@@ -276,6 +285,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10"></script>
+  <script src="./app.js?v=11"></script>
 </body>
 </html>
