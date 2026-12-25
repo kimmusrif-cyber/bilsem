@@ -39,6 +39,22 @@
     {
       "id": "set-10",
       "file": "data/sets/set-10.json"
+    },
+    {
+      "id": "set-11",
+      "file": "data/sets/set-11.json"
+    },
+    {
+      "id": "set-12",
+      "file": "data/sets/set-12.json"
+    },
+    {
+      "id": "set-13",
+      "file": "data/sets/set-13.json"
+    },
+    {
+      "id": "set-14",
+      "file": "data/sets/set-14.json"
     }
   ]
 }

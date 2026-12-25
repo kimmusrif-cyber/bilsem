@@ -1,0 +1,693 @@
+{
+  "id": "set-11",
+  "title": "Deneme 11 - Sınav Provası 1",
+  "timePerQuestion": 60,
+  "questions": [
+    {
+      "id": 1,
+      "category": "Görsel Matris",
+      "question": "Tabloda her satırda aynı şekil, her sütunda aynı renk vardır. Soru işareti yerine ne gelmelidir?",
+      "image": "<svg viewBox='0 0 210 210' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='180' height='180' rx='10' fill='#FFF' stroke='#64748B' stroke-width='3'/><line x1='75' y1='15' x2='75' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='135' y1='15' x2='135' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='75' x2='195' y2='75' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='135' x2='195' y2='135' stroke='#CBD5E1' stroke-width='2'/><g transform='translate(45,45)'><circle cx='0' cy='0' r='14' fill='#EF4444'/></g><g transform='translate(105,45)'><circle cx='0' cy='0' r='14' fill='#3B82F6'/></g><g transform='translate(165,45)'><circle cx='0' cy='0' r='14' fill='#10B981'/></g><g transform='translate(45,105)'><rect x='-13' y='-13' width='26' height='26' rx='2' fill='#EF4444'/></g><g transform='translate(105,105)'><rect x='-13' y='-13' width='26' height='26' rx='2' fill='#3B82F6'/></g><g transform='translate(165,105)'><rect x='-13' y='-13' width='26' height='26' rx='2' fill='#10B981'/></g><g transform='translate(45,165)'><polygon points='0,-14 14,14 -14,14' fill='#EF4444'/></g><g transform='translate(105,165)'><polygon points='0,-14 14,14 -14,14' fill='#3B82F6'/></g><rect x='139' y='139' width='52' height='52' rx='6' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2' stroke-dasharray='5 4'/><text x='165' y='175' text-anchor='middle' font-size='28' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": [
+        "Mavi üçgen",
+        "Yeşil daire",
+        "Yeşil üçgen",
+        "Kırmızı üçgen"
+      ],
+      "answerIndex": 2,
+      "explanation": "3. satırdaki şekil üçgendir. 3. sütundaki renk yeşildir. Yani yeşil üçgen gelir."
+    },
+    {
+      "id": 2,
+      "category": "Ayna Simetri",
+      "question": "Kırmızı çizgi aynadır. Bayrağın aynadaki görüntüsü hangisidir?",
+      "image": "<svg viewBox='0 0 372 170' xmlns='http://www.w3.org/2000/svg'><rect x='110' y='8' width='60' height='60' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2.5'/><g transform='translate(140,38)'><line x1='-10' y1='18' x2='-10' y2='-18' stroke='#1E293B' stroke-width='4' stroke-linecap='round'/><polygon points='-10,-18 16,-8 -10,2' fill='#EF4444'/></g><line x1='186' y1='4' x2='186' y2='72' stroke='#EF4444' stroke-width='3.5' stroke-dasharray='5 4'/><text x='186' y='83' text-anchor='middle' font-size='9' font-weight='bold' fill='#DC2626'>AYNA</text><rect x='202' y='8' width='60' height='60' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='232' y='47' text-anchor='middle' font-size='26' font-weight='bold' fill='#D97706'>?</text><rect x='16' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='27' y='112' font-size='12' font-weight='bold' fill='#1E293B'>A</text><g transform='translate(57,130) scale(1,1)'><line x1='-10' y1='18' x2='-10' y2='-18' stroke='#1E293B' stroke-width='4' stroke-linecap='round'/><polygon points='-10,-18 16,-8 -10,2' fill='#EF4444'/></g><rect x='104' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='115' y='112' font-size='12' font-weight='bold' fill='#1E293B'>B</text><g transform='translate(145,130) scale(1,-1)'><line x1='-10' y1='18' x2='-10' y2='-18' stroke='#1E293B' stroke-width='4' stroke-linecap='round'/><polygon points='-10,-18 16,-8 -10,2' fill='#EF4444'/></g><rect x='192' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='203' y='112' font-size='12' font-weight='bold' fill='#1E293B'>C</text><g transform='translate(233,130) scale(-1,1)'><line x1='-10' y1='18' x2='-10' y2='-18' stroke='#1E293B' stroke-width='4' stroke-linecap='round'/><polygon points='-10,-18 16,-8 -10,2' fill='#EF4444'/></g><rect x='280' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='291' y='112' font-size='12' font-weight='bold' fill='#1E293B'>D</text><g transform='translate(321,130) rotate(90)'><line x1='-10' y1='18' x2='-10' y2='-18' stroke='#1E293B' stroke-width='4' stroke-linecap='round'/><polygon points='-10,-18 16,-8 -10,2' fill='#EF4444'/></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 2,
+      "explanation": "Ayna sağda olduğu için bayrak direği sağda kalır, kırmızı ucu sola (aynaya) bakar. Doğru cevap C."
+    },
+    {
+      "id": 3,
+      "category": "Sayı Örüntüsü",
+      "question": "3 - 7 - 11 - 15 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": [
+        "17",
+        "18",
+        "19",
+        "20"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sayılar her adımda 4 artıyor: 15 + 4 = 19."
+    },
+    {
+      "id": 4,
+      "category": "Küp Sayma",
+      "question": "Şekilde toplam kaç tane küp vardır?",
+      "image": "<svg viewBox='0 0 192 126' xmlns='http://www.w3.org/2000/svg'><line x1='10' y1='112' x2='182' y2='112' stroke='#64748B' stroke-width='3'/><rect x='20' y='80' width='38' height='32' fill='#DBEAFE' stroke='#1E3A8A' stroke-width='2.5'/><rect x='20' y='48' width='38' height='32' fill='#93C5FD' stroke='#1E3A8A' stroke-width='2.5'/><rect x='20' y='16' width='38' height='32' fill='#60A5FA' stroke='#1E3A8A' stroke-width='2.5'/><rect x='58' y='80' width='38' height='32' fill='#DBEAFE' stroke='#1E3A8A' stroke-width='2.5'/><rect x='58' y='48' width='38' height='32' fill='#93C5FD' stroke='#1E3A8A' stroke-width='2.5'/><rect x='96' y='80' width='38' height='32' fill='#DBEAFE' stroke='#1E3A8A' stroke-width='2.5'/><rect x='134' y='80' width='38' height='32' fill='#DBEAFE' stroke='#1E3A8A' stroke-width='2.5'/><rect x='134' y='48' width='38' height='32' fill='#93C5FD' stroke='#1E3A8A' stroke-width='2.5'/></svg>",
+      "options": [
+        "9",
+        "7",
+        "6",
+        "8"
+      ],
+      "answerIndex": 3,
+      "explanation": "Soldan sağa sütunlarda 3, 2, 1 ve 2 küp var: 3 + 2 + 1 + 2 = 8 küp."
+    },
+    {
+      "id": 5,
+      "category": "Şifreleme",
+      "question": "Tabloya göre '★ ● ▲' şifresi hangi kelimeyi oluşturur?",
+      "image": "<svg viewBox='0 0 300 76' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='276' height='52' rx='10' fill='#EFF6FF' stroke='#3B82F6' stroke-width='3'/><text x='150' y='45' text-anchor='middle' font-size='19' font-weight='bold' fill='#1E3A8A'>★ = K   |   ● = A   |   ▲ = R</text></svg>",
+      "options": [
+        "KAT",
+        "KAL",
+        "KAR",
+        "KAZ"
+      ],
+      "answerIndex": 2,
+      "explanation": "★=K, ●=A, ▲=R olduğu için KAR kelimesi oluşur."
+    },
+    {
+      "id": 6,
+      "category": "Denge ve Ağırlık",
+      "question": "Terazi dengededir. Sol kefede 1 kare, sağ kefede 2 daire var. 2 kare kaç daireye eşittir?",
+      "image": "<svg viewBox='0 0 260 142' xmlns='http://www.w3.org/2000/svg'><polygon points='115,126 145,126 130,98' fill='#64748B'/><rect x='85' y='124' width='90' height='10' rx='4' fill='#475569'/><g transform='rotate(0, 130, 96)'><line x1='45' y1='96' x2='215' y2='96' stroke='#334155' stroke-width='5' stroke-linecap='round'/><circle cx='130' cy='96' r='6' fill='#F59E0B' stroke='#B45309' stroke-width='2'/><line x1='55' y1='96' x2='55' y2='62' stroke='#64748B' stroke-width='2'/><rect x='20' y='60' width='70' height='10' rx='4' fill='#94A3B8'/><g transform='translate(55,44)'><rect x='-14' y='-14' width='28' height='28' rx='2' fill='#3B82F6'/></g><line x1='205' y1='96' x2='205' y2='62' stroke='#64748B' stroke-width='2'/><rect x='170' y='60' width='70' height='10' rx='4' fill='#94A3B8'/><g transform='translate(205,44)'><circle cx='-14' cy='0' r='10' fill='#EF4444'/><circle cx='14' cy='0' r='10' fill='#EF4444'/></g></g></svg>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 2,
+      "explanation": "1 kare = 2 daire ise, 2 kare = 2 + 2 = 4 daire eder."
+    },
+    {
+      "id": 7,
+      "category": "Yön ve Döndürme",
+      "question": "Şekildeki ok saat yönünde bir çeyrek tur dönerse hangi yönü gösterir?",
+      "image": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='48' fill='#FEF3C7' stroke='#F59E0B' stroke-width='4'/><g transform='rotate(270, 60, 60)'><line x1='28' y1='60' x2='76' y2='60' stroke='#B45309' stroke-width='9' stroke-linecap='round'/><polygon points='96,60 68,42 68,78' fill='#B45309'/></g></svg>",
+      "options": [
+        "Yukarı",
+        "Sağ",
+        "Aşağı",
+        "Sol"
+      ],
+      "answerIndex": 1,
+      "explanation": "Yukarı bakan ok saat yönünde (sağa doğru) bir çeyrek tur dönerse sağ tarafı gösterir."
+    },
+    {
+      "id": 8,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Hangi karttaki şekil diğer üçünden farklıdır?",
+      "image": "<svg viewBox='0 0 364 100' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='12' width='76' height='76' rx='10' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><text x='24' y='28' font-size='12' font-weight='bold' fill='#1E293B'>A</text><g transform='translate(50,53)'><rect x='-16' y='-16' width='32' height='32' rx='2' fill='#3B82F6'/></g><rect x='98' y='12' width='76' height='76' rx='10' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><text x='110' y='28' font-size='12' font-weight='bold' fill='#1E293B'>B</text><g transform='translate(136,53)'><rect x='-16' y='-16' width='32' height='32' rx='2' fill='#10B981'/></g><rect x='184' y='12' width='76' height='76' rx='10' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><text x='196' y='28' font-size='12' font-weight='bold' fill='#1E293B'>C</text><g transform='translate(222,53)'><rect x='-16' y='-16' width='32' height='32' rx='2' fill='#F59E0B'/></g><rect x='270' y='12' width='76' height='76' rx='10' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><text x='282' y='28' font-size='12' font-weight='bold' fill='#1E293B'>D</text><g transform='translate(308,53)'><polygon points='0.0,-18.0 17.1,-5.6 10.6,14.6 -10.6,14.6 -17.1,-5.6' fill='#EF4444'/></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 3,
+      "explanation": "A, B ve C kartlarında kare var; D kartında ise beşgen var."
+    },
+    {
+      "id": 9,
+      "category": "Şekil Örüntüsü",
+      "question": "Boyalı kutu her adımda saat yönünde ilerliyor. Soru işareti yerine hangi şekil gelir?",
+      "image": "<svg viewBox='0 0 318 88' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(43,44)'><rect x='-24' y='-24' width='48' height='48' fill='#FFFFFF' stroke='#64748B' stroke-width='2'/><line x1='0' y1='-24' x2='0' y2='24' stroke='#CBD5E1' stroke-width='1.5'/><line x1='-24' y1='0' x2='24' y2='0' stroke='#CBD5E1' stroke-width='1.5'/><rect x='-24' y='0' width='24' height='24' fill='#3B82F6'/></g><rect x='88' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(119,44)'><rect x='-24' y='-24' width='48' height='48' fill='#FFFFFF' stroke='#64748B' stroke-width='2'/><line x1='0' y1='-24' x2='0' y2='24' stroke='#CBD5E1' stroke-width='1.5'/><line x1='-24' y1='0' x2='24' y2='0' stroke='#CBD5E1' stroke-width='1.5'/><rect x='-24' y='-24' width='24' height='24' fill='#3B82F6'/></g><rect x='164' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(195,44)'><rect x='-24' y='-24' width='48' height='48' fill='#FFFFFF' stroke='#64748B' stroke-width='2'/><line x1='0' y1='-24' x2='0' y2='24' stroke='#CBD5E1' stroke-width='1.5'/><line x1='-24' y1='0' x2='24' y2='0' stroke='#CBD5E1' stroke-width='1.5'/><rect x='0' y='-24' width='24' height='24' fill='#3B82F6'/></g><rect x='240' y='13' width='62' height='62' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='271' y='53' text-anchor='middle' font-size='26' font-weight='bold' fill='#B45309'>?</text></svg>",
+      "options": [
+        "Sağ alt boyalı",
+        "Sol alt boyalı",
+        "Sol üst boyalı",
+        "Sağ üst boyalı"
+      ],
+      "answerIndex": 0,
+      "explanation": "Kutu sırayla: Sol alt -> Sol üst -> Sağ üst -> Sağ alt olur."
+    },
+    {
+      "id": 10,
+      "category": "Sözel İlişki",
+      "question": "Göz için 'görmek' ne ise, kulak için de '....' odur.",
+      "image": null,
+      "options": [
+        "Koklamak",
+        "Yürümek",
+        "Duymak",
+        "Tatmak"
+      ],
+      "answerIndex": 2,
+      "explanation": "Gözle görürüz, kulakla duyarız."
+    },
+    {
+      "id": 11,
+      "category": "Şifreleme",
+      "question": "Şekillerin sayı değerlerine göre soru işareti yerine kaç gelmelidir?",
+      "image": "<svg viewBox='0 0 290 105' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='10' width='266' height='85' rx='10' fill='#FFFBEB' stroke='#F59E0B' stroke-width='3'/><text x='145' y='44' text-anchor='middle' font-size='20' font-weight='bold' fill='#1E293B'>● + ● = 10   |   ● + ▲ = 9</text><text x='145' y='76' text-anchor='middle' font-size='20' font-weight='bold' fill='#B45309'>● + ▲ + ▲ = ?</text></svg>",
+      "options": [
+        "13",
+        "14",
+        "12",
+        "11"
+      ],
+      "answerIndex": 0,
+      "explanation": "● + ● = 10 ise ● = 5 olur. 5 + ▲ = 9 ise ▲ = 4 olur. Sonuç: 5 + 4 + 4 = 13."
+    },
+    {
+      "id": 12,
+      "category": "Görsel Matris",
+      "question": "Üst satırdaki kurala göre soru işareti yerine kaç mavi daire gelmelidir?",
+      "image": "<svg viewBox='0 0 210 190' xmlns='http://www.w3.org/2000/svg'><rect x='25' y='15' width='160' height='160' rx='10' fill='#FFF' stroke='#64748B' stroke-width='3'/><line x1='105' y1='15' x2='105' y2='175' stroke='#CBD5E1' stroke-width='2'/><line x1='25' y1='95' x2='185' y2='95' stroke='#CBD5E1' stroke-width='2'/><g transform='translate(65,55)'><rect x='-11' y='-11' width='22' height='22' rx='2' fill='#EF4444'/></g><g transform='translate(145,55)'><rect x='-23' y='-10' width='20' height='20' rx='2' fill='#EF4444'/><rect x='3' y='-10' width='20' height='20' rx='2' fill='#EF4444'/></g><g transform='translate(65,135)'><circle cx='-18' cy='0' r='8' fill='#3B82F6'/><circle cx='0' cy='0' r='8' fill='#3B82F6'/><circle cx='18' cy='0' r='8' fill='#3B82F6'/></g><rect x='111' y='101' width='68' height='68' rx='6' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2' stroke-dasharray='5 4'/><text x='145' y='145' text-anchor='middle' font-size='30' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": [
+        "4",
+        "2",
+        "3",
+        "5"
+      ],
+      "answerIndex": 0,
+      "explanation": "Üstte 1 kareden 2 kareye çıkmış (1 tane daha eklenmiş). Altta 3 daireye 1 daha eklenince 4 daire olur."
+    },
+    {
+      "id": 13,
+      "category": "Sözel Mantık",
+      "question": "Yarışta Ayşe, Mert'in önünde; Can ise Mert'in arkasında bitirdi. Yarışı kim birinci bitirdi?",
+      "image": null,
+      "options": [
+        "Mert",
+        "Bilinemez",
+        "Can",
+        "Ayşe"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sıralama önden arkaya: Ayşe, Mert, Can. Birinci olan Ayşe'dir."
+    },
+    {
+      "id": 14,
+      "category": "Şekil Sayma",
+      "question": "Şekilde kaç tane küçük kare vardır?",
+      "image": "<svg viewBox='0 0 144 102' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='114' height='72' fill='#FEF3C7' stroke='#D97706' stroke-width='3'/><line x1='53' y1='15' x2='53' y2='87' stroke='#D97706' stroke-width='2.5'/><line x1='91' y1='15' x2='91' y2='87' stroke='#D97706' stroke-width='2.5'/><line x1='15' y1='51' x2='129' y2='51' stroke='#D97706' stroke-width='2.5'/></svg>",
+      "options": [
+        "4",
+        "6",
+        "7",
+        "5"
+      ],
+      "answerIndex": 1,
+      "explanation": "Üst sırada 3, alt sırada 3 olmak üzere toplam 6 küçük kare vardır."
+    },
+    {
+      "id": 15,
+      "category": "Ayna Simetri",
+      "question": "Kırmızı çizgi aynadır. L şeklinin alttaki yansıması hangisidir?",
+      "image": "<svg viewBox='0 0 330 166' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='12' width='64' height='58' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2.5'/><g transform='translate(52,41)'><path d='M-12,-16 L-12,14 L14,14' fill='none' stroke='#2563EB' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='14' cy='14' r='4' fill='#F59E0B'/></g><line x1='12' y1='80' x2='92' y2='80' stroke='#EF4444' stroke-width='3.5' stroke-dasharray='5 4'/><text x='52' y='92' text-anchor='middle' font-size='9' font-weight='bold' fill='#DC2626'>AYNA</text><rect x='20' y='98' width='64' height='58' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='52' y='135' text-anchor='middle' font-size='24' font-weight='bold' fill='#D97706'>?</text><rect x='125' y='16' width='76' height='62' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='136' y='32' font-size='12' font-weight='bold' fill='#1E293B'>A</text><g transform='translate(167,48) scale(1,-1)'><path d='M-12,-16 L-12,14 L14,14' fill='none' stroke='#2563EB' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='14' cy='14' r='4' fill='#F59E0B'/></g><rect x='225' y='16' width='76' height='62' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='236' y='32' font-size='12' font-weight='bold' fill='#1E293B'>B</text><g transform='translate(267,48) scale(1,1)'><path d='M-12,-16 L-12,14 L14,14' fill='none' stroke='#2563EB' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='14' cy='14' r='4' fill='#F59E0B'/></g><rect x='125' y='92' width='76' height='62' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='136' y='108' font-size='12' font-weight='bold' fill='#1E293B'>C</text><g transform='translate(167,124) scale(-1,1)'><path d='M-12,-16 L-12,14 L14,14' fill='none' stroke='#2563EB' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='14' cy='14' r='4' fill='#F59E0B'/></g><rect x='225' y='92' width='76' height='62' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='236' y='108' font-size='12' font-weight='bold' fill='#1E293B'>D</text><g transform='translate(267,124) scale(-1,-1)'><path d='M-12,-16 L-12,14 L14,14' fill='none' stroke='#2563EB' stroke-width='7' stroke-linecap='round' stroke-linejoin='round'/><circle cx='14' cy='14' r='4' fill='#F59E0B'/></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ayna altta olduğu için şekil yukarıdan aşağı ters döner. Sarı nokta yukarıda, uzun kenar solda kalır. Cevap A."
+    },
+    {
+      "id": 16,
+      "category": "Dikkat ve Eşleme",
+      "question": "Yukarıdaki sırada kaç tane KIRMIZI şekil vardır?",
+      "image": "<svg viewBox='0 0 268 80' xmlns='http://www.w3.org/2000/svg'><circle cx='38.0' cy='40' r='15' fill='#EF4444'/><rect x='72.0' y='26' width='28' height='28' rx='2' fill='#3B82F6'/><polygon points='134.0,25 149.0,55 119.0,55' fill='#10B981'/><polygon points='182.0,25 197.0,55 167.0,55' fill='#EF4444'/><circle cx='230.0' cy='40' r='15' fill='#F59E0B'/></svg>",
+      "options": [
+        "3",
+        "1",
+        "2",
+        "4"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sırada 1 kırmızı daire ve 1 kırmızı üçgen vardır: toplam 2 kırmızı şekil."
+    },
+    {
+      "id": 17,
+      "category": "Zaman ve Mantık",
+      "question": "Saat şu an kaçı gösteriyor?",
+      "image": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='50' fill='#FFFFFF' stroke='#334155' stroke-width='4'/><text x='60' y='24' text-anchor='middle' font-size='12' font-weight='bold' fill='#334155'>12</text><text x='98' y='64' text-anchor='middle' font-size='12' font-weight='bold' fill='#334155'>3</text><text x='60' y='103' text-anchor='middle' font-size='12' font-weight='bold' fill='#334155'>6</text><text x='22' y='64' text-anchor='middle' font-size='12' font-weight='bold' fill='#334155'>9</text><line x1='60' y1='60' x2='84.0' y2='60.0' stroke='#1E293B' stroke-width='5' stroke-linecap='round'/><line x1='60' y1='60' x2='60.0' y2='26.0' stroke='#EF4444' stroke-width='3' stroke-linecap='round'/><circle cx='60' cy='60' r='4' fill='#1E293B'/></svg>",
+      "options": [
+        "6:00",
+        "12:00",
+        "3:00",
+        "9:00"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kısa kol (akrep) 3'ü, uzun kol (yelkovan) 12'yi gösteriyor. Saat 3:00."
+    },
+    {
+      "id": 18,
+      "category": "Sayı Örüntüsü",
+      "question": "20 - 17 - 14 - 11 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sayılar üçer azalıyor: 11 - 3 = 8."
+    },
+    {
+      "id": 19,
+      "category": "Parça - Bütün",
+      "question": "Bir kağıdı ortadan ikiye katlayıp katlı kenarından yarım daire kesiyoruz. Kağıdı açtığımızda ne oluşur?",
+      "image": null,
+      "options": [
+        "Yarım daire",
+        "Tam bir daire",
+        "Kare",
+        "Üçgen"
+      ],
+      "answerIndex": 1,
+      "explanation": "İki yarım daire birleşince tam bir daire olur."
+    },
+    {
+      "id": 20,
+      "category": "Yön ve Döndürme",
+      "question": "Şekli saat yönünde bir çeyrek tur çevirirsek hangisi oluşur?",
+      "image": "<svg viewBox='0 0 372 164' xmlns='http://www.w3.org/2000/svg'><rect x='110' y='8' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2.5'/><g transform='translate(141,39)'><line x1='0' y1='16' x2='0' y2='-10' stroke='#0F766E' stroke-width='6' stroke-linecap='round'/><polygon points='0,-20 -11,-5 11,-5' fill='#0F766E'/><circle cx='12' cy='12' r='5' fill='#EF4444'/></g><path d='M182,36 A16,16 0 0,1 206,36' fill='none' stroke='#2563EB' stroke-width='3.5' stroke-linecap='round'/><polygon points='209,42 200,32 211,31' fill='#2563EB'/><text x='195' y='58' text-anchor='middle' font-size='10' font-weight='bold' fill='#1D4ED8'>SAAT YÖNÜ</text><rect x='220' y='8' width='62' height='62' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='251' y='48' text-anchor='middle' font-size='26' font-weight='bold' fill='#D97706'>?</text><rect x='16' y='90' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='27' y='106' font-size='12' font-weight='bold' fill='#1E293B'>A</text><g transform='translate(57,124) rotate(0)'><line x1='0' y1='16' x2='0' y2='-10' stroke='#0F766E' stroke-width='6' stroke-linecap='round'/><polygon points='0,-20 -11,-5 11,-5' fill='#0F766E'/><circle cx='12' cy='12' r='5' fill='#EF4444'/></g><rect x='104' y='90' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='115' y='106' font-size='12' font-weight='bold' fill='#1E293B'>B</text><g transform='translate(145,124) rotate(90)'><line x1='0' y1='16' x2='0' y2='-10' stroke='#0F766E' stroke-width='6' stroke-linecap='round'/><polygon points='0,-20 -11,-5 11,-5' fill='#0F766E'/><circle cx='12' cy='12' r='5' fill='#EF4444'/></g><rect x='192' y='90' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='203' y='106' font-size='12' font-weight='bold' fill='#1E293B'>C</text><g transform='translate(233,124) rotate(180)'><line x1='0' y1='16' x2='0' y2='-10' stroke='#0F766E' stroke-width='6' stroke-linecap='round'/><polygon points='0,-20 -11,-5 11,-5' fill='#0F766E'/><circle cx='12' cy='12' r='5' fill='#EF4444'/></g><rect x='280' y='90' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='291' y='106' font-size='12' font-weight='bold' fill='#1E293B'>D</text><g transform='translate(321,124) rotate(-90)'><line x1='0' y1='16' x2='0' y2='-10' stroke='#0F766E' stroke-width='6' stroke-linecap='round'/><polygon points='0,-20 -11,-5 11,-5' fill='#0F766E'/><circle cx='12' cy='12' r='5' fill='#EF4444'/></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 1,
+      "explanation": "Yukarı bakan ok sağa döner, kırmızı nokta aşağıya iner. Doğru cevap B."
+    },
+    {
+      "id": 21,
+      "category": "Görsel Matris",
+      "question": "Her satırda şekil soldan sağa büyüyor. Soru işareti yerine ne gelmelidir?",
+      "image": "<svg viewBox='0 0 210 210' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='180' height='180' rx='10' fill='#FFF' stroke='#64748B' stroke-width='3'/><line x1='75' y1='15' x2='75' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='135' y1='15' x2='135' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='75' x2='195' y2='75' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='135' x2='195' y2='135' stroke='#CBD5E1' stroke-width='2'/><g transform='translate(45,45)'><circle cx='0' cy='0' r='7' fill='#3B82F6'/></g><g transform='translate(105,45)'><circle cx='0' cy='0' r='12' fill='#3B82F6'/></g><g transform='translate(165,45)'><circle cx='0' cy='0' r='18' fill='#3B82F6'/></g><g transform='translate(45,105)'><rect x='-7' y='-7' width='14' height='14' rx='2' fill='#10B981'/></g><g transform='translate(105,105)'><rect x='-12' y='-12' width='24' height='24' rx='2' fill='#10B981'/></g><g transform='translate(165,105)'><rect x='-17' y='-17' width='34' height='34' rx='2' fill='#10B981'/></g><g transform='translate(45,165)'><polygon points='0.0,-8.0 2.1,-2.9 7.6,-2.5 3.4,1.1 4.7,6.5 0.0,3.6 -4.7,6.5 -3.4,1.1 -7.6,-2.5 -2.1,-2.9' fill='#F59E0B'/></g><g transform='translate(105,165)'><polygon points='0.0,-13.0 3.4,-4.7 12.4,-4.0 5.6,1.8 7.6,10.5 0.0,5.9 -7.6,10.5 -5.6,1.8 -12.4,-4.0 -3.4,-4.7' fill='#F59E0B'/></g><rect x='139' y='139' width='52' height='52' rx='6' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2' stroke-dasharray='5 4'/><text x='165' y='175' text-anchor='middle' font-size='28' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": [
+        "Orta sarı yıldız",
+        "Büyük sarı yıldız",
+        "Büyük mavi yıldız",
+        "Küçük sarı yıldız"
+      ],
+      "answerIndex": 1,
+      "explanation": "3. satırda sarı yıldızlar küçük ve orta boyda verilmiş. Sıradaki büyük sarı yıldızdır."
+    },
+    {
+      "id": 22,
+      "category": "Sözel Mantık",
+      "question": "Bir sepette 5 elma, 3 armut ve 2 muz var. Sepetteki meyvelerin kaç tanesi elma DEĞİLDİR?",
+      "image": null,
+      "options": [
+        "5",
+        "7",
+        "3",
+        "8"
+      ],
+      "answerIndex": 0,
+      "explanation": "Armut ve muzlar elma değildir: 3 + 2 = 5 meyve."
+    },
+    {
+      "id": 23,
+      "category": "Şekil Örüntüsü",
+      "question": "Örüntüye göre soru işareti yerine hangi şekil gelmelidir?",
+      "image": "<svg viewBox='0 0 318 88' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(43,44)'><circle cx='0' cy='0' r='15' fill='#EF4444'/></g><rect x='88' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(119,44)'><rect x='-14' y='-14' width='28' height='28' rx='2' fill='#3B82F6'/></g><rect x='164' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(195,44)'><polygon points='0,-15 15,15 -15,15' fill='#10B981'/></g><rect x='240' y='13' width='62' height='62' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='271' y='53' text-anchor='middle' font-size='26' font-weight='bold' fill='#B45309'>?</text></svg>",
+      "options": [
+        "Mavi kare",
+        "Kırmızı daire",
+        "Yeşil üçgen",
+        "Sarı yıldız"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sıra tekrar ediyor: Daire, Kare, Üçgen, sonra tekrar Kırmızı Daire gelir."
+    },
+    {
+      "id": 24,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Aşağıdakilerden hangisi diğer üçünden farklıdır?",
+      "image": null,
+      "options": [
+        "Kedi",
+        "Köpek",
+        "Tavşan",
+        "Masa"
+      ],
+      "answerIndex": 3,
+      "explanation": "Kedi, köpek ve tavşan hayvandır; masa bir eşyadır."
+    },
+    {
+      "id": 25,
+      "category": "Şifreleme",
+      "question": "MASA = 4121 ise, SAM kelimesinin şifresi nedir?",
+      "image": null,
+      "options": [
+        "124",
+        "214",
+        "241",
+        "412"
+      ],
+      "answerIndex": 1,
+      "explanation": "M=4, A=1, S=2 olduğuna göre SAM = 214 olur."
+    },
+    {
+      "id": 26,
+      "category": "Küp Sayma",
+      "question": "Bu yapıda toplam kaç tane küp vardır?",
+      "image": "<svg viewBox='0 0 154 158' xmlns='http://www.w3.org/2000/svg'><line x1='10' y1='144' x2='144' y2='144' stroke='#64748B' stroke-width='3'/><rect x='20' y='112' width='38' height='32' fill='#FEF3C7' stroke='#B45309' stroke-width='2.5'/><rect x='20' y='80' width='38' height='32' fill='#FDE68A' stroke='#B45309' stroke-width='2.5'/><rect x='58' y='112' width='38' height='32' fill='#FEF3C7' stroke='#B45309' stroke-width='2.5'/><rect x='58' y='80' width='38' height='32' fill='#FDE68A' stroke='#B45309' stroke-width='2.5'/><rect x='58' y='48' width='38' height='32' fill='#FCD34D' stroke='#B45309' stroke-width='2.5'/><rect x='58' y='16' width='38' height='32' fill='#F59E0B' stroke='#B45309' stroke-width='2.5'/><rect x='96' y='112' width='38' height='32' fill='#FEF3C7' stroke='#B45309' stroke-width='2.5'/><rect x='96' y='80' width='38' height='32' fill='#FDE68A' stroke='#B45309' stroke-width='2.5'/><rect x='96' y='48' width='38' height='32' fill='#FCD34D' stroke='#B45309' stroke-width='2.5'/></svg>",
+      "options": [
+        "10",
+        "7",
+        "8",
+        "9"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sütunlardaki küp sayıları: 2 + 4 + 3 = 9 küp."
+    },
+    {
+      "id": 27,
+      "category": "Sözel İlişki",
+      "question": "Pilot için 'uçak' ne ise, kaptan için de '....' odur.",
+      "image": null,
+      "options": [
+        "Bisiklet",
+        "Tren",
+        "Gemi",
+        "Otobüs"
+      ],
+      "answerIndex": 2,
+      "explanation": "Pilot uçak kullanır, kaptan gemi kullanır."
+    },
+    {
+      "id": 28,
+      "category": "Sayı Örüntüsü",
+      "question": "2 - 4 - 7 - 11 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": [
+        "14",
+        "15",
+        "17",
+        "16"
+      ],
+      "answerIndex": 3,
+      "explanation": "Artışlar sırayla +2, +3, +4, +5 şeklindedir. 11 + 5 = 16."
+    },
+    {
+      "id": 29,
+      "category": "Şekil Sayma",
+      "question": "Bir kare ile bir üçgenin toplam kaç köşesi vardır?",
+      "image": null,
+      "options": [
+        "5",
+        "6",
+        "8",
+        "7"
+      ],
+      "answerIndex": 3,
+      "explanation": "Karenin 4, üçgenin 3 köşesi vardır: 4 + 3 = 7 köşe."
+    },
+    {
+      "id": 30,
+      "category": "Denge ve Ağırlık",
+      "question": "Teraziye göre hangisi daha AĞIRDIR?",
+      "image": "<svg viewBox='0 0 260 142' xmlns='http://www.w3.org/2000/svg'><polygon points='115,126 145,126 130,98' fill='#64748B'/><rect x='85' y='124' width='90' height='10' rx='4' fill='#475569'/><g transform='rotate(-10, 130, 96)'><line x1='45' y1='96' x2='215' y2='96' stroke='#334155' stroke-width='5' stroke-linecap='round'/><circle cx='130' cy='96' r='6' fill='#F59E0B' stroke='#B45309' stroke-width='2'/><line x1='55' y1='96' x2='55' y2='62' stroke='#64748B' stroke-width='2'/><rect x='20' y='60' width='70' height='10' rx='4' fill='#94A3B8'/><g transform='translate(55,44)'><circle cx='0' cy='0' r='14' fill='#EF4444'/></g><line x1='205' y1='96' x2='205' y2='62' stroke='#64748B' stroke-width='2'/><rect x='170' y='60' width='70' height='10' rx='4' fill='#94A3B8'/><g transform='translate(205,44)'><polygon points='0,-15 15,15 -15,15' fill='#10B981'/></g></g></svg>",
+      "options": [
+        "Yeşil üçgen",
+        "İkisi eşit",
+        "Bilinemez",
+        "Kırmızı daire"
+      ],
+      "answerIndex": 3,
+      "explanation": "Aşağıya inen kefe daha ağırdır. Sol kefe (kırmızı daire) aşağıda olduğu için daha ağırdır."
+    },
+    {
+      "id": 31,
+      "category": "Ayna Simetri",
+      "question": "Kırmızı çizgi aynadır. Mor şeklin aynadaki görüntüsü hangisidir?",
+      "image": "<svg viewBox='0 0 372 170' xmlns='http://www.w3.org/2000/svg'><rect x='110' y='8' width='60' height='60' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2.5'/><g transform='translate(140,38)'><path d='M-10,18 L-10,-16 L12,-16 M-10,0 L6,0' fill='none' stroke='#7C3AED' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g><line x1='186' y1='4' x2='186' y2='72' stroke='#EF4444' stroke-width='3.5' stroke-dasharray='5 4'/><text x='186' y='83' text-anchor='middle' font-size='9' font-weight='bold' fill='#DC2626'>AYNA</text><rect x='202' y='8' width='60' height='60' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='232' y='47' text-anchor='middle' font-size='26' font-weight='bold' fill='#D97706'>?</text><rect x='16' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='27' y='112' font-size='12' font-weight='bold' fill='#1E293B'>A</text><g transform='translate(57,130) scale(1,1)'><path d='M-10,18 L-10,-16 L12,-16 M-10,0 L6,0' fill='none' stroke='#7C3AED' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='104' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='115' y='112' font-size='12' font-weight='bold' fill='#1E293B'>B</text><g transform='translate(145,130) scale(1,-1)'><path d='M-10,18 L-10,-16 L12,-16 M-10,0 L6,0' fill='none' stroke='#7C3AED' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='192' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='203' y='112' font-size='12' font-weight='bold' fill='#1E293B'>C</text><g transform='translate(233,130) rotate(180)'><path d='M-10,18 L-10,-16 L12,-16 M-10,0 L6,0' fill='none' stroke='#7C3AED' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g><rect x='280' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='291' y='112' font-size='12' font-weight='bold' fill='#1E293B'>D</text><g transform='translate(321,130) scale(-1,1)'><path d='M-10,18 L-10,-16 L12,-16 M-10,0 L6,0' fill='none' stroke='#7C3AED' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 3,
+      "explanation": "Ayna sağda olduğu için şeklin kolları sağdan sola doğru bakar. Doğru cevap D."
+    },
+    {
+      "id": 32,
+      "category": "Zaman ve Mantık",
+      "question": "Şu an saat 2:00. Bir saat sonra saat kaç olur?",
+      "image": null,
+      "options": [
+        "1:00",
+        "4:00",
+        "5:00",
+        "3:00"
+      ],
+      "answerIndex": 3,
+      "explanation": "2:00'dan bir saat sonra 2 + 1 = 3:00 olur."
+    },
+    {
+      "id": 33,
+      "category": "Sözel Mantık",
+      "question": "Üç katlı binada Selin en üstte, Emre en altta oturuyor. Deniz kaçıncı katta oturuyor?",
+      "image": null,
+      "options": [
+        "2. kat",
+        "1. kat",
+        "3. kat",
+        "4. kat"
+      ],
+      "answerIndex": 0,
+      "explanation": "En üst 3. kat, en alt 1. kat olduğuna göre Deniz 2. (orta) katta oturuyor."
+    },
+    {
+      "id": 34,
+      "category": "Dikkat ve Eşleme",
+      "question": "Yukarıda kaç tane DAİRE vardır?",
+      "image": "<svg viewBox='0 0 316 80' xmlns='http://www.w3.org/2000/svg'><circle cx='38.0' cy='40' r='14' fill='#3B82F6'/><polygon points='86.0,25.0 90.0,34.5 100.3,35.4 92.4,42.1 94.8,52.1 86.0,46.8 77.2,52.1 79.6,42.1 71.7,35.4 82.0,34.5' fill='#F59E0B'/><circle cx='134.0' cy='40' r='14' fill='#EF4444'/><rect x='169.0' y='27' width='26' height='26' rx='2' fill='#10B981'/><polygon points='230.0,26 244.0,54 216.0,54' fill='#8B5CF6'/><circle cx='278.0' cy='40' r='14' fill='#10B981'/></svg>",
+      "options": [
+        "3",
+        "1",
+        "4",
+        "2"
+      ],
+      "answerIndex": 0,
+      "explanation": "Soldan sağa sayalım: 1. sırada, 3. sırada ve 6. sırada daire var. Toplam 3 daire."
+    },
+    {
+      "id": 35,
+      "category": "Şifreleme",
+      "question": "Şekillerin sayı değerlerine göre soru işareti yerine kaç yazılmalıdır?",
+      "image": "<svg viewBox='0 0 290 105' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='10' width='266' height='85' rx='10' fill='#FFFBEB' stroke='#F59E0B' stroke-width='3'/><text x='145' y='44' text-anchor='middle' font-size='20' font-weight='bold' fill='#1E293B'>■ + ■ = 12   |   ■ - 2 = ▲</text><text x='145' y='76' text-anchor='middle' font-size='20' font-weight='bold' fill='#B45309'>▲ + 3 = ?</text></svg>",
+      "options": [
+        "7",
+        "8",
+        "9",
+        "10"
+      ],
+      "answerIndex": 0,
+      "explanation": "■ + ■ = 12 ise ■ = 6 olur. ▲ = 6 - 2 = 4 olur. Sonuç: 4 + 3 = 7."
+    },
+    {
+      "id": 36,
+      "category": "Yön ve Döndürme",
+      "question": "Sola bakan ok saat yönünün tersine bir çeyrek tur dönerse hangi yönü gösterir?",
+      "image": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='48' fill='#EFF6FF' stroke='#3B82F6' stroke-width='4'/><g transform='rotate(180, 60, 60)'><line x1='28' y1='60' x2='76' y2='60' stroke='#2563EB' stroke-width='9' stroke-linecap='round'/><polygon points='96,60 68,42 68,78' fill='#2563EB'/></g></svg>",
+      "options": [
+        "Sol",
+        "Aşağı",
+        "Sağ",
+        "Yukarı"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sola bakan ok aşağı doğru döner ve aşağıyı gösterir."
+    },
+    {
+      "id": 37,
+      "category": "Görsel Matris",
+      "question": "Her satırda nokta sayısı soldan sağa birer artıyor. Soru işareti yerine kaç nokta gelmelidir?",
+      "image": "<svg viewBox='0 0 210 210' xmlns='http://www.w3.org/2000/svg'><rect x='15' y='15' width='180' height='180' rx='10' fill='#FFF' stroke='#64748B' stroke-width='3'/><line x1='75' y1='15' x2='75' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='135' y1='15' x2='135' y2='195' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='75' x2='195' y2='75' stroke='#CBD5E1' stroke-width='2'/><line x1='15' y1='135' x2='195' y2='135' stroke='#CBD5E1' stroke-width='2'/><g transform='translate(45,45)'><circle cx='0' cy='0' r='7' fill='#EF4444'/></g><g transform='translate(105,45)'><circle cx='-10' cy='0' r='7' fill='#EF4444'/><circle cx='10' cy='0' r='7' fill='#EF4444'/></g><g transform='translate(165,45)'><circle cx='-14' cy='0' r='6' fill='#EF4444'/><circle cx='0' cy='0' r='6' fill='#EF4444'/><circle cx='14' cy='0' r='6' fill='#EF4444'/></g><g transform='translate(45,105)'><circle cx='-10' cy='0' r='7' fill='#3B82F6'/><circle cx='10' cy='0' r='7' fill='#3B82F6'/></g><g transform='translate(105,105)'><circle cx='-14' cy='0' r='6' fill='#3B82F6'/><circle cx='0' cy='0' r='6' fill='#3B82F6'/><circle cx='14' cy='0' r='6' fill='#3B82F6'/></g><g transform='translate(165,105)'><circle cx='-10' cy='-10' r='6' fill='#3B82F6'/><circle cx='10' cy='-10' r='6' fill='#3B82F6'/><circle cx='-10' cy='10' r='6' fill='#3B82F6'/><circle cx='10' cy='10' r='6' fill='#3B82F6'/></g><g transform='translate(45,165)'><circle cx='-14' cy='0' r='6' fill='#10B981'/><circle cx='0' cy='0' r='6' fill='#10B981'/><circle cx='14' cy='0' r='6' fill='#10B981'/></g><g transform='translate(105,165)'><circle cx='-10' cy='-10' r='6' fill='#10B981'/><circle cx='10' cy='-10' r='6' fill='#10B981'/><circle cx='-10' cy='10' r='6' fill='#10B981'/><circle cx='10' cy='10' r='6' fill='#10B981'/></g><rect x='139' y='139' width='52' height='52' rx='6' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2' stroke-dasharray='5 4'/><text x='165' y='175' text-anchor='middle' font-size='28' font-weight='bold' fill='#D97706'>?</text></svg>",
+      "options": [
+        "5",
+        "6",
+        "3",
+        "4"
+      ],
+      "answerIndex": 0,
+      "explanation": "Son satırda 3 ve 4 nokta var. Bir artarsa 5 nokta olur."
+    },
+    {
+      "id": 38,
+      "category": "Sözel Mantık",
+      "question": "Bir sırada 7 çocuk var. Ali baştan 3. sıradadır. Ali'nin arkasında kaç çocuk vardır?",
+      "image": null,
+      "options": [
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "answerIndex": 1,
+      "explanation": "Toplam 7 çocuktan ilk 3'ü (Ali dahil) çıkarırız: 7 - 3 = 4 çocuk."
+    },
+    {
+      "id": 39,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Hangi sayı diğer üçünden farklıdır?",
+      "image": null,
+      "options": [
+        "20",
+        "30",
+        "35",
+        "10"
+      ],
+      "answerIndex": 2,
+      "explanation": "10, 20 ve 30 sayılarının sonu 0 ile biter; 35'in sonu 5 ile biter."
+    },
+    {
+      "id": 40,
+      "category": "Şekil Örüntüsü",
+      "question": "Daireler sırayla büyüyüp küçülüyor. Soru işareti yerine hangisi gelmelidir?",
+      "image": "<svg viewBox='0 0 318 88' xmlns='http://www.w3.org/2000/svg'><rect x='12' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(43,44)'><circle cx='0' cy='0' r='8' fill='#F59E0B'/></g><rect x='88' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(119,44)'><circle cx='0' cy='0' r='18' fill='#F59E0B'/></g><rect x='164' y='13' width='62' height='62' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2'/><g transform='translate(195,44)'><circle cx='0' cy='0' r='8' fill='#F59E0B'/></g><rect x='240' y='13' width='62' height='62' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='271' y='53' text-anchor='middle' font-size='26' font-weight='bold' fill='#B45309'>?</text></svg>",
+      "options": [
+        "Küçük daire",
+        "Kare",
+        "Büyük daire",
+        "Üçgen"
+      ],
+      "answerIndex": 2,
+      "explanation": "Sıra şöyle gidiyor: Küçük, Büyük, Küçük, Büyük."
+    },
+    {
+      "id": 41,
+      "category": "Sözel İlişki",
+      "question": "Kış için 'soğuk' ne ise, yaz için de '....' odur.",
+      "image": null,
+      "options": [
+        "Rüzgar",
+        "Kar",
+        "Sıcak",
+        "Bulut"
+      ],
+      "answerIndex": 2,
+      "explanation": "Kışın hava soğuk olur, yazın sıcak olur."
+    },
+    {
+      "id": 42,
+      "category": "Sayı Örüntüsü",
+      "question": "10 - 15 - 20 - 25 - ?\nSoru işareti yerine hangi sayı gelmelidir?",
+      "image": null,
+      "options": [
+        "35",
+        "28",
+        "29",
+        "30"
+      ],
+      "answerIndex": 3,
+      "explanation": "Sayılar beşer beşer artıyor: 25 + 5 = 30."
+    },
+    {
+      "id": 43,
+      "category": "Ayna Simetri",
+      "question": "Kırmızı çizgi aynadır. Ev şeklinin aynadaki görüntüsü hangisidir?",
+      "image": "<svg viewBox='0 0 372 170' xmlns='http://www.w3.org/2000/svg'><rect x='110' y='8' width='60' height='60' rx='8' fill='#F8FAFC' stroke='#64748B' stroke-width='2.5'/><g transform='translate(140,38)'><polygon points='-14,16 -14,-2 0,-16 14,-2 14,16' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='2.5'/><rect x='3' y='4' width='7' height='12' fill='#F59E0B'/><circle cx='-6' cy='4' r='4' fill='#EF4444'/></g><line x1='186' y1='4' x2='186' y2='72' stroke='#EF4444' stroke-width='3.5' stroke-dasharray='5 4'/><text x='186' y='83' text-anchor='middle' font-size='9' font-weight='bold' fill='#DC2626'>AYNA</text><rect x='202' y='8' width='60' height='60' rx='8' fill='#FFFBEB' stroke='#F59E0B' stroke-width='2.5' stroke-dasharray='5 4'/><text x='232' y='47' text-anchor='middle' font-size='26' font-weight='bold' fill='#D97706'>?</text><rect x='16' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='27' y='112' font-size='12' font-weight='bold' fill='#1E293B'>A</text><g transform='translate(57,130) scale(-1,1)'><polygon points='-14,16 -14,-2 0,-16 14,-2 14,16' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='2.5'/><rect x='3' y='4' width='7' height='12' fill='#F59E0B'/><circle cx='-6' cy='4' r='4' fill='#EF4444'/></g><rect x='104' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='115' y='112' font-size='12' font-weight='bold' fill='#1E293B'>B</text><g transform='translate(145,130) scale(1,1)'><polygon points='-14,16 -14,-2 0,-16 14,-2 14,16' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='2.5'/><rect x='3' y='4' width='7' height='12' fill='#F59E0B'/><circle cx='-6' cy='4' r='4' fill='#EF4444'/></g><rect x='192' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='203' y='112' font-size='12' font-weight='bold' fill='#1E293B'>C</text><g transform='translate(233,130) scale(1,-1)'><polygon points='-14,16 -14,-2 0,-16 14,-2 14,16' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='2.5'/><rect x='3' y='4' width='7' height='12' fill='#F59E0B'/><circle cx='-6' cy='4' r='4' fill='#EF4444'/></g><rect x='280' y='96' width='74' height='64' rx='8' fill='#FFFFFF' stroke='#94A3B8' stroke-width='2'/><text x='291' y='112' font-size='12' font-weight='bold' fill='#1E293B'>D</text><g transform='translate(321,130) scale(-1,-1)'><polygon points='-14,16 -14,-2 0,-16 14,-2 14,16' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='2.5'/><rect x='3' y='4' width='7' height='12' fill='#F59E0B'/><circle cx='-6' cy='4' r='4' fill='#EF4444'/></g></svg>",
+      "options": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "answerIndex": 0,
+      "explanation": "Ayna sağda olduğu için sarı kapı sağdan sola (aynaya yakın tarafa) gelir, kırmızı daire sağa geçer. Cevap A."
+    },
+    {
+      "id": 44,
+      "category": "Şekil Sayma",
+      "question": "Şekilde küçük ve büyük toplam kaç tane dikdörtgen vardır?",
+      "image": "<svg viewBox='0 0 180 100' xmlns='http://www.w3.org/2000/svg'><rect x='20' y='15' width='140' height='70' fill='#DBEAFE' stroke='#1D4ED8' stroke-width='3'/><line x1='90' y1='15' x2='90' y2='85' stroke='#1D4ED8' stroke-width='3'/></svg>",
+      "options": [
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "answerIndex": 1,
+      "explanation": "Sol parça (1), sağ parça (1) ve ikisinin birleştiği büyük dikdörtgen (1): toplam 3 tane."
+    },
+    {
+      "id": 45,
+      "category": "Sözel Mantık",
+      "question": "Pazartesi gününden 2 gün sonra hangi gündür?",
+      "image": null,
+      "options": [
+        "Çarşamba",
+        "Salı",
+        "Cuma",
+        "Perşembe"
+      ],
+      "answerIndex": 0,
+      "explanation": "Pazartesi -> Salı (1. gün) -> Çarşamba (2. gün)."
+    },
+    {
+      "id": 46,
+      "category": "Parça - Bütün",
+      "question": "Bir karenin 4 eşit kenarı vardır. Elimizde 3 kenar varsa, kareyi tamamlamak için kaç kenar daha gerekir?",
+      "image": null,
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "answerIndex": 3,
+      "explanation": "4 - 3 = 1 kenar daha gerekir."
+    },
+    {
+      "id": 47,
+      "category": "Yön ve Döndürme",
+      "question": "Aşağıyı gösteren bir ok yarım tur dönerse hangi yönü gösterir?",
+      "image": "<svg viewBox='0 0 120 120' xmlns='http://www.w3.org/2000/svg'><circle cx='60' cy='60' r='48' fill='#ECFDF5' stroke='#059669' stroke-width='4'/><g transform='rotate(90, 60, 60)'><line x1='28' y1='60' x2='76' y2='60' stroke='#10B981' stroke-width='9' stroke-linecap='round'/><polygon points='96,60 68,42 68,78' fill='#10B981'/></g></svg>",
+      "options": [
+        "Sol",
+        "Sağ",
+        "Yukarı",
+        "Aşağı"
+      ],
+      "answerIndex": 2,
+      "explanation": "Yarım tur dönen şekil tam ters yöne bakar. Aşağının tersi Yukarı'dır."
+    },
+    {
+      "id": 48,
+      "category": "Dikkat ve Fark Bulma",
+      "question": "Aşağıdaki harflerden hangisi sesli harf değildir?",
+      "image": null,
+      "options": [
+        "O",
+        "K",
+        "A",
+        "E"
+      ],
+      "answerIndex": 1,
+      "explanation": "A, E ve O sesli harflerdir; K sessiz harftir."
+    },
+    {
+      "id": 49,
+      "category": "Denge ve Ağırlık",
+      "question": "Bir kalem 3 silgi kadar ağır. 2 kalem kaç silgi kadar ağırdır?",
+      "image": null,
+      "options": [
+        "6",
+        "4",
+        "7",
+        "5"
+      ],
+      "answerIndex": 0,
+      "explanation": "3 + 3 = 6 silgi kadar ağırdır."
+    }
+  ]
+}
